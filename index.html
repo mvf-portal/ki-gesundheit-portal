@@ -2457,71 +2457,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "29. Nov. 2026, 05:00 Uhr";
+const SNAP_DATE = "30. Nov. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Cardiothorac Surg", year:"2026", pmid:"43104543",
-    author:"Pittrow LB et al.", pubdate:"26.11.2026",
+    journal:"Int Nurs Rev", year:"2026", pmid:"43104632",
+    author:"Yildiz Ayvaz M et al.", pubdate:"Dez. 2026",
     added:"28.11.2026",
-    title:"LLMs vs. Aufklärungsformulare bei herzchirurgischen Eingriffen: Vollständigkeit und Korrektheit",
-    sum:"Vergleich von fünf Online-LLM-Services mit deutschem Standard-Aufklärungsdokument für CABG durch Bewertung von 90 LLM-Antworten auf 15 standardisierte Fragen durch fünf Herzchirurgen.",
-    result:"LLMs waren vollständiger als das Aufklärungsdokument (Median 4 vs. 3; Odds Ratio 6,59; 95% CI 3,82–11,37), aber weniger korrekt (OR 0,31; 95% CI 0,15–0,63). Nach Längenberechtigung blieb der Vollständigkeitsvorteil (OR 2,36; 95% CI 1,30–4,28), Korrektheit favoritisierte das Dokument.",
-    transfer:"Deutsche Studie an deutschem Aufklärungsdokument, direkt übertragbar auf Versorgungsrealität."
+    title:"KI in der Intensivpflege: Einstellungen und Angst von Pflegefachpersonen",
+    sum:"Querschnittsstudie mit 388 Intensivpflegekräften aus der Türkei zur Erfassung von Einstellungen (GAAIS) und Angst (AIAS) gegenüber KI mittels Online-Fragebogen und Assoziationen mit individuellen und beruflichen Merkmalen.",
+    result:"KI-Wissen und KI-Nutzung assoziiert mit positiveren Einstellungen (B=5,04, p&lt;0,001 für Wissen; B=3,86, p=0,005 für Nutzung). Beschäftigung in Universitätskrankenhaus mit höherer positiver Einstellung (B=4,79, p&lt;0,001) und niedrigerer KI-Angst (B=-8,71, p&lt;0,001) assoziiert. KI-Wissen allein reduzierte Angst nicht unabhängig.",
+    transfer:"Türkei, aber Haltungs- und Angstdynamiken in der Intensivpflege europaweit relevant; strukturierte KI-Bildung könnte Einstellungen verbessern."
   },
   {
-    journal:"Syst Rev", year:"2026", pmid:"43104553",
-    author:"Heller F et al.", pubdate:"26.11.2026",
+    journal:"Technol Cancer Res Treat", year:"2026", pmid:"43107522",
+    author:"Ye L et al.", pubdate:"29.11.2026",
+    added:"29.11.2026",
+    title:"Maschinelles Lernen zur Xerostomie-Vorhersage nach Bestrahlung: Radiomik plus Klinik",
+    sum:"Entwicklung und externe Validierung eines interpretablen ML-Modells (XGBoost) zur Vorhersage schwerer Xerostomia (Grad 3–4) nach IMRT bei Nasopharynxkarzinom, integrierend Delta-Radiomics, klinische und Verhaltensfaktoren an 303 Patienten (Training) und 85 (externe Validierung).",
+    result:"XGBoost erreichte im Testset AUC 0,889 (95%-KI 0,804–0,959), externe Validierung bestätigte AUC 0,896 (95%-KI 0,823–0,953). Nomogramm mit 4 Faktoren (Delta-Radscore, Radiomik-Score, Betelnusskonsum, Parotis-Enhancement) zeigte C-Index 0,882; dynamisches Nomogramm für Risikostratifizierung praktikabel.",
+    transfer:"China, aber Verfahren universal; Radiomik-Integration in klinische Entscheidung bei fortgeschrittener Malignität modellbildend für Deutschland."
+  },
+  {
+    journal:"J Prim Care Community Health", year:"2026", pmid:"43102110",
+    author:"Valentim P et al.", pubdate:"27.11.2026",
+    added:"27.11.2026",
+    title:"Digitale Entlassungsschulung für chirurgische Patienten: Adaptation und Usability-Test",
+    sum:"Qualitative Studie zur Übersetzung und kulturellen Anpassung einer webgestützten Entlassungsschulung in europäisches Portugiesisch, mit Fokusgruppen, kognitiven Interviews und Usability-Bewertung durch 20 chirurgische Patienten.",
+    result:"100 % selbstberichtete Verständlichkeit aller Inhalte, Usability-Scores &gt; 4,7/5 (Skala 5), hohe Akzeptanz und Relevanzbeurteilung. Patienten bewerteten die Intervention als klar, relevant und einfach zu nutzen.",
+    transfer:"Portugal, vergleichbares Gesundheitssystem; Validierungsmethodik für digitale Patienten-Apps in Europa anwendbar."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43104855",
+    author:"Liu J et al.", pubdate:"13.11.2026",
     added:"28.11.2026",
-    title:"LLM-gestützte Screening-Workflows für Systematische Übersichten: Recall-Präzisions-Trade-offs",
-    sum:"Systematische Bewertung von LLM-Konfigurationen (gpt-5-mini, gpt-4.1-mini, qwen3:8b) zur Titel-Abstract-Screening in Systematischen Reviews mittels Education-Research-Dataset mit Variationen von Reasoning-Effort und Batching.",
-    result:"Gpt-5-mini bei mittlerem Reasoning erreichte Recall 0,95 und Präzision 0,80; minimales Reasoning-Effort senkte Qualität deutlich; Batching reduzierte Kosten mit nur kleinen Leistungsänderungen bei mittlerem/hohem Reasoning. Konsistentes Muster: LLM-basiertes Screening erfordert Kalibrierung für hohe Sensitivität.",
-    transfer:"Deutsche Autoren, europäisches Setting, methodologischer Befund unabhängig von System."
+    title:"Frühwarn-Modell für epidurale Abszesse bei Wirbelsäuleninfektion via ML",
+    sum:"Retrospektive Kohortenstudie zur Entwicklung und internen Validierung eines Random-Forest-Modells zur Vorhersage sekundärer epiduraler Abszesse (25 %) bei 240 Patienten mit eitrig pyogener Spondylitis mittels 6 Routineparametern verfügbar nach Aufnahme.",
+    result:"Random-Forest-Modell mit AUC 0,871 (95%-KI 0,760–0,982) im Testset (n=72), Genauigkeit 79,2 %, Sensitivität 83,3 %, Spezifität 77,8 %. Gute Kalibrierung (Brier-Score 0,108), Bootstrap-korrigierte AUC 0,872. Positive Net-Benefit in Schwellenwertbereich 0,05–0,70.",
+    transfer:"China, aber Parameter universal verfügbar; Modell für deutsches Kliniksetting adaptierbar."
   },
   {
-    journal:"BMC Med Educ", year:"2026", pmid:"43104461",
-    author:"Isaksson J et al.", pubdate:"26.11.2026",
+    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43104886",
+    author:"Sun Y et al.", pubdate:"13.11.2026",
     added:"28.11.2026",
-    title:"KI-Simulationspatienten zur Kommunikationstraining: Akzeptanz und Lerneffekt bei Studierenden",
-    sum:"Mixed-Methods-Studie mit 110 Medizinstudierenden in Schweden zum Erleben textbasierter KI-simulierter Patienten für Trainings schwieriger Gesprächssituationen (Alkohol, Adipositas) mit Likert-Fragen und qualitativer Analyse.",
-    result:"Hohe Zufriedenheit, wahrgenommene Hilfreichen und Relevanz; Studierende beschrieben Simulation als akzeptabel, lehrreich und als sicherer Lernraum. KI-Feedback wurde besonders geschätzt; schriftliches Format förderte Reflexion, reduzierte aber Realismus. Verbesserungsvorschläge: Sprachformat statt Text, mehr Szenarien.",
-    transfer:"Schweden – höherer Digitalisierungsgrad, aber pädagogisches Konzept und Akzeptanzfaktoren hier lehrreich."
+    title:"XGBoost-Modell zur Früherkennung von Fettlebererkrankung bei Typ-2-Diabetes",
+    sum:"Entwicklung und externe Validierung eines interpretablen XGBoost-Modells mit 12 Routinelaborparametern zur Identifikation metabolisch-assoziierter Steatose (MASLD) bei früh-diagnostiziertem Typ-2-Diabetes in 1.322 Patienten (67 % mit MASLD), unterteilt 7:3, externe Validierung in 515 Patienten von 4 Schwestereinrichtungen.",
+    result:"XGBoost internes Testset AUC 0,773 (95%-KI 0,721–0,824), externe Validierung AUC 0,753 (95%-KI 0,708–0,797). Stabiles Kalibrierverhalten, Brier-Score intern 0,169, extern 0,180. Führende Prädiktoren: Gesamtprotein, Globulin, Albumin, indirektes Bilirubin. Kostenlose Web-Kalkulator verfügbar.",
+    transfer:"China, aber Parameter universal; Modell für ambulante Diabetes-Versorgung in Klinik und Praxis einsetzbar."
   },
   {
-    journal:"BMC Oral Health", year:"2026", pmid:"43065017",
-    author:"Steybe D et al.", pubdate:"21.11.2026",
-    added:"20.11.2026",
-    title:"Deep Learning zur CT-Segmentierung von Kieferknocheninfiltration: Machbarkeit für OP-Planung",
-    sum:"Proof-of-Concept: Deep-Learning-Modell (MedNeXt in nnU-Net) zur automatisierten Mandibel- und Knocheninvasions-Segmentierung bei OSCC an 50 Patienten (30 Entwicklung, 20 Test).",
-    result:"Mandibel-Dice 0,965 (95% CI 0,961–0,969); Invasions-Dice 0,553 (95% CI 0,425–0,660) mit Präzision 0,742 und Recall 0,483. Vorhersagte Invasion überlappte CT-Referenz in 18/20 Fällen (90%); medianer Invasionsspannen-Unterschied 7,01 mm; mediane Endpunkt-Distanz 5,88 mm. Größere multizentrische Prospektivstudien nötig.",
-    transfer:"Deutsche Studie (München, Freiburg) an deutschem Patientenkollektiv, klinische Validierung noch ausstehend."
-  },
-  {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43104464",
-    author:"Allison R et al.", pubdate:"04.09.2026",
-    added:"28.11.2026",
-    title:"ChatGPT vs. Ärzte: Klinische Entscheidungsunterstützung in Echtzeit",
-    sum:"Vergleichende Bewertung von Antworten eines LLM-Chatbots und praktizierender Ärzte auf 285 real aufgetretene klinische Fragen aus ED, Station und ICU.",
-    result:"ChatGPT übertraf Ärzte in allen Bewertungskriterien: Genauigkeit, Relevanz, Verständlichkeit und Vollständigkeit (alle p&lt;0,01); Ärzte bewerteten ChatGPT-Antworten als sicherer und weniger verzerrt (p&lt;0,05). Evaluatoren identifizierten die Quelle mit 99,3% Genauigkeit.",
-    transfer:"USA-Studie, aber klinischer Nutzenbefund unabhängig von Versorgungssystem übertragbar."
-  },
-  {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43079444",
-    author:"Meier P et al.", pubdate:"01.09.2026",
-    added:"24.11.2026",
-    title:"CDSS mit Machine Learning zur Autoimmunerkrankungen-Diagnose und Risikostratifizierung",
-    sum:"Proof-of-Concept einer medizinischen Software, die heterogene klinische Daten integriert und ML-basierte Vorhersage mit interpretierbarem Mechanismus-Einblick für Autoimmunerkrankungen bietet.",
-    result:"Personalis zeigte Machbarkeit durch Integration verschiedener Datentypen und ML-Methoden zur Vorhersage mit Explainable-AI-Interpretierbarkeit; Ergebnisse unterstützen klinische Praxis, indem sie Faktoren hervorheben, die Vorhersageentscheidungen beeinflussen.",
-    transfer:"Deutsch-französisch-schweizer Verbundstudium mit deutschen Kliniken (Freiburg, Mainz)."
-  },
-  {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43104420",
-    author:"Chen D et al.", pubdate:"29.08.2026",
-    added:"28.11.2026",
-    title:"Vorhersage von Thromboembolien nach Wirbelkörperfrakturen mittels ML-Modell",
-    sum:"Entwicklung und Validierung eines Support-Vector-Machine-Modells zur VTE-Risikovorhersage in den ersten 24 h nach Aufnahme bei Patienten mit Rippen- und Wirbelfrakturen.",
-    result:"SVM-Modell erzielte AUC 0,900 (95% CI 0,865–0,934) in interner Validierung und 0,901 (95% CI 0,846–0,949) in externer Validierung mit Sensitivität 0,939 bzw. 0,955. Web-basierter Rechner implementiert Drei-Schichten-Risikostratifizierung (&lt;18%, 18–41,3%, ≥41,3%).",
-    transfer:"China, aber Prädiktoren (D-Dimer, Rückenmarkverletzung) international gebräuchlich und übertragbar."
+    journal:"J Orthop Surg Res", year:"2026", pmid:"43099672",
+    author:"Kharma N et al.", pubdate:"22.08.2026",
+    added:"27.11.2026",
+    title:"Lesbarkeit von KI-generierten vs. klinischen Patienteninformationen in der Orthopädie",
+    sum:"Vergleich der Lesbarkeit von ChatGPT-generierten Patientenmerkblättern mit Materialien britischer orthopädischer Fachgesellschaften mittels standardisierter Lesbarkeitsmetriken (FKGL, FRE, FORCAST, Dale-Chall, SMOG, Gunning Fog) an 134 Merkblättern.",
+    result:"KI-Texte waren signifikant kürzer (p &lt; 0,01), aber nicht leichter lesbar: Flesch Reading Ease durchgehend niedriger (p &lt; 0,01), FKGL bei Erkrankungen höher (10,0 vs. 8,7, p &lt; 0,01), Komplexitätsmetriken FORCAST und Dale-Chall erhöht (p &lt; 0,01). KI bot Prägnanz, aber keine konsistente Verbesserung der Verständlichkeit.",
+    transfer:"Großbritannien, vergleichbar mit deutschem Fachstand; Ergebnis zur LLM-Nutzung bei Patientenkommunikation übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2546,7 +2537,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "29.11.2026";
+const NEWS_STAND = "30.11.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
