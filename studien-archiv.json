@@ -52,6 +52,19 @@
   "aufgenommen": "2026-12-03"
  },
  {
+  "pmid": "43120492",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Zhang JM et al.",
+  "pubdate": "11.09.2026",
+  "added": "01.12.2026",
+  "transfer": "UK Biobank und chinesische Klinikdaten; Methodik und Risikomarker sollten europäisch validiert werden",
+  "title": "Machine Learning zur Früherkennung kognitiver Beeinträchtigung bei Herz- und Bluthochdruck-Patienten",
+  "sum": "Entwicklung und externe Validierung eines Random-Forest-Modells zur Vorhersage leichter kognitiver Beeinträchtigung bei Patienten mit koronarer Herzerkrankung und Hypertonie anhand klinischer Daten und Biomarker.",
+  "result": "Random Forest erzielte beste Performance: interne Validierung AUC 0,869, externe Validierung AUC 0,813 (Bangladesch, Pakistan). Wichtigste Prädiktoren: LDL-Cholesterin (4,0 mmol/l), systolischer Blutdruck (150 mmHg), HDL-Cholesterin (1,0 mmol/l). Online-Risikorechner entwickelt. Modell zeigt klinische Unterscheidungsfähigkeit zwischen kognitiv gesunden und beeinträchtigten Patienten.",
+  "aufgenommen": "2026-12-03"
+ },
+ {
   "pmid": "43118368",
   "journal": "J Med Internet Res",
   "year": "2026",

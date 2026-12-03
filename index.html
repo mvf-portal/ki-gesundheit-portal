@@ -2458,9 +2458,18 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:21 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"JMIR Med Inform", year:"2026", pmid:"43125591",
+    author:"Xu H et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Klinische Entscheidungsunterstützung in der Fertilitätsmedizin: Generalisierbarkeit ohne Modellanpassung",
+    sum:"Retrospektive Evaluierung des POvaStim-Systems (biology-based CDSS für Gonadotropin-Dosierung) zur Frage, ob ein für ein Protokoll trainiertes Modell ohne Neutraining auf andere Hormon-Präparate und GnRH-Protokolle übertragbar ist.",
+    result:"Frozen-Modell bei 12.243 Zyklen: Mittlerer Absoluter Fehler (MAE) 44–57 IE, systematische Differenzen -10 % bis +8 % vom tatsächlich verabreichten FSH. MAE nur 1,2–5,6 IE höher als gruppenspezifische Modelle und innerhalb des Äquivalenz-Schwellwerts für alle 6 Gruppen. Allerdings unterschieden sich in 9–55 % einzelner Empfehlungen &gt;25 IE. Prospektive Multizenter-Studien mit klinischen Outcomes erforderlich.",
+    transfer:"China (UK Biobank + chinesische Datenquellen), aber CDSS-Generalisierungsfrage und Dosier-Genauigkeit im klinischen Betrieb universal relevant."
+  },
   {
     journal:"JCO Clin Cancer Inform", year:"2026", pmid:"43125568",
     author:"Van Landschoot F et al.", pubdate:"02.12.2026",
@@ -2489,15 +2498,6 @@ const STUDIES = [
     transfer:"Niederlande und Belgien, vergleichbare Versicherungssysteme und Polypharmazie-Probleme wie Deutschland."
   },
   {
-    journal:"JMIR Med Inform", year:"2026", pmid:"43125591",
-    author:"Xu H et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Klinische Entscheidungsunterstützung in der Fertilitätsmedizin: Generalisierbarkeit ohne Modellanpassung",
-    sum:"Retrospektive Evaluierung des POvaStim-Systems (biology-based CDSS für Gonadotropin-Dosierung) zur Frage, ob ein für ein Protokoll trainiertes Modell ohne Neutraining auf andere Hormon-Präparate und GnRH-Protokolle übertragbar ist.",
-    result:"Frozen-Modell bei 12.243 Zyklen: Mittlerer Absoluter Fehler (MAE) 44–57 IE, systematische Differenzen -10 % bis +8 % vom tatsächlich verabreichten FSH. MAE nur 1,2–5,6 IE höher als gruppenspezifische Modelle und innerhalb des Äquivalenz-Schwellwerts für alle 6 Gruppen. Allerdings unterschieden sich in 9–55 % einzelner Empfehlungen &gt;25 IE. Prospektive Multizenter-Studien mit klinischen Outcomes erforderlich.",
-    transfer:"China (UK Biobank + chinesische Datenquellen), aber CDSS-Generalisierungsfrage und Dosier-Genauigkeit im klinischen Betrieb universal relevant."
-  },
-  {
     journal:"J Med Internet Res", year:"2026", pmid:"43118368",
     author:"Feher G et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
@@ -2506,20 +2506,29 @@ const STUDIES = [
     result:"CAGE-Cutoff ≥2 zeigte AUC 0,790–0,791 (konsistent über alle Analysemethoden), Sensitivität 68,6 %, Spezifität 80,6 %, positiver prädiktiver Wert 27,9 %, negativer prädiktiver Wert 95,9 %. Übereinstimmung mit PIUQ-Screening bescheiden (Cohen κ≈0,30). Alle Analytik-Pipelines (Mensch, ChatGPT-5.1, Grok) reproduzierten primäre Metriken identisch, KI-Systeme identifizierten zusätzliche Subskalen-Assoziationen ohne Auswirkung auf Klassifizierung.",
     transfer:"Ungarn, aber Methodik (Reproduzierbarkeit KI vs. Mensch) und Screening-Tool allgemein übertragbar."
   },
+  {
+    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43120492",
+    author:"Zhang JM et al.", pubdate:"11.09.2026",
+    added:"01.12.2026",
+    title:"Machine Learning zur Früherkennung kognitiver Beeinträchtigung bei Herz- und Bluthochdruck-Patienten",
+    sum:"Entwicklung und externe Validierung eines Random-Forest-Modells zur Vorhersage leichter kognitiver Beeinträchtigung bei Patienten mit koronarer Herzerkrankung und Hypertonie anhand klinischer Daten und Biomarker.",
+    result:"Random Forest erzielte beste Performance: interne Validierung AUC 0,869, externe Validierung AUC 0,813 (Bangladesch, Pakistan). Wichtigste Prädiktoren: LDL-Cholesterin (4,0 mmol/l), systolischer Blutdruck (150 mmHg), HDL-Cholesterin (1,0 mmol/l). Online-Risikorechner entwickelt. Modell zeigt klinische Unterscheidungsfähigkeit zwischen kognitiv gesunden und beeinträchtigten Patienten.",
+    transfer:"UK Biobank und chinesische Klinikdaten; Methodik und Risikomarker sollten europäisch validiert werden"
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "30.11.2026";
+const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ki-gesundheit";
 const RADAR_EIGENES = 2;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2026-12-11"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-11", "2027-01-07", "2027-01-07", "2027-01-25", "2027-02-11", "2027-01-07", "2027-01-07"], [], [], [], [], ["2026-12-14", "2026-12-02", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-02-26"]];
+const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "02.12.2026";
+const ZUL_STAND = "03.12.2026";
 const ZUL_EIGENE = 5;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
