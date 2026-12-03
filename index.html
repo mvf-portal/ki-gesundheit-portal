@@ -2458,71 +2458,53 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Dez. 2026, 03:16 Uhr";
+const SNAP_DATE = "3. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"J Med Internet Res", year:"2026", pmid:"43118372",
-    author:"Wolting J et al.", pubdate:"01.12.2026",
+    journal:"JCO Clin Cancer Inform", year:"2026", pmid:"43125568",
+    author:"Van Landschoot F et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Implementierung von elektronischen Patient-Reported Outcomes in Kliniken: Barrieren und Erfolgsfaktoren",
+    sum:"Qualitative Analyse von 64 Vorbesprechungen in neun europäischen Onkologiezentren zu IT-Hürden und Erfolgsfaktoren bei der Vorbereitung eines ePROM-Systems für klinische Routineanwendung.",
+    result:"Implementierung ist komplex und ressourcenintensiv: Längerer Entwicklungsbedarf, standortspezifische Anforderungen an Software-Flexibilität, regulatorische Komplexität (Ethik, Medizinprodukte-Klassifizierung, Datenteilung), teilweise unerwartete Kosten. Erfolgsermöglicher waren organisatorische Unterstützung, kontinuierliche Stakeholder-Beteiligung und Lernen von reifen Standorten. Ergebnis: Kein Einheitsmodell – adaptive, ortsabhängige Ansätze nötig.",
+    transfer:"Neun europäische Länder (Belgien, Norwegen, Dänemark, Spanien, Italien, Deutschland, Rumänien); sozialversicherungssysteme vergleichbar mit Deutschland."
+  },
+  {
+    journal:"Health Informatics J", year:"2026", pmid:"43123787",
+    author:"Ogbuagu E et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Ärzte und KI im NHS: Wissen, Vertrauen und Hürden zur Einführung",
+    sum:"Befragung von 104 Ärzten eines NHS-Vertrauensverhältnisses zu Vertrautheit, Vertrauen und Barrieren gegenüber KI-Anwendungen im klinischen Betrieb.",
+    result:"Über 80 % berichten niedrige Vertrautheit mit KI, etwa 75 % mangelndes Vertrauen. Hauptbedenken: Falschentscheidungen oder Bias (83 %), mangelnde Regulierung (73,4 %), ethische Fragen (72,3 %). Positive Haltung zur Idee, aber nur 54,6 % unterstützen KI-gestützte klinische Entscheidung mit ständiger Kontrolle. 90,5 % (95%-KI 83,0–94,9 %) hatten keine formale KI-Schulung. Administrative Anwendungen werden Diagnostik vorgezogen (95,7 % vs. 54,8 %).",
+    transfer:"UK-NHS, digitale Vorreiter, aber Erkenntnisse zu Implementierungshürden übertragbar."
+  },
+  {
+    journal:"Prim Health Care Res Dev", year:"2026", pmid:"43122401",
+    author:"Urbach A et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Telepharmacy in der Praxis: Bedarf und Anforderungen von Hausärzten und Apothekern",
+    sum:"Befragung von 83 Hausärzten und 82 Apothekern in Niederlanden und Belgien zu Bedarf, erwarteter Nutzungshäufigkeit und Anforderungen für einen Fern-Pharmazie-Konsultationsdienst bei Polypharmazie.",
+    result:"67 % der Hausärzte und 80 % der Apotheker sehen Bedarf für Telepharmacy. 24 % der Ärzte und 42 % der Apotheker würden das Angebot mindestens monatlich nutzen. 86 % der Ärzte und 94 % der Apotheker halten eine Rückmeldung innerhalb von drei Arbeitstagen für akzeptabel. Höchste Anforderungen: Lernmöglichkeiten, automatische Datenübernahme aus Patientenakten, keine Zusatzkosten für Patienten, Kontakt zum behandelnden Spezialist.",
+    transfer:"Niederlande und Belgien, vergleichbare Versicherungssysteme und Polypharmazie-Probleme wie Deutschland."
+  },
+  {
+    journal:"JMIR Med Inform", year:"2026", pmid:"43125591",
+    author:"Xu H et al.", pubdate:"02.12.2026",
+    added:"02.12.2026",
+    title:"Klinische Entscheidungsunterstützung in der Fertilitätsmedizin: Generalisierbarkeit ohne Modellanpassung",
+    sum:"Retrospektive Evaluierung des POvaStim-Systems (biology-based CDSS für Gonadotropin-Dosierung) zur Frage, ob ein für ein Protokoll trainiertes Modell ohne Neutraining auf andere Hormon-Präparate und GnRH-Protokolle übertragbar ist.",
+    result:"Frozen-Modell bei 12.243 Zyklen: Mittlerer Absoluter Fehler (MAE) 44–57 IE, systematische Differenzen -10 % bis +8 % vom tatsächlich verabreichten FSH. MAE nur 1,2–5,6 IE höher als gruppenspezifische Modelle und innerhalb des Äquivalenz-Schwellwerts für alle 6 Gruppen. Allerdings unterschieden sich in 9–55 % einzelner Empfehlungen &gt;25 IE. Prospektive Multizenter-Studien mit klinischen Outcomes erforderlich.",
+    transfer:"China (UK Biobank + chinesische Datenquellen), aber CDSS-Generalisierungsfrage und Dosier-Genauigkeit im klinischen Betrieb universal relevant."
+  },
+  {
+    journal:"J Med Internet Res", year:"2026", pmid:"43118368",
+    author:"Feher G et al.", pubdate:"01.12.2026",
     added:"01.12.2026",
-    title:"SAFE-AI-Framework: Praktische Anleitung zur Bewertung und Implementierung von KI-Tools in der Hausarztpraxis",
-    sum:"Entwicklung eines 5-stufigen, sicherheitsorientierten Frameworks zur Auswahl und Integration von KI-Systemen in Workflow und Betrieb von Hausarztpraxen, mit Schwerpunkt auf Risikobewertung.",
-    result:"Das Framework bietet strukturierte Checklisten für Use-Case-Identifikation, Sicherheitsrisiken, Produktvergleich und lokale Validierungsplanung. Illustratives Beispiel einer Praxis in Ontario zeigt praktische Anwendbarkeit zur besseren Entscheidungsfindung bei KI-Procurement.",
-    transfer:"Kanadisches Beispiel, aber primärversorgungsspezifisch und workflow-zentriert; Validierung in realen Praxen ausstehend."
-  },
-  {
-    journal:"JMIR Form Res", year:"2026", pmid:"43118384",
-    author:"Nardi W et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"Angst-App in Suchtbehandlung: Längsfristliche Nutzungsstudie zu Akzeptanz und Integration in bestehende Versorgung",
-    sum:"Längsqualitative Studie mit 24 Erwachsenen, die eine Angst-fokussierte App (Unwinding Anxiety) während aktiver Suchtbehandlung in drei Settings (peer-led, Pharmakotherapie, ambulante Psychotherapie) nutzten; 60 Interviews über 2 Monate zu Akzeptanz, Praktikabilität und Angemessenheit.",
-    result:"App-Features (Bildungsmodule, Emotions-Check-in, Stress-Test) wurden als nützlich bewertet; Teilnehmer verknüpften sie mit verbessertem Gegenwartsbewusstsein und reduzierter Reizkohärenz. Längsdesign enthüllte dynamische Verschiebungen (anfängliche negative Erwartungen lösten sich auf). Teilnehmer wünschten sich stärkeren Sucht-Fokus neben Angst-Inhalten; App als wertvollste Quelle für evidenzbasierte Schritt-für-Schritt-Unterstützung parallel zu Regelversorgung.",
-    transfer:"USA, aber eHealth-Integrationsergebnisse in multiplen Behandlungssettings aussagekräftig für deutsche mHealth-Implementierung."
-  },
-  {
-    journal:"Crit Care Nurse", year:"2026", pmid:"43118188",
-    author:"Jacques D et al.", pubdate:"01.12.2026",
-    added:"01.12.2026",
-    title:"EHR-Makros zur Reduktion von Dokumentationsaufwand: Pilot-Qualitätsverbesserung auf Intensivstation",
-    sum:"Qualitätsverbesserungsprojekt an einer US-Klinik mit 89 Intensivflegekräften, die an Schulung zu Flow-Sheet-Makros teilnahmen (vordefinierte Werte für häufige Dokumentationsaufgaben); Messungen vor und nach Implementierung mit Surveys und Zeitstudien.",
-    result:"Mittlere Anzahl der per Makro eingegebenen Werte stieg signifikant; durchschnittliche Zeit in Flow-Sheet-Aktivitäten sank statistisch signifikant. Anteil der Pflegekräfte, die nach Schicht dokumentieren mussten, fiel von 54 % (48/70) auf 17 % (12/89). 87 % (61/70) bewerteten Schulung als exzellent. Champion-led-Training erhöhte Adoption und verbesserte Dokumentationserlebnis deutlich.",
-    transfer:"USA, aber Dokumentationslast und Workflow-Verbesserung durch strukturierte EHR-Templates universell relevant."
-  },
-  {
-    journal:"JMIR Perioper Med", year:"2026", pmid:"43116769",
-    author:"Thai L et al.", pubdate:"30.11.2026",
-    added:"01.12.2026",
-    title:"CARES-ML: Barrieren und Erfolgsfaktoren bei der Adoption eines Risikovorhersage-Algorithmus im OP-Betrieb",
-    sum:"Qualitative Studie zu Wahrnehmung, Hindernissen und Ermöglichungsfaktoren für die Nutzung von CARES-ML (ML-Modell zur Vorhersage von Mortalität und ICU-Aufenthalt &gt;24h) durch 27 Pflegefachpersonen und Ärzte in einer Klinik.",
-    result:"CARES-ML wurde als vielversprechend für mehrdeutige Fälle angesehen, aber als eingeschränkt nützlich in Routinefällen. Haupthindernisse: unklare Handlungsrichtlinien, generische Risikoausgaben ohne Mehrwert, unzureichende Transparenz, fragmentierte Benutzeroberfläche und Rollen-Unklarheit. Erfolgreiche Implementierung erfordert klare Direktiven, Workflow-Integration und konsistente Schulung.",
-    transfer:"Singapur, aber strukturelle Erkenntnisse zu klinischer Adoption und Workflow-Integration sind übertragbar."
-  },
-  {
-    journal:"Nat Commun", year:"2026", pmid:"43113683",
-    author:"Nakhli R et al.", pubdate:"30.11.2026",
-    added:"30.11.2026",
-    title:"Deep Learning aus Standard-Histologie vorhersagt PARP-Inhibitor-Ansprechen bei Ovarialkarzinom",
-    sum:"AI-Framework zur Vorhersage von PARP-Inhibitor-Ansprechen direkt aus Routine-Hämatoxylin-Eosin-Färbungen ovarialhistologischer Präparate, trainiert auf 519 Platin-Taxan-behandelten Patienten mit Validierung in zwei unabhängigen Kohorten (3.905 Patienten) und Anwendung auf 118 BRCA-Wildtyp-Patientinnen unter Niraparib.",
-    result:"Das Modell stratifiziert Patientinnen in Risikogruppen basierend auf Gesamtüberleben über alle Zentren hinweg. Bei BRCA-Wildtyp-Niraparib-Kohorte (n=118) sind Risikovorhersagen mit progressionsfreiem und Gesamtüberleben assoziiert, unabhängig von klinischen Kovariablen. Erstmalige Demonstration, dass PARP-Inhibitor-Ansprechen bei HGSOC direkt aus Routinepräparaten vorhergesagt werden kann.",
-    transfer:"Internationale Kohorte mit Beteiligung deutscher und schweizer Zentren; externe Validierung erfolgt; klinische Anwendbarkeit noch zu zeigen."
-  },
-  {
-    journal:"Age Ageing", year:"2026", pmid:"43111277",
-    author:"Selman LE et al.", pubdate:"31.10.2026",
-    added:"30.11.2026",
-    title:"Entscheidungsunterstützung bei Nierenkrankheit: Qualitative Studie zu personalisierten Gesprächen in vier britischen Zentren",
-    sum:"Mehrzentrische qualitative Studie mit Videoaufnahmen von 110 Konsultationen, Interviews mit 22 Klinikern, 19 Patienten und 9 Begleitpersonen in vier Nierenzentren zu Barrieren und Facilitatoren für personenzentrierte Entscheidungsunterstützung zwischen Dialyse und konservativer Behandlung.",
-    result:"Dialyse wurde als Standard präsentiert, konservative Behandlung marginalisiert. Kliniker waren emotional avoidant bei Prognoseunklarheit; Patienten empfanden Gespräche als unpersönlich. Organisatorische Faktoren (Zeit, Kontinuität, Palliativmedizin-Integration, Terminology, Zugang zu Dolmetscher) waren entscheidend; Training allein nicht ausreichend.",
-    transfer:"Britisches NHS-System, Erkenntnisse zu personenzentriertem Entscheidungs-Workflow relevant auch für Deutschland."
-  },
-  {
-    journal:"BMC Prim Care", year:"2026", pmid:"43114193",
-    author:"Díaz Vera AS et al.", pubdate:"10.09.2026",
-    added:"01.12.2026",
-    title:"Machine-Learning-Modelle für Screening diabetischer Komplikationen in der Hausarztpraxis",
-    sum:"Entwicklung und interne Validierung von Machine-Learning-Modellen zur Identifikation von dokumentierten diabetischen Retinopathien und Nephropathien anhand routinemäßig in der Primärversorgung erhobener Daten.",
-    result:"Random-Forest-Modelle erreichten für dokumentierte diabetische Retinopathie eine AUC von 0,838 (95%-KI 0,803–0,870) versus 0,795 für logistische Regression (p = 0,002). Für Nephropathie war die Diskriminationsfähigkeit geringer (AUC 0,687–0,702). Die Modelle zeigen moderate Fähigkeit zur Fallidentifikation, ersetzen aber nicht die leitliniengerechten Screening-Programme.",
-    transfer:"Spanische Primärversorgungsdaten, vergleichbare Dokumentationssysteme; externe Validierung erforderlich."
+    title:"CAGE-Fragebogen für digitale Überlastung: Performance und Reproduzierbarkeit durch KI-Analyse",
+    sum:"Cross-sectional-Studie bei 355 Industriebeschäftigten: Validierung des 4-Item-CAGE-Fragebogens zur Screening problematischer Internetnutzung und Vergleich der Ergebnisse zwischen manueller statistischer Analyse und drei KI-Systemen (ChatGPT, Grok).",
+    result:"CAGE-Cutoff ≥2 zeigte AUC 0,790–0,791 (konsistent über alle Analysemethoden), Sensitivität 68,6 %, Spezifität 80,6 %, positiver prädiktiver Wert 27,9 %, negativer prädiktiver Wert 95,9 %. Übereinstimmung mit PIUQ-Screening bescheiden (Cohen κ≈0,30). Alle Analytik-Pipelines (Mensch, ChatGPT-5.1, Grok) reproduzierten primäre Metriken identisch, KI-Systeme identifizierten zusätzliche Subskalen-Assoziationen ohne Auswirkung auf Klassifizierung.",
+    transfer:"Ungarn, aber Methodik (Reproduzierbarkeit KI vs. Mensch) und Screening-Tool allgemein übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2547,7 +2529,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "02.12.2026";
+const NEWS_STAND = "03.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},

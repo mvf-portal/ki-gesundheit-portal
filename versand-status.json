@@ -1,32 +1,30 @@
 {
  "hub": "Knowledge-Hub Digitalisierung, KI & Gesundheit",
  "domain": "ki.m-vf.de",
- "datum": "2026-12-02",
+ "datum": "2026-12-03",
  "stand": "terminiert",
- "titel": "MVF KI-Newsletter 02.12.2026",
- "betreff": "Neueste Studien - Digitalisierung, KI und Gesundheit – 2. Dezember 2026",
- "anzahl": 7,
+ "titel": "MVF KI-Newsletter 03.12.2026",
+ "betreff": "Neueste Studien - Digitalisierung, KI und Gesundheit – 3. Dezember 2026",
+ "anzahl": 5,
  "pmids": [
-  "43118384",
-  "43118372",
-  "43118188",
-  "43116769",
-  "43114193",
-  "43113683",
-  "43111277"
+  "43125591",
+  "43125568",
+  "43123787",
+  "43122401",
+  "43118368"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100297",
- "termin_utc": "2026-12-02T09:00:00+00:00",
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100321",
+ "termin_utc": "2026-12-03T09:00:00+00:00",
  "empfaenger": 33,
- "listengroesse": 5839,
+ "listengroesse": 5841,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 95,
+  "bekannt": 93,
   "pool": 51,
-  "gewaehlt": 7,
-  "neu": 7
+  "gewaehlt": 5,
+  "neu": 5
  },
  "rubriken": {
   "radar": "2eaf0259475b52bc",
