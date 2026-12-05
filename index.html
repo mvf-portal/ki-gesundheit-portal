@@ -2458,62 +2458,62 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "5. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Front Public Health", year:"2026", pmid:"43129194",
-    author:"Yin H et al.", pubdate:"18.11.2026",
+    journal:"Front Immunol", year:"2026", pmid:"43129046",
+    author:"Hu X et al.", pubdate:"18.11.2026",
     added:"03.12.2026",
-    title:"eHealth-Literalität und Selbstwirksamkeit bei Herzpatienten: drei Leistungsprofile",
-    sum:"Latent-Profile-Analyse identifiziert heterogene eHealth-Literalität bei Herzpatienten und untersucht Zusammenhänge mit Selbstwirksamkeit und Eigenmanagement.",
-    result:"Drei Profile: niedrig (24,1 %), mittel (39,7 %), hoch (36,2 %); Hochliteratur-Profil zeigte signifikant höhere Selbstwirksamkeit (p &lt; 0,001) und besseres Selbstmanagement (p &lt; 0,001) als beide andere Profile.",
-    transfer:"China; eHealth-Strategien sollten digitale Kompetenzen berücksichtigen"
+    title:"Deep Learning zur Vorhersage von Immunchemotherapie-Response beim Speiseröhrenkrebs",
+    sum:"Entwicklung und Validierung eines Deep-Learning-Modells (Habitat-Former) zur Vorhersage von pathologischer vollständiger Remission nach neoadjuvanter Immunochemotherapie bei Speiseröhrenkrebs anhand longitudinaler CT-Bilder und Habitat-Clustering.",
+    result:"Das Modell erreichte AUCs von 0,917 (Trainingskohorte), 0,831 (interne Testkohorte) und 0,816 (externe Testkohorte). In Überlebenanalysen unterschieden sich modellierte Gruppen signifikant in progressionsfreiem Überleben und Gesamtüberleben (p = 0,0076 bzw. p = 0,037 in der Trainingskohorte).",
+    transfer:"China; externe Validierung in zweiter chinesischer Kohorte durchgeführt"
   },
   {
-    journal:"Front Neurol", year:"2026", pmid:"43128793",
-    author:"Vejrychová S et al.", pubdate:"18.11.2026",
+    journal:"Front Immunol", year:"2026", pmid:"43128770",
+    author:"Kim J et al.", pubdate:"18.11.2026",
     added:"03.12.2026",
-    title:"AI-Chatbots für MS-Information: 26 % der Patienten, 39 % der Ärzte nutzen sie",
-    sum:"Befragung untersucht Nutzung von KI-Chatbots (überwiegend ChatGPT) für MS-Information und Faktoren, die Verwendung vorhersagen.",
-    result:"26,3 % der 757 Patienten und 39,3 % der 122 Ärzte nutzten Chatbots; Nutzung bei Patienten mit jüngerem Alter und kürzerer Erkrankungsdauer assoziiert (p &lt; 0,001 bzw. p = 0,002); Ärzte verifizieren häufiger (ChatGPT 82,9 % bzw. 91,7 %).",
-    transfer:"Tschechien, vergleichbare Versorgungsstruktur; Bildung zur kritischen Einschätzung von KI-Text erforderlich"
+    title:"AI-generierte virtuelle Multiplex-Immunfluoreszenz zur Analyse des Tumor-Immunmilieus",
+    sum:"Anwendung von AI-generierter virtueller Multiplex-Immunfluoreszenz (GigaTIME Deep-Learning-Modell) auf H&amp;E-Gewebebilder von 513 Ovarialkarzinomen zur Dekodierung des räumlichen Tumor-Immunmilieus ohne zusätzliche Gewebekonsum.",
+    result:"Nach Zellularitäts-Normalisierung differierten CD8, CD20, CD4 und CD138 zwischen Histotypen. Identified wurden: Clear-Cell-Karzinome zeigten höchste reife TLA-Proportion, aber niedrigsten CCR (p=0,041); High-Grade-Seröse zeigte höchste CCR. Zwei Marker-Level-Ausfälle: Ki-67 trennte High-Grade nicht von Low-Grade (p=0,273); CD3-CD8-Korrelation schwach/negativ (ρ=-0,29–-0,02). Autoren: Befunde hypothesis-generierend, Validierung gegen tissue-basierte mIF erforderlich.",
+    transfer:"Südkorea; Methode für Deutsche Referenzpathologie-Zentren anwendbar"
   },
   {
-    journal:"Crit Care", year:"2026", pmid:"43127502",
-    author:"Zou T et al.", pubdate:"12.09.2026",
+    journal:"Diagn Microbiol Infect Dis", year:"2026", pmid:"43078036",
+    author:"Kayali D et al.", pubdate:"17.11.2026",
+    added:"24.11.2026",
+    title:"Machine Learning zur Steuerung von Multiplex-PCR-Tests im Gastrointestinaltrakt",
+    sum:"Proof-of-Concept-Studie zur Vorhersage von Multiplex-Nukleinsäure-Amplifikationstest (mNAT)-Ergebnissen mittels Machine Learning aus klinischen Routinedaten, um unangemessene Tests zu reduzieren (diagnostische Stewardship).",
+    result:"Random Forest Classifier erreichte im unabhängigen Testset (n=98) Sensitivität 93%, Spezifität 19%, AUC 0,765. Falsch-negative Fälle zeigten Wahrscheinlichkeiten nahe der Schwelle, deutend auf diagnostische Unsicherheit statt Modellversagen. Autoren schlussfolgern: Modell kann mNAT-Ergebnisse mit klinisch kohärentem Verhalten vorhersagen; prospektive Validierung in größerer Kohorte erforderlich.",
+    transfer:"Frankreich, 17 Krankenhäuser; Konzept auf deutsches Labornetzwerk übertragbar"
+  },
+  {
+    journal:"Radiat Oncol", year:"2026", pmid:"43127634",
+    author:"Shi Z et al.", pubdate:"12.10.2026",
     added:"02.12.2026",
-    title:"KI-gestützte Magenmotilität vorhersagt Magen-Darm-Dysfunktion nach Hirnverletzung",
-    sum:"Prospektive Kohortenstudie nutzt KI-basierte Ultraschallsegmentierung zur Klassifikation von Magenbewegungsmustern und korreliert mit klinischen Dysfunktions-Scores und Herzfrequenzvariabilität.",
-    result:"Gastroparese-ähnliches Muster (37,6 % der Tage) assoziiert mit höherem Dysfunktions-Score (adjustiertes β = 0,293, p = 0,045) und erhöhter Odds für Dysfunktion (aOR = 1,991, p = 0,030) versus reguläres Muster.",
-    transfer:"China (3 Zentren), prospektiv; Methode auf andere ICU-Populationen übertragbar"
+    title:"Deep Learning zur Vorhersage von Strahlentoleranzreaktionen der Haut in Echtzeit",
+    sum:"Prospektive Entwicklung eines spatio-temporalen Deep-Learning-Modells zur Früherkennung von Grad-≥2-Radiodermitis während Brustkrebs-Bestrahlung mittels standardisierter Hautfotografien.",
+    result:"Modell erzielte AUC 0,9129 (95%-CI 0,8893–0,9345), Sensitivität 0,8556, Spezifität 0,8386. Dynamische Analysen zeigten AUC ~0,80 bereits in Woche 3 (vor klinisch manifester Dermatitis), Peak-Performance in Woche 5 (AUC 0,8931). Ablations-Analysen bestätigten Notwendigkeit beider räumlicher und zeitlicher Komponenten.",
+    transfer:"China; Methode zur Hautbildanalyse auf deutsche Strahlentherapie-Zentren übertragbar"
   },
   {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43127449",
-    author:"Duygu-Yildiz E et al.", pubdate:"12.09.2026",
+    journal:"Int J Colorectal Dis", year:"2026", pmid:"43127093",
+    author:"Hamid M et al.", pubdate:"12.09.2026",
     added:"02.12.2026",
-    title:"Deep Learning identifiziert Prädiktoren für Therapieabbruch beim Beckenbodentraining",
-    sum:"Deep-Learning-Modell mit SHAP-Interpretierbarkeit analysiert klinische und soziodemografische Faktoren für Abschluss eines 8-Wochen-Beckenbodentrainings bei Harninkontinenz.",
-    result:"Modell erreichte 85,3 % Genauigkeit; Symptomwahrnehmung (Nässe, Lachen) und Erkrankungskomplexität waren Hauptprädiktoren; Mix-Inkontinenz und höhere Kinderzahl reduzten Abschlussrate erheblich; nur 29,7 % schlossen ab.",
-    transfer:"Türkei; Muster zur frühen Risikokennzeichnung für Versorgungssysteme nutzbar"
+    title:"Machine Learning für Konsistenzprüfung in Tumorkonferenzen: Modellierung von Behandlungsentscheidungen",
+    sum:"Prospektive Evaluierung von Machine-Learning-Modellen zur Vorhersage von Tumorkonferenzbeschlüssen (MDT-Konkordanz) beim kolorektalen Karzinom, gemessen an 250 konsekutiven Patienten mit routineerfassten Variablen.",
+    result:"Random Forest, Gradient Boosting und Neural Networks erreichten in der finalen Testgruppe perfekte Konkordanz (1,00; 95%-CI 0,929–1,000). SHAP-Analysen identifizierten Tumorsitz, neoadjuvante Therapie und TNM-Staging als führende Prädiktoren. Modellierte Opportunitätskosten: £26.575–£42.320 pro 100 Patienten je nach Adoptionsrate.",
+    transfer:"UK-Daten, vergleichbar mit deutschem Versorgungssystem (MDT-Standard)"
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43120445",
-    author:"Kalip K et al.", pubdate:"11.09.2026",
-    added:"01.12.2026",
-    title:"Machine Learning zur Vorhersage von Atemwegsinfektionen mit Google Trends und Wetterdaten",
-    sum:"Studie kombiniert Routineüberwachung mit Google Trends und Wettervariablen, um Atemwegsinfektionen eine bis zwei Wochen vorab auf Bezirksebene vorherzusagen.",
-    result:"Modelle erreichten medianen R² von 0,45 für Eins-Wochen-Prognosen; 92,8 % der Bezirke erfüllten die Zuverlässigkeitsschwelle (MAPE &lt; 50 %). Einfache Modelle wie Ridge Regression schnitten ähnlich ab wie komplexere Verfahren; Google Trends ergänzten Situationsbewusstsein für zeitnahe Entscheidungen.",
-    transfer:"Türkei, öffentliche Gesundheitsdaten; Methode auf andere Länder übertragbar"
-  },
-  {
-    journal:"BMC Health Serv Res", year:"2026", pmid:"43127440",
-    author:"Dourado ADS et al.", pubdate:"11.09.2026",
+    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43127432",
+    author:"Wang S et al.", pubdate:"12.09.2026",
     added:"02.12.2026",
-    title:"App-gestützte Telekonsultation zur Mundkrebsdiagnose spart Kosten im SUS",
-    sum:"Modell vergleicht Kosten und Effektivität von zahnärztlicher Telekonsultation zwischen Primärversorgung und Spezialisten versus Vor-Ort-Untersuchung in der brasilianischen Gesundheitssicherung.",
-    result:"Telekonsultation war kostensparend (R$ 128,36 pro Patient) und marginal effektiver (0,0011 QALY-Zugewinn); Telekonsultation war in 96 % der Monte-Carlo-Simulationen dominant, bei reduziertem Zugang und diagnostischer Verzögerung.",
-    transfer:"Brasilien; übertragbar für Systeme mit Spezialistenmangel und Zugangsbarrieren"
+    title:"Unified Deep Learning für klinische Entscheidungsunterstützung in der Kinderheilkunde",
+    sum:"Entwicklung eines einheitlichen Deep-Learning-Frameworks zur automatisierten Vorhersage und Klassifikation von Kindererkrankungen aus elektronischen Patientenakten von 178.601 pädiatrischen Patienten.",
+    result:"Das Framework ermöglichte zuverlässige Klassifikation von Kindererkrankungen mit klinisch plausiblen Vorhersagen. Ein neu entwickeltes Netzwerk, das lokale und fernreichende Abhängigkeiten erfasst, verbesserte die Vorhersagegenauigkeit gegenüber Standardarchitekturen. Rahmenwerk zeigt Potential zur Reduktion diagnostischer Unsicherheit und Verbesserung der Ressourcenallokation.",
+    transfer:"China; Design und Methodik auf deutsches EHR-System übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2538,7 +2538,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "04.12.2026";
+const NEWS_STAND = "05.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
