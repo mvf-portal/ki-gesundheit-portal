@@ -2458,62 +2458,17 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "8. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "9. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Hum Factors", year:"2026", pmid:"43138467",
-    author:"Kulkova J et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"Psychosoziale Faktoren der digitalen Gesundheitstool-Nutzung bei chronischen Erkrankungen",
-    sum:"Querschnittsstudie in 4 Ländern (Frankreich, UK, Schweden, USA) mit 970 Teilnehmern (Diabetes/Krebs), die Psychosoziale Faktoren mit Nutzung digitaler Gesundheitstools mittels Extended UTAUT-Framework untersuchte.",
-    result:"Effort Expectancy (OR 1,50, p=0,003) und Vertrauen in Unternehmen (OR 1,42, p&lt;0,001) waren unabhängig mit Toolnutzung assoziiert. Diabetes allein vs. nur Krebs zeigte OR 3,63 (p&lt;0,001). Nutzung war nahezu universell, aber kontextabhängig.",
-    transfer:"Mehrländerstudie mit europäischen Ländern; Erkenntnisse zu Adoption digital unterstützter Chroniker-Versorgung übertragbar."
-  },
-  {
-    journal:"J Med Internet Res", year:"2026", pmid:"43138435",
-    author:"Wang Y et al.", pubdate:"04.12.2026",
-    added:"04.12.2026",
-    title:"Mobile und tragbare Sensoren mit Machine Learning zur Autismus-Früherkennung",
-    sum:"Systematischer Review mit 3-Level-Meta-Analyse von 22 Studien (N=3.597 Teilnehmer) zur Genauigkeit von ML-Modellen auf Sensor- und Mobiltelefonsdaten für Autismus-Spektrum-Erkennung.",
-    result:"Gepoolte Sensitivität 0,810 (95%-KI 0,743–0,863), Spezifität 0,867 (95%-KI 0,668–0,955), Diagnostisches Odds Ratio 17,16 (4,73–62,33). Performance vergleichbar mit etablierten Screening-Tools; Alter, Region und Gerätetyp waren Heterogenitätsquellen. Obere Schätzung durch Convenience-Samples.",
-    transfer:"Deutschland und Schweiz unter Autoren; Design mit 3-Level-Modellierung methodisch robust für digitale Gesundheitsforschung."
-  },
-  {
-    journal:"JMIR Form Res", year:"2026", pmid:"43136147",
-    author:"Patel D et al.", pubdate:"01.12.2026",
-    added:"04.12.2026",
-    title:"Elektronische Entscheidungsunterstützung für Dysglykämie-Management in der Psychiatrie",
-    sum:"Mixed-Methods-Machbarkeitsstudie eines eCDSS in Londoner psychiatrischen Stationen (5 Wochen Prä-, 4 Monate Intervention, 2 Stationen mit eCDSS) zur Erkennung und Behandlung von Dysglykämie bei Patienten mit schweren psychischen Erkrankungen.",
-    result:"Prä-Intervention: weniger als die Hälfte der 15 Kliniker kannten Diabetes-Leitlinien, nur 3 fühlten sich sicher in Medikamenten-Initiation. Post-Intervention (n=8): 7 stimmten zu oder stimmten stark zu, dass eCDSS ihnen half (Nutzungsbereitschaft). Benutzerfreundlichkeit, klare Alerts, verbessertes Screening und Vertrauen in Behandlung berichtet; unvollständige EHR-Integration als Implementierungsbarriere identifiziert.",
-    transfer:"Großbritannien, aber psychiatrisches Sektor-Setting und digitale Lückenprobleme relevant für deutsche Kliniken."
-  },
-  {
-    journal:"JMIR Form Res", year:"2026", pmid:"43113546",
-    author:"Goyal K et al.", pubdate:"27.11.2026",
-    added:"30.11.2026",
-    title:"Nutzung von General-Purpose-KI durch Medizinstudierende zum Üben der Anamneseerhebung",
-    sum:"Querschnittssurvey von 25 klinischen Medizinstudierenden an UK-Medizinschule zur Selbstnutzung von General-Purpose-KI-Tools (wie ChatGPT) für Praxis der OSCE-Anamneseerhebung.",
-    result:"Die meisten Studierenden experimentierten mit KI, aber wenige nutzten sie regelmäßig. Studierende rankten General-Purpose-KI zuletzt unter anderen Lernressourcen, begründet mit mangelnder Realitätsnähe und unzuverlässigem Feedback. Nutzung insgesamt niedrig und unregelmäßig.",
-    transfer:"Großbritannien; Befund zur geringen Adoption von General-Purpose-KI in medizinischer Ausbildung ist systemübergreifend relevant."
-  },
-  {
-    journal:"Int J Med Inform", year:"2026", pmid:"43067012",
-    author:"Maida E et al.", pubdate:"19.11.2026",
-    added:"21.11.2026",
-    title:"Telerehabilitation und Teleassessment bei seltenen neurologischen Erkrankungen im Kindesalter",
-    sum:"PROSPERO-registrierter systematischer Review (ERN-RND) mit 16 Studien zu Telerehabilitation und Teleassessment bei Kindern und Jugendlichen (≤18 Jahre) mit seltenen neurologischen Erkrankungen (hauptsächlich neuromuskulär).",
-    result:"13 Studien zu Telerehabilitation (n=316 Intervention, n=113 Kontrolle), 3 zu Teleassessment (n=94). Telerehabilitation zeigte Verbesserung oder Stabilisierung in motorischen, respiratorischen, kognitiven und funktionalen Outcomes; globale Maße zeigten begrenzte kurzfristige Veränderung. Machbarkeit, Adhärenz und Akzeptanz allgemein günstig, keine Major-Sicherheitsbedenken berichtet. Teleassessment zeigte gute Zuverlässigkeit/Übereinstimmung mit In-person-Motorik-Assessment.",
-    transfer:"Europäisches Netzwerk seltener Neurologischer Erkrankungen (ERN-RND); vergleichbare Versorgungsstrukturen mit deutschsprachigen Systemen."
-  },
-  {
-    journal:"BJS Open", year:"2026", pmid:"43138507",
-    author:"Cicerone O et al.", pubdate:"03.11.2026",
-    added:"04.12.2026",
-    title:"Machine Learning zur Vorhersage der postoperativen Verweildauer nach Leberresektion",
-    sum:"Entwicklung und Validierung von Machine-Learning-Modellen zur Vorhersage verlängerter postoperativer Liegedauer (&gt;7 Tage) nach Leberresektion wegen hepatozellulärem Karzinom anhand von 6.677 italienischen Patienten.",
-    result:"Random-Forest-Modelle erreichten AUC von 0,795 (präoperativ), 0,837 (mit intraoperativen Variablen) und 0,867 (mit postoperativen Faktoren). Ein interaktiver klinischer Rechner wurde entwickelt. Dynamische Risiksstratifizierung kann Ressourcenallokation optimieren.",
-    transfer:"Italien, vergleichbares Versicherungssystem; europäische Daten und Workflow relevant für Deutschland."
+    journal:"PLoS Med", year:"2026", pmid:"43153479",
+    author:"Gustafson LW et al.", pubdate:"08.12.2026",
+    added:"08.12.2026",
+    title:"KI-gestützte Bewertung von p16/Ki-67-Doppelfärbung zur Triage HPV-positiver Frauen",
+    sum:"Prospektive Validierungsstudie an 2.959 dänischen HPV-positiven Frauen zur automatisierten KI-basierten Bewertung von Zervixabstrichen im Vergleich zu manueller Auswertung und Zytologie.",
+    result:"KI-gestützte und manuelle Auswertung erreichten identische Sensitivität (91,2 %) und vergleichbare Spezifität (61,3–62,4 %) für CIN3+, beide überlegen gegenüber Zytologie (Sensitivität 72,6 %, Spezifität 75,9 %). KI-Auswertung reduzierte Bearbeitungszeit pro Objektträger von 1,92 auf 0,13 Minuten. Risiko für Erkrankung nach negativem Test sank von 5,1 % (Zytologie) auf 2,1 % (p16/Ki-67).",
+    transfer:"Dänemark, europäische Screening-Struktur, vergleichbare Anforderungen an Versorgungsqualität"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2538,7 +2493,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "08.12.2026";
+const NEWS_STAND = "09.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
