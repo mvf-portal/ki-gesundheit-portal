@@ -2458,7 +2458,7 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "9. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "9. Dez. 2026, 05:21 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
@@ -2469,6 +2469,51 @@ const STUDIES = [
     sum:"Prospektive Validierungsstudie an 2.959 dänischen HPV-positiven Frauen zur automatisierten KI-basierten Bewertung von Zervixabstrichen im Vergleich zu manueller Auswertung und Zytologie.",
     result:"KI-gestützte und manuelle Auswertung erreichten identische Sensitivität (91,2 %) und vergleichbare Spezifität (61,3–62,4 %) für CIN3+, beide überlegen gegenüber Zytologie (Sensitivität 72,6 %, Spezifität 75,9 %). KI-Auswertung reduzierte Bearbeitungszeit pro Objektträger von 1,92 auf 0,13 Minuten. Risiko für Erkrankung nach negativem Test sank von 5,1 % (Zytologie) auf 2,1 % (p16/Ki-67).",
     transfer:"Dänemark, europäische Screening-Struktur, vergleichbare Anforderungen an Versorgungsqualität"
+  },
+  {
+    journal:"JMIR Form Res", year:"2026", pmid:"43152808",
+    author:"Weese D et al.", pubdate:"08.12.2026",
+    added:"08.12.2026",
+    title:"FHIR-native Plattform für Multimodal-Datenerfassung in digitaler Gesundheitsforschung",
+    sum:"Entwicklung und Einsatz einer webbasierten Studienmanagement-Plattform (D4L Collect) mit mobiler App für die Integration von Wearable-Daten, Fragebögen und klinischen Messungen nach FHIR-Standard, getestet in einer prospektiven Stroke-Rehabilitationsstudie mit 108 eingeschlossenen Patienten.",
+    result:"In der Sensor-S-Studie konnte die Plattform 1487 aktive Aufzeichnungssessionen (13 h 20 min) und kontinuierliche Sensordaten von 109 Geräten (10.611 Stunden in-stationär, 4408 Stunden nach Entlassung) aggregieren. Das System ermöglichte Forschern die Studienkonfiguration ohne Programmierung und zentrale Datenverfügbarkeit über Web-Interface und dedizierte Dashboards.",
+    transfer:"Deutsche Kliniken mit EHR-Anbindung; FHIR-Interoperabilität zunehmend Anforderung."
+  },
+  {
+    journal:"BMC Prim Care", year:"2026", pmid:"43150236",
+    author:"Ott HM et al.", pubdate:"02.12.2026",
+    added:"08.12.2026",
+    title:"Praktische LLM-Nutzung bei deutschen Hausärzten: 80 % verwenden Tools, Barrieren sind Datenschutz und Haftung",
+    sum:"Online-Querschnittserhebung unter 206 deutschen Hausärzten zur beruflichen Nutzung von Large Language Models (ChatGPT, DeepSeek), wahrgenommenen Barrieren, Auswirkungen auf Arzt-Patient-Beziehung und Trainingsbedarfen.",
+    result:"80 % berufliche LLM-Nutzung (36 % gelegentlich, 44 % regelmäßig); ChatGPT am häufigsten (65 %). Jüngere Ärzte und solche mit höherer LLM-Fachkompetenz nutzten häufiger (beide p&lt;0,001). Hauptbarrieren: Angst vor fehlerhaften Informationen, Datenschutz-Sorgen, rechtliche Unsicherheit. 71 % hatten keine LLM-Schulung erhalten, 64 % äußerten Trainingsbereitschaft. 41 % nutzen LLMs in Sprechstunden, davon 26 % ohne Patientenoffenbarung.",
+    transfer:"Deutschland, deutsche Hausärzte; repräsentativ für Primary-Care-Adoption hierzulande."
+  },
+  {
+    journal:"J Cachexia Sarcopenia Muscle", year:"2026", pmid:"43150895",
+    author:"Ruhwedel T et al.", pubdate:"Dez. 2026",
+    added:"08.12.2026",
+    title:"KI-gestützte CT-Analyse der Körperzusammensetzung prognostiziert Überleben bei Peptidrezeptor-Radiotherapie",
+    sum:"Retrospektive Single-Center-Studie mit 84 neuroendokrinen Tumor-Patienten, die eine volumetrische, KI-basierte Segmentation von Skelettmuskel- und Fettgewebevolumina zwischen Baseline-CT und Post-Zyklus-2-CT durchführte und deren Veränderungen mit Gesamtüberleben und progressionsfreiem Überleben korrelierte.",
+    result:"In multivariablen Cox-Modellen blieben die relative Veränderung des subkutanen Fettgewebes (HR 0,75 pro 10-%-Zunahme; 95%-CI 0,63–0,90; p=0,002) und die Skelettmuskelvolumina-Änderung (HR 0,72 pro 10-%-Zunahme; 95%-CI 0,54–0,96; p=0,026) unabhängig assoziiert mit OS bzw. PFS. Patienten mit stabilen oder erhöhten Fettvolumina hatten längeres medianes OS (67,1 vs. 26,7 Monate; log-rank p=0,002).",
+    transfer:"Deutsche Kliniken mit routinemäßigen CT-Protokollen in der Onkologie; Versorgungsrelevanz für Risikostratifizierung."
+  },
+  {
+    journal:"Clin Psychol Psychother", year:"2026", pmid:"43149959",
+    author:"Wassmann R et al.", pubdate:"Nov. 2026",
+    added:"07.12.2026",
+    title:"LLM-basierte automatisierte Bewertung von Therapie-Interventionen ersetzt ressourcenintensive Beobachter-Ratings teilweise",
+    sum:"Entwicklung und Validierung des LLM-ITIS (Large Language Model-based Inventory of Therapeutic Interventions and Skills) zur automatisierten Bewertung der Therapie-Implementierung aus Transkripten. Training auf 741 Sitzungen, Validierung auf 512 unabhängigen Sitzungen gegen menschliche Rater.",
+    result:"F1-Scores für LLM-Mensch-Übereinstimmung rangierten von 0,14 bis 0,70 je nach Interventionstyp; beste Ergebnisse für klinisch distinkte, linguistisch explizite Interventionen. Konvergenzvalidität (LLM-ITIS vs. H-ITIS Same-Item-Korrelationen): r=0,09–0,57. LLM-Mensch-Übereinstimmung korrelierte mit Mensch-Mensch-Übereinstimmung (Kendall τ-b=0,47, p=0,004; Spearman ρ=0,71, p&lt;0,001). Kriteriumsvalidität mit Post-Session-Maßen vergleichbar mit menschlichen Ratings.",
+    transfer:"Deutschland; Psychotherapie-Dokumentation und QS-Anforderungen ähnlich europäisch."
+  },
+  {
+    journal:"Respir Res", year:"2026", pmid:"43150335",
+    author:"Cottin V et al.", pubdate:"15.08.2026",
+    added:"08.12.2026",
+    title:"Frühe Antifibrotika-Einleitung bei Lungenfibrose senkt Exazerbations- und Hospitalisierungsrisiko",
+    sum:"Retrospektive Kohortenstudie mit 207 IPF-Patienten aus verknüpften französischen Routinedaten (SNDS), die prompte (≤181 Tage) versus verzögerte (182–365 Tage) Antifibrotika-Initiierung verglich, mit SIPTW-Ausgleich für Konfunder.",
+    result:"Verzögerte Behandlungsinitiierung war assoziiert mit erhöhtem Risiko für Erkrankungsverschlechterung (HR 1,57; 95%-CI 1,05–2,35; p=0,03) und respiratorische Hospitalisierungen (HR 1,81; 95%-CI 1,18–2,77; p=0,01). Gesamtüberleben unterschied sich nicht signifikant zwischen Gruppen.",
+    transfer:"Frankreich; deutsches Gesundheitssystem mit ähnlichem Versorgungsauftrag und Dokumentationspflichten."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2483,7 +2528,7 @@ const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-05-07", "2027-01-07", 
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "08.12.2026";
+const ZUL_STAND = "09.12.2026";
 const ZUL_EIGENE = 5;
 const ZUL_GUTACHTEN = 0;
 const ZUL_ZULASSUNG = 0;
