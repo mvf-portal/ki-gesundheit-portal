@@ -1,5 +1,132 @@
 [
  {
+  "pmid": "43209937",
+  "journal": "Alzheimers Dement",
+  "year": "2026",
+  "author": "Israel-McLeish K et al.",
+  "pubdate": "Dez. 2026",
+  "added": "18.12.2026",
+  "doi": "10.1002/alz71968_004258",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Kontext; zeigt Implementierungsmuster für Digitalisierung in diversen Populationen, bedingt auf Deutschland übertragbar.",
+  "title": "Kulturell sensible Demo-App gegen Barrieren bei diversen Communities in Großbritannien",
+  "sum": "Entwicklung und Feasibility der CARE-App, einer kulturell angepassten Digital-Health-Intervention für Demenz-Prävention und -Nachsorge bei Schwarzen und asiatischen Briten.",
+  "result": "CARE-Network-Vordaten (474 Teilnehmer) zeigten ethnische Unterschiede: Asiaten niedrigstes Vertrauen in Demenz-Hilferessourcen, White und Black höher; Forschungs-Pfad-Wissen bei Asiaten, Mixed, Other höher als bei White, Black. Feasibility-Studie wird aktuell durchgeführt; qualitatives Feedback bewertet Usability, Akzeptanz, kulturelle Angemessenheit als zentral für Reduktion von Zugangsungleichheiten.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43204837",
+  "journal": "JMIR Med Inform",
+  "year": "2026",
+  "author": "Coutinho-Almeida JF et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/97613",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Portugal, Südeuropa; Datenzugriffsmuster relevant für deutsche Archivierung und Caching-Strategien.",
+  "title": "EHR-Zugriffsmuster: Retrieval-Halbwertzeiten und Long-Tail-Nutzung",
+  "sum": "Analyse von 6,36 Mio. Zugriffsereignissen auf 2,75 Mio. Berichte an 195.140 Patienten; Auswertung nach Dokumentkategorie und zeitlichen Mustern.",
+  "result": "Mediane Zugriffs-Halbwertzeit (t50): 5,5 Tage (IQR 1,0–42,1); t90: 7,7 Tage (1,4–66,5). Nach 30 Tagen: 26,0 % Zugriffe, nach 1 Jahr 5,1 %. Kategoriespezifische t50-Spanne: 1,4 Tage (Nuklearmedizin) bis 118,4 Tage (Allergologie). Klassifikationsmodell erreichte macro-AUC 0,606; Vorhersage einzelner Patienten unzuverlässig.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43204794",
+  "journal": "JCO Clin Cancer Inform",
+  "year": "2026",
+  "author": "Swoboda DM et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1200/CCI-26-00265",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Methodik und Sicherheitsbefund unabhängig von Region; spezialisierte Agenten zeigen Versorgungsvorteil.",
+  "title": "KI-gestützte virtuelle Tumorkonferenz für MDS: Vergleich mit generischen LLMs",
+  "sum": "Blinde Bewertung von Diagnose-, Prognose- und Therapieempfehlungen durch neun MDS-Experten an vier generischen LLMs versus spezialisiertem Multiagent-System (VMP) an 30 synthetischen Fällen.",
+  "result": "Generische LLMs erreichten Mittelwerte 3,0–3,7 auf 5er-Skala; VMP 4,3 (Diagnose 4,3, Prognose 4,4, Therapie 4,1). Generische LLMs enthielten in ≥24 % der Antworten major factual errors; VMP nur 8 %. VMP erhöhte Anteil ≥4 auf 87 % gegenüber 34–66 % bei generischen Modellen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43201972",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Ahmed F et al.",
+  "pubdate": "25.11.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fpubh.2026.1924645",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Bremen/Deutschland; Methodik für Bewertung digitaler Interventionen unter EU-KI-VO applicable.",
+  "title": "Ontologie-Strukturen verbessern Retrieval-Augmented Generation in Digital-Health-Bewertung",
+  "sum": "Vergleich dreier Knowledge-Graph-Bedingungen zur RAG-basierten DigiPHrame-Evaluierung an 207 Kriterien über zwei digitale Interventionen.",
+  "result": "Ontology-ankertes System (SK) zeigte höhere Information-Integration als beide Extraction-only-Varianten (SK: +0,070 für Intervention 1, +0,123 für Intervention 2; beide p<0,015). SK reduzierte ‚No evidence found'-Labels um 26,6–37,5 Prozentpunkte (p<0,0001). Inter-Rater-Übereinstimmung niedrig (κ=0,18), unterstreicht Validierungsbedarf.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43192055",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Treneman-Evans G et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.2196/99954",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England; vergleichbare Schulstruktur, aber höherer Digitalisierungsgrad.",
+  "title": "Mobile Schlafintervention für Jugendliche: Machbarkeit und Effekt auf Insomnie",
+  "sum": "Einschiffung von 1.048 Schülern in gestuftes digitales Schlaf-Programm; Datenanalyse zu Feasibility, Engagement und Insomnie-Symptomen über 6 Wochen.",
+  "result": "62,6 % (656/1.048) vollendeten 6-Wochen-Follow-up, 57,7 % der Nutzer (348/603) absolvierten Kerninhalt. Insomnie-Verbesserung: Cohen d=0,29; bei 26,9 % (124/461) mit Baseline-Insomnie Remission erreicht. Angst/Depression: Cohen d=0,11-0,19. Attrition höher bei männlichen Teilnehmern, niedriger in deprivierten Gebieten.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43187180",
+  "journal": "RMD Open",
+  "year": "2026",
+  "author": "Temiz A et al.",
+  "pubdate": "10.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1136/rmdopen-2026-007643",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Rheumakliniken, vergleichbare Versorgungsstruktur, Daten von EU-Zentren.",
+  "title": "Digitale Bewegungstherapie gegen Spondylarthritis: gezielt besser als generisch",
+  "sum": "Vergleich einer krankheitsspezifischen Trainings-App mit generischen Rückenschmerz-Apps und Kontrolle bei axSpA über drei RCTs mit 283 Teilnehmern.",
+  "result": "AXIA-App reduzierte Schmerz um 1,59 Punkte mehr als Kontrolle und 1,04 Punkte mehr als generische Apps (beide p≤0,001), BASDAI um 1,47 bzw. 1,10 Punkte. ASAS20-Respons: AXIA 51 % vs. generische App 12 % vs. Kontrolle 8,8 %; ASAS40: 23 % vs. 2,7 % vs. 2,7 %. Unterschied zwischen generischer App und Kontrolle nicht signifikant.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43132087",
+  "journal": "Lancet Healthy Longev",
+  "year": "2026",
+  "author": "Khan E et al.",
+  "pubdate": "03.12.2026",
+  "added": "03.12.2026",
+  "doi": "10.1016/j.lanhl.2026.100941",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland; Scandinavian Digital Health deutlich weiter, zeigt Möglichkeiten; Übertragbarkeit auf deutsches EHR-System bedingt.",
+  "title": "Deep-Learning-Gebrechlichkeitsindex aus EHR: Vorhersage über alle Altersgruppen",
+  "sum": "Deep-Learning-gestützte Fragilität sindex (53 Items, Struktur- und Freitextdaten) an 193.636 Finnen; Cox-Modelle für Mortalität, schwere Infektionen, Frakturen.",
+  "result": "Schwere Gebrechlichkeit assoziiert mit HR 7,31 (95%-KI 6,82–7,82) für Mortalität, HR 7,16 (6,51–7,86) für Infektionen, HR 2,52 (2,24–2,83) für Frakturen vs. nicht gebrechlich. C-Index des eFI superior zu Hospital Frailty Risk Score und Charlson-Index. Risikoeffekte progredient über Altersgruppen, auch bei niedrigen Gebrechlichkeitswerten.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43183350",
   "journal": "Alzheimers Dement",
   "year": "2026",

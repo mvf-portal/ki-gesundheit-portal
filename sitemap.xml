@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://ki.m-vf.de/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://ki.m-vf.de/studie/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://ki.m-vf.de/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://ki.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://ki.m-vf.de/newsletter.html</loc></url>
 <url><loc>https://ki.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://ki.m-vf.de/studie/43209937/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43204837/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43204794/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43201972/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43192055/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43187180/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://ki.m-vf.de/studie/43132087/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://ki.m-vf.de/studie/43183350/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://ki.m-vf.de/studie/43181835/</loc><lastmod>2026-12-18</lastmod></url>
 <url><loc>https://ki.m-vf.de/studie/43181827/</loc><lastmod>2026-12-18</lastmod></url>
