@@ -2458,78 +2458,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "19. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JCO Clin Cancer Inform", year:"2026", pmid:"43204794",
-    author:"Swoboda DM et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1200/CCI-26-00265",
+    journal:"Sociol Health Illn", year:"2027", pmid:"43194386",
+    author:"Sena B et al.", pubdate:"Jan. 2027",
+    added:"16.12.2026", doi:"10.1111/1467-9566.70297",
     pubtype:["Journal Article"], errata:[],
-    title:"KI-gestützte virtuelle Tumorkonferenz für MDS: Vergleich mit generischen LLMs",
-    sum:"Blinde Bewertung von Diagnose-, Prognose- und Therapieempfehlungen durch neun MDS-Experten an vier generischen LLMs versus spezialisiertem Multiagent-System (VMP) an 30 synthetischen Fällen.",
-    result:"Generische LLMs erreichten Mittelwerte 3,0–3,7 auf 5er-Skala; VMP 4,3 (Diagnose 4,3, Prognose 4,4, Therapie 4,1). Generische LLMs enthielten in ≥24 % der Antworten major factual errors; VMP nur 8 %. VMP erhöhte Anteil ≥4 auf 87 % gegenüber 34–66 % bei generischen Modellen.",
-    transfer:"Methodik und Sicherheitsbefund unabhängig von Region; spezialisierte Agenten zeigen Versorgungsvorteil."
+    title:"Herztelemonitoring mit Algorithmen: Professionelle Arbeit und menschlich-algorithmische Zusammenarbeit",
+    sum:"Qualitative mixed-methods Fallstudien von zwei italienischen Cardiac-Telemonitoring-Services (11 Interviews, Dokumentenanalyse, Beobachtungen, Focus Group) zur Rolle vorhersagender Algorithmen und Umgestaltung der klinischen Praxis.",
+    result:"Algorithmen katalysieren sozio-technische Umstrukturierung: Pflegepersonal übernimmt zentrale Screening- und Interpretationsrollen; neue Artefakte (Protokolle, Flussdiagramme, Checklisten) kodifizieren und verteilen Aufgaben; algorithmische Ausgaben werden routinemäßig verifiziert und kontextualisiert. Algorithmen verstärken professionelle Entscheidungsfindung durch kontinuierliche anticipatory Information, verbleiben aber abhängig von professioneller Arbeit zur Alarmtranslation. Beseitigung klassischer Human-AI-Dichotomie: Komplementarität zwischen algorithmischem und menschlichem Urteil.",
+    transfer:"Italien (Fallstudien europäischer Strukturen); organisatorische Implementierungsforschung mit Versorgungsrelevanz."
   },
   {
-    journal:"JMIR Med Inform", year:"2026", pmid:"43204837",
-    author:"Coutinho-Almeida JF et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.2196/97613",
-    pubtype:["Journal Article"], errata:[],
-    title:"EHR-Zugriffsmuster: Retrieval-Halbwertzeiten und Long-Tail-Nutzung",
-    sum:"Analyse von 6,36 Mio. Zugriffsereignissen auf 2,75 Mio. Berichte an 195.140 Patienten; Auswertung nach Dokumentkategorie und zeitlichen Mustern.",
-    result:"Mediane Zugriffs-Halbwertzeit (t50): 5,5 Tage (IQR 1,0–42,1); t90: 7,7 Tage (1,4–66,5). Nach 30 Tagen: 26,0 % Zugriffe, nach 1 Jahr 5,1 %. Kategoriespezifische t50-Spanne: 1,4 Tage (Nuklearmedizin) bis 118,4 Tage (Allergologie). Klassifikationsmodell erreichte macro-AUC 0,606; Vorhersage einzelner Patienten unzuverlässig.",
-    transfer:"Portugal, Südeuropa; Datenzugriffsmuster relevant für deutsche Archivierung und Caching-Strategien."
+    journal:"BMJ Open", year:"2026", pmid:"43205954",
+    author:"Brown A et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.1136/bmjopen-2026-121464",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Deep-Learning-Risikomodell für Zerebralparese: Validierung gegen klinische Bewegungsanalyse",
+    sum:"Explorative Validierungsstudie mit 14 norwegischen Säuglingen, die prüfte, ob ein Deep-Learning-Modell (In-Motion) CP-Risiko anhand von Heimvideos identifiziert, korrelierend mit klinischem Fidgety-Movement-Assessment.",
+    result:"Interobserver-Übereinstimmung beim Fidgety-Movement-Assessment: κ=0,82 (95% KI 0,77–0,87). Moderate Korrelation zwischen CP-Risikomodell und Fidgety-Movement-Klassifikation. Stärkere Assoziation in Videos mit höherem Anteil abwesender Fidgety-Epochen (Konvergenzvalidität unterstützt). Modell erfasst teilweise identische, teilweise zusätzliche Bewegungsmuster.",
+    transfer:"Skandinavien, deutlich höherer Digitalisierungsgrad; Validierung in echten Patientendaten."
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43192055",
-    author:"Treneman-Evans G et al.", pubdate:"15.12.2026",
-    added:"15.12.2026", doi:"10.2196/99954",
+    journal:"JMIR Form Res", year:"2026", pmid:"43204885",
+    author:"Leimhofer J et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.2196/101756",
     pubtype:["Journal Article"], errata:[],
-    title:"Mobile Schlafintervention für Jugendliche: Machbarkeit und Effekt auf Insomnie",
-    sum:"Einschiffung von 1.048 Schülern in gestuftes digitales Schlaf-Programm; Datenanalyse zu Feasibility, Engagement und Insomnie-Symptomen über 6 Wochen.",
-    result:"62,6 % (656/1.048) vollendeten 6-Wochen-Follow-up, 57,7 % der Nutzer (348/603) absolvierten Kerninhalt. Insomnie-Verbesserung: Cohen d=0,29; bei 26,9 % (124/461) mit Baseline-Insomnie Remission erreicht. Angst/Depression: Cohen d=0,11-0,19. Attrition höher bei männlichen Teilnehmern, niedriger in deprivierten Gebieten.",
-    transfer:"England; vergleichbare Schulstruktur, aber höherer Digitalisierungsgrad."
+    title:"Smartphone-Sensoren und Depressivität: Temporale Muster via Vector Autoregression",
+    sum:"Proof-of-Concept-Studie mit 15 erwachsenen Patienten mit rezidivierenden depressiven Störungen über 1 Jahr, die temporale Assoziationen zwischen Smartphone-/Smartwatch-Sensordaten und täglichen Depressionssymptomen mittels Rolling Static VAR-Modellen analysierte.",
+    result:"190 Detektionen an 174 Patientage über 13 Patienten (15,3% von 1.139 stabilen Patientagen, 3,5% aller 4.941 überwachten Tage). Höchste Erkennungsraten für Social-Media-Nutzung (9,70%), Sprechstimme (6,30%) und Nachtaktivität (5,95%). Nach Holm-Korrektur: 9 signifikante Detektionen vs. 7,37 (SD 5,11) in Surrogatanalyse (p=0,34). Detektionen überschritten Surrogatbenchmark nicht signifikant.",
+    transfer:"Deutschland und deutschsprachig; Sensordaten datenschutzrelevant, Methodik offen."
   },
   {
-    journal:"RMD Open", year:"2026", pmid:"43187180",
-    author:"Temiz A et al.", pubdate:"10.12.2026",
-    added:"14.12.2026", doi:"10.1136/rmdopen-2026-007643",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Digitale Bewegungstherapie gegen Spondylarthritis: gezielt besser als generisch",
-    sum:"Vergleich einer krankheitsspezifischen Trainings-App mit generischen Rückenschmerz-Apps und Kontrolle bei axSpA über drei RCTs mit 283 Teilnehmern.",
-    result:"AXIA-App reduzierte Schmerz um 1,59 Punkte mehr als Kontrolle und 1,04 Punkte mehr als generische Apps (beide p≤0,001), BASDAI um 1,47 bzw. 1,10 Punkte. ASAS20-Respons: AXIA 51 % vs. generische App 12 % vs. Kontrolle 8,8 %; ASAS40: 23 % vs. 2,7 % vs. 2,7 %. Unterschied zwischen generischer App und Kontrolle nicht signifikant.",
-    transfer:"Deutsche Rheumakliniken, vergleichbare Versorgungsstruktur, Daten von EU-Zentren."
+    journal:"JMIR Aging", year:"2026", pmid:"43204840",
+    author:"Amabili G et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.2196/104686",
+    pubtype:["Journal Article"], errata:[],
+    title:"Sozialroboter für leichte kognitive Beeinträchtigung: 6-Monate-Intervention in drei europäischen Ländern",
+    sum:"Multicenter Proof-of-Concept mit 44 älteren Erwachsenen mit MCI in Italien, Schweiz und Norwegen, die 6 Monate ein Hybrid-System (Roboter + Tablet + Aktivitätstracker) nutzten, Auswirkungen auf Gedächtnis, Einsamkeit und Lebensqualität.",
+    result:"Einsamkeit in italienischer kontrollierter Analyse signifikant niedriger nach Baseline-Anpassung (bereinigt diff −5,80, 95% KI −10,65 bis −0,96). Subjektive Gedächtnis unbereinigt rückläufig im gepoolten EG. System Usability Scale verbesserte sich signifikant (p=0,006) von 58,81 (SD 18,17) auf 68,54 (SD 18,54). Andere Outcomevariablen (Kognition, Lebensqualität, Wohlbefinden) ohne signifikante kontrollierte Unterschiede; gemischte Muster; kleine unkontrollierte Verbesserungen sollten vorsichtig interpretiert werden.",
+    transfer:"Italien, Schweiz (vergleichbare Systeme); kleine unkontrollierte Stichprobe, Replikation nötig."
   },
   {
-    journal:"Lancet Healthy Longev", year:"2026", pmid:"43132087",
-    author:"Khan E et al.", pubdate:"03.12.2026",
-    added:"03.12.2026", doi:"10.1016/j.lanhl.2026.100941",
+    journal:"JMIR Hum Factors", year:"2026", pmid:"43204734",
+    author:"Göbel CH et al.", pubdate:"17.12.2026",
+    added:"17.12.2026", doi:"10.2196/112885",
     pubtype:["Journal Article"], errata:[],
-    title:"Deep-Learning-Gebrechlichkeitsindex aus EHR: Vorhersage über alle Altersgruppen",
-    sum:"Deep-Learning-gestützte Fragilität sindex (53 Items, Struktur- und Freitextdaten) an 193.636 Finnen; Cox-Modelle für Mortalität, schwere Infektionen, Frakturen.",
-    result:"Schwere Gebrechlichkeit assoziiert mit HR 7,31 (95%-KI 6,82–7,82) für Mortalität, HR 7,16 (6,51–7,86) für Infektionen, HR 2,52 (2,24–2,83) für Frakturen vs. nicht gebrechlich. C-Index des eFI superior zu Hospital Frailty Risk Score und Charlson-Index. Risikoeffekte progredient über Altersgruppen, auch bei niedrigen Gebrechlichkeitswerten.",
-    transfer:"Finnland; Scandinavian Digital Health deutlich weiter, zeigt Möglichkeiten; Übertragbarkeit auf deutsches EHR-System bedingt."
+    title:"Migräne-App in Routineversorgung: Langzeitnutzung, klinische Integration und KI-Funktion",
+    sum:"Cross-sectional Online-Befragung von 1.484 deutschen Nutzern einer frei zugänglichen Migräne-App zu Langzeitnutzung, Versorgungsintegration und Wahrnehmung einer KI-Informationsfunktion.",
+    result:"65,7% (974/1.482) nutzten App mind. 3 Jahre. Häufig genutzte Funktionen: Kopfschmerzerfassung 98,1%, Medikamentendokumentation 88,6%, Verlaufsanalyse 87,4%. 83,1% (1.232/1.483) nutzten App-Daten mind. gelegentlich in Arztgesprächen; 58,6% (869/1.483) berichteten, App trug zu Behandlungsentscheidungen bei. Längere Nutzungsdauer (aOR 1,52 pro Kategorie, 95% KI 1,37–1,68; p&lt;0,001) und höhere Nutzungsfrequenz (aOR 1,52, 95% KI 1,39–1,67; p&lt;0,001) assoziiert mit regelmäßiger Arztnutzung. 64,8% (961/1.483) waren sich KI-Funktion unbekannt; 16,3% (241/1.483) nutzten sie; 56,4% (136/241) beurteilten Antworten als hilfreich.",
+    transfer:"Deutschland (Datenquelle, vergleichbare Versicherungssysteme); kostenlos verfügbar, keine Verschreibungspflicht."
   },
   {
-    journal:"Alzheimers Dement", year:"2026", pmid:"43209937",
-    author:"Israel-McLeish K et al.", pubdate:"Dez. 2026",
-    added:"18.12.2026", doi:"10.1002/alz71968_004258",
+    journal:"J Bodyw Mov Ther", year:"2026", pmid:"43200340",
+    author:"Griefahn A et al.", pubdate:"29.09.2026",
+    added:"17.12.2026", doi:"10.1016/j.jbmt.2026.09.030",
     pubtype:["Journal Article"], errata:[],
-    title:"Kulturell sensible Demo-App gegen Barrieren bei diversen Communities in Großbritannien",
-    sum:"Entwicklung und Feasibility der CARE-App, einer kulturell angepassten Digital-Health-Intervention für Demenz-Prävention und -Nachsorge bei Schwarzen und asiatischen Briten.",
-    result:"CARE-Network-Vordaten (474 Teilnehmer) zeigten ethnische Unterschiede: Asiaten niedrigstes Vertrauen in Demenz-Hilferessourcen, White und Black höher; Forschungs-Pfad-Wissen bei Asiaten, Mixed, Other höher als bei White, Black. Feasibility-Studie wird aktuell durchgeführt; qualitatives Feedback bewertet Usability, Akzeptanz, kulturelle Angemessenheit als zentral für Reduktion von Zugangsungleichheiten.",
-    transfer:"UK-Kontext; zeigt Implementierungsmuster für Digitalisierung in diversen Populationen, bedingt auf Deutschland übertragbar."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43201972",
-    author:"Ahmed F et al.", pubdate:"25.11.2026",
-    added:"17.12.2026", doi:"10.3389/fpubh.2026.1924645",
-    pubtype:["Journal Article"], errata:[],
-    title:"Ontologie-Strukturen verbessern Retrieval-Augmented Generation in Digital-Health-Bewertung",
-    sum:"Vergleich dreier Knowledge-Graph-Bedingungen zur RAG-basierten DigiPHrame-Evaluierung an 207 Kriterien über zwei digitale Interventionen.",
-    result:"Ontology-ankertes System (SK) zeigte höhere Information-Integration als beide Extraction-only-Varianten (SK: +0,070 für Intervention 1, +0,123 für Intervention 2; beide p&lt;0,015). SK reduzierte ‚No evidence found'-Labels um 26,6–37,5 Prozentpunkte (p&lt;0,0001). Inter-Rater-Übereinstimmung niedrig (κ=0,18), unterstreicht Validierungsbedarf.",
-    transfer:"Bremen/Deutschland; Methodik für Bewertung digitaler Interventionen unter EU-KI-VO applicable."
+    title:"KI-gestützte Trainingsapp für Schulterschmerz: Schmerzreduktion und Wohlbefinden",
+    sum:"Retrospektive Analyse von 313 Patienten mit Schulterschmerz, die 8 Wochen ein KI-personalisiertes Trainingsprogramm nutzten, um Effekte auf Schmerzintensität, Wohlbefinden und App-Nutzung zu bewerten.",
+    result:"Schmerzintensität sank von 6,6 auf 3,95 auf der 11er-NRS (p&lt;0,001, partielles η²=0,51), Wohlbefinden stieg von 5,9 auf 6,8 (p&lt;0,001, partielles η²=0,11). Trainingsmenge und -häufigkeit waren signifikante Prädiktoren des Wohlbefindens (p=0,02). Die KI-App zeigte klinisch relevante Effekte auf Schmerzreduktion und Patientenwellbeing.",
+    transfer:"Deutsche Privatpraxen und Kliniken; proprietäre App, aber Methodik übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2554,7 +2544,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "19.12.2026";
+const NEWS_STAND = "20.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},

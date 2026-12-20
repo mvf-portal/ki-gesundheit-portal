@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43205954",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Brown A et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1136/bmjopen-2026-121464",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, deutlich höherer Digitalisierungsgrad; Validierung in echten Patientendaten.",
+  "title": "Deep-Learning-Risikomodell für Zerebralparese: Validierung gegen klinische Bewegungsanalyse",
+  "sum": "Explorative Validierungsstudie mit 14 norwegischen Säuglingen, die prüfte, ob ein Deep-Learning-Modell (In-Motion) CP-Risiko anhand von Heimvideos identifiziert, korrelierend mit klinischem Fidgety-Movement-Assessment.",
+  "result": "Interobserver-Übereinstimmung beim Fidgety-Movement-Assessment: κ=0,82 (95% KI 0,77–0,87). Moderate Korrelation zwischen CP-Risikomodell und Fidgety-Movement-Klassifikation. Stärkere Assoziation in Videos mit höherem Anteil abwesender Fidgety-Epochen (Konvergenzvalidität unterstützt). Modell erfasst teilweise identische, teilweise zusätzliche Bewegungsmuster.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43204885",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Leimhofer J et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/101756",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und deutschsprachig; Sensordaten datenschutzrelevant, Methodik offen.",
+  "title": "Smartphone-Sensoren und Depressivität: Temporale Muster via Vector Autoregression",
+  "sum": "Proof-of-Concept-Studie mit 15 erwachsenen Patienten mit rezidivierenden depressiven Störungen über 1 Jahr, die temporale Assoziationen zwischen Smartphone-/Smartwatch-Sensordaten und täglichen Depressionssymptomen mittels Rolling Static VAR-Modellen analysierte.",
+  "result": "190 Detektionen an 174 Patientage über 13 Patienten (15,3% von 1.139 stabilen Patientagen, 3,5% aller 4.941 überwachten Tage). Höchste Erkennungsraten für Social-Media-Nutzung (9,70%), Sprechstimme (6,30%) und Nachtaktivität (5,95%). Nach Holm-Korrektur: 9 signifikante Detektionen vs. 7,37 (SD 5,11) in Surrogatanalyse (p=0,34). Detektionen überschritten Surrogatbenchmark nicht signifikant.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43204840",
+  "journal": "JMIR Aging",
+  "year": "2026",
+  "author": "Amabili G et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/104686",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, Schweiz (vergleichbare Systeme); kleine unkontrollierte Stichprobe, Replikation nötig.",
+  "title": "Sozialroboter für leichte kognitive Beeinträchtigung: 6-Monate-Intervention in drei europäischen Ländern",
+  "sum": "Multicenter Proof-of-Concept mit 44 älteren Erwachsenen mit MCI in Italien, Schweiz und Norwegen, die 6 Monate ein Hybrid-System (Roboter + Tablet + Aktivitätstracker) nutzten, Auswirkungen auf Gedächtnis, Einsamkeit und Lebensqualität.",
+  "result": "Einsamkeit in italienischer kontrollierter Analyse signifikant niedriger nach Baseline-Anpassung (bereinigt diff −5,80, 95% KI −10,65 bis −0,96). Subjektive Gedächtnis unbereinigt rückläufig im gepoolten EG. System Usability Scale verbesserte sich signifikant (p=0,006) von 58,81 (SD 18,17) auf 68,54 (SD 18,54). Andere Outcomevariablen (Kognition, Lebensqualität, Wohlbefinden) ohne signifikante kontrollierte Unterschiede; gemischte Muster; kleine unkontrollierte Verbesserungen sollten vorsichtig interpretiert werden.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43204734",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Göbel CH et al.",
+  "pubdate": "17.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/112885",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland (Datenquelle, vergleichbare Versicherungssysteme); kostenlos verfügbar, keine Verschreibungspflicht.",
+  "title": "Migräne-App in Routineversorgung: Langzeitnutzung, klinische Integration und KI-Funktion",
+  "sum": "Cross-sectional Online-Befragung von 1.484 deutschen Nutzern einer frei zugänglichen Migräne-App zu Langzeitnutzung, Versorgungsintegration und Wahrnehmung einer KI-Informationsfunktion.",
+  "result": "65,7% (974/1.482) nutzten App mind. 3 Jahre. Häufig genutzte Funktionen: Kopfschmerzerfassung 98,1%, Medikamentendokumentation 88,6%, Verlaufsanalyse 87,4%. 83,1% (1.232/1.483) nutzten App-Daten mind. gelegentlich in Arztgesprächen; 58,6% (869/1.483) berichteten, App trug zu Behandlungsentscheidungen bei. Längere Nutzungsdauer (aOR 1,52 pro Kategorie, 95% KI 1,37–1,68; p<0,001) und höhere Nutzungsfrequenz (aOR 1,52, 95% KI 1,39–1,67; p<0,001) assoziiert mit regelmäßiger Arztnutzung. 64,8% (961/1.483) waren sich KI-Funktion unbekannt; 16,3% (241/1.483) nutzten sie; 56,4% (136/241) beurteilten Antworten als hilfreich.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43200340",
+  "journal": "J Bodyw Mov Ther",
+  "year": "2026",
+  "author": "Griefahn A et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1016/j.jbmt.2026.09.030",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Privatpraxen und Kliniken; proprietäre App, aber Methodik übertragbar.",
+  "title": "KI-gestützte Trainingsapp für Schulterschmerz: Schmerzreduktion und Wohlbefinden",
+  "sum": "Retrospektive Analyse von 313 Patienten mit Schulterschmerz, die 8 Wochen ein KI-personalisiertes Trainingsprogramm nutzten, um Effekte auf Schmerzintensität, Wohlbefinden und App-Nutzung zu bewerten.",
+  "result": "Schmerzintensität sank von 6,6 auf 3,95 auf der 11er-NRS (p<0,001, partielles η²=0,51), Wohlbefinden stieg von 5,9 auf 6,8 (p<0,001, partielles η²=0,11). Trainingsmenge und -häufigkeit waren signifikante Prädiktoren des Wohlbefindens (p=0,02). Die KI-App zeigte klinisch relevante Effekte auf Schmerzreduktion und Patientenwellbeing.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43194386",
+  "journal": "Sociol Health Illn",
+  "year": "2027",
+  "author": "Sena B et al.",
+  "pubdate": "Jan. 2027",
+  "added": "16.12.2026",
+  "doi": "10.1111/1467-9566.70297",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien (Fallstudien europäischer Strukturen); organisatorische Implementierungsforschung mit Versorgungsrelevanz.",
+  "title": "Herztelemonitoring mit Algorithmen: Professionelle Arbeit und menschlich-algorithmische Zusammenarbeit",
+  "sum": "Qualitative mixed-methods Fallstudien von zwei italienischen Cardiac-Telemonitoring-Services (11 Interviews, Dokumentenanalyse, Beobachtungen, Focus Group) zur Rolle vorhersagender Algorithmen und Umgestaltung der klinischen Praxis.",
+  "result": "Algorithmen katalysieren sozio-technische Umstrukturierung: Pflegepersonal übernimmt zentrale Screening- und Interpretationsrollen; neue Artefakte (Protokolle, Flussdiagramme, Checklisten) kodifizieren und verteilen Aufgaben; algorithmische Ausgaben werden routinemäßig verifiziert und kontextualisiert. Algorithmen verstärken professionelle Entscheidungsfindung durch kontinuierliche anticipatory Information, verbleiben aber abhängig von professioneller Arbeit zur Alarmtranslation. Beseitigung klassischer Human-AI-Dichotomie: Komplementarität zwischen algorithmischem und menschlichem Urteil.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43209937",
   "journal": "Alzheimers Dement",
   "year": "2026",
