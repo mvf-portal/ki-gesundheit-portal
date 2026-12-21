@@ -2458,68 +2458,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "20. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Sociol Health Illn", year:"2027", pmid:"43194386",
-    author:"Sena B et al.", pubdate:"Jan. 2027",
-    added:"16.12.2026", doi:"10.1111/1467-9566.70297",
+    journal:"JMIR Res Protoc", year:"2026", pmid:"43211188",
+    author:"Aveyard N et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.2196/101273",
     pubtype:["Journal Article"], errata:[],
-    title:"Herztelemonitoring mit Algorithmen: Professionelle Arbeit und menschlich-algorithmische Zusammenarbeit",
-    sum:"Qualitative mixed-methods Fallstudien von zwei italienischen Cardiac-Telemonitoring-Services (11 Interviews, Dokumentenanalyse, Beobachtungen, Focus Group) zur Rolle vorhersagender Algorithmen und Umgestaltung der klinischen Praxis.",
-    result:"Algorithmen katalysieren sozio-technische Umstrukturierung: Pflegepersonal übernimmt zentrale Screening- und Interpretationsrollen; neue Artefakte (Protokolle, Flussdiagramme, Checklisten) kodifizieren und verteilen Aufgaben; algorithmische Ausgaben werden routinemäßig verifiziert und kontextualisiert. Algorithmen verstärken professionelle Entscheidungsfindung durch kontinuierliche anticipatory Information, verbleiben aber abhängig von professioneller Arbeit zur Alarmtranslation. Beseitigung klassischer Human-AI-Dichotomie: Komplementarität zwischen algorithmischem und menschlichem Urteil.",
-    transfer:"Italien (Fallstudien europäischer Strukturen); organisatorische Implementierungsforschung mit Versorgungsrelevanz."
+    title:"Ambient-Voice-Dokumentation in NHS-Kliniken: Effekt auf Dokumentationszeit und klinisches Workflow",
+    sum:"Protokoll einer prospektiven Evaluationsstudie in britischen Ambulanzen zur Messung der Auswirkungen von AI-gestützten Sprach-Scribes auf EHR-Arbeitszeit, Dokumentationsqualität und Clinician-Experience mittels gemischter Methoden.",
+    result:"Baseline-Datenerfassung abgeschlossen (383.159 Ambulanzbesuche von 1.259 Klinikern, 121 Konsultanten, 1.054 Patienten/Betreuer). Interim-Ergebnisse für Frühjahr 2027 erwartet. Studienergebnisse sind noch ausstehend; Evaluationsrahmen als Modellvorlage für andere Healthcare-Organisationen mit Epic-EHR entwickelt.",
+    transfer:"NHS-Setting mit englischem Gesundheitssystem und Epic-EHR, strukturell übertragbar auf vergleichbare deutsche Versorgungssysteme."
   },
   {
-    journal:"BMJ Open", year:"2026", pmid:"43205954",
-    author:"Brown A et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.1136/bmjopen-2026-121464",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Deep-Learning-Risikomodell für Zerebralparese: Validierung gegen klinische Bewegungsanalyse",
-    sum:"Explorative Validierungsstudie mit 14 norwegischen Säuglingen, die prüfte, ob ein Deep-Learning-Modell (In-Motion) CP-Risiko anhand von Heimvideos identifiziert, korrelierend mit klinischem Fidgety-Movement-Assessment.",
-    result:"Interobserver-Übereinstimmung beim Fidgety-Movement-Assessment: κ=0,82 (95% KI 0,77–0,87). Moderate Korrelation zwischen CP-Risikomodell und Fidgety-Movement-Klassifikation. Stärkere Assoziation in Videos mit höherem Anteil abwesender Fidgety-Epochen (Konvergenzvalidität unterstützt). Modell erfasst teilweise identische, teilweise zusätzliche Bewegungsmuster.",
-    transfer:"Skandinavien, deutlich höherer Digitalisierungsgrad; Validierung in echten Patientendaten."
+    journal:"J Med Internet Res", year:"2026", pmid:"43211185",
+    author:"Hu X et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.2196/110929",
+    pubtype:["Journal Article", "Systematic Review", "Review"], errata:[],
+    title:"Erfahrungen von Klinikern mit KI-Scribes: systematische Synthese qualitativer Befunde",
+    sum:"Systematische Übersicht qualitativer Studien (n=14, 2024–2026) zu Erfahrungen von Gesundheitsfachpersonen mit KI-gestützten Dokumentations-Assistenten hinsichtlich Nutzen, Sorgen und Implementierungsanforderungen.",
+    result:"AI-Scribes reduzierten Dokumentationsbelastung, verschieben aber Dokumentationsarbeit zu Review und Korrektur. Sie verbessern Patient-Clinician-Interaktion, schaffen aber neue Kommunikationshürden. Vertrauen in Technologie, klare Accountability und Governance sind Voraussetzung für sichere Nutzung. 45 von 52 Befunden aus Real-World-Implementierung, 4 aus Simulationen. ConQual-Konfidenz hoch für 3 von 4 Synthesebefunden.",
+    transfer:"Internationale qualitative Daten (vorwiegend englischsprachige Länder), Belastungserfahrungen und Governance-Anforderungen auf deutsche Praxis übertragbar."
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43204885",
-    author:"Leimhofer J et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.2196/101756",
+    journal:"J Med Internet Res", year:"2026", pmid:"43211181",
+    author:"Sapanel Y et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.2196/108887",
     pubtype:["Journal Article"], errata:[],
-    title:"Smartphone-Sensoren und Depressivität: Temporale Muster via Vector Autoregression",
-    sum:"Proof-of-Concept-Studie mit 15 erwachsenen Patienten mit rezidivierenden depressiven Störungen über 1 Jahr, die temporale Assoziationen zwischen Smartphone-/Smartwatch-Sensordaten und täglichen Depressionssymptomen mittels Rolling Static VAR-Modellen analysierte.",
-    result:"190 Detektionen an 174 Patientage über 13 Patienten (15,3% von 1.139 stabilen Patientagen, 3,5% aller 4.941 überwachten Tage). Höchste Erkennungsraten für Social-Media-Nutzung (9,70%), Sprechstimme (6,30%) und Nachtaktivität (5,95%). Nach Holm-Korrektur: 9 signifikante Detektionen vs. 7,37 (SD 5,11) in Surrogatanalyse (p=0,34). Detektionen überschritten Surrogatbenchmark nicht signifikant.",
-    transfer:"Deutschland und deutschsprachig; Sensordaten datenschutzrelevant, Methodik offen."
+    title:"Divergenzen zwischen Forschung und Implementierung bei Nutzenbewertung digitaler Therapeutika",
+    sum:"Mixed-Methods-Studie (Group Concept Mapping n=37 Experten, Fokusgruppen n=12) zur Analyse von Unterschieden zwischen DTx-Forschern und Implementierern bei der Konzeptualisierung ökonomischen Nutzens als Barriere für Skalierung.",
+    result:"58% von 59 Faktoren zeigten nahezu identische räumliche Logik; Konvergenz auf klinische und ökonomische Grundlagen. Divergenz konzentriert sich auf späte Life-Cycle-Phasen (Implementierung/Adoption): 3 High-Divergence-Cluster. Interoperabilität ist Implementierungs-Prerequisite für Umsetzer, aber Datenqualitätsfrage für Forscher. Concept-Maps zeigen Eigenschaften als Boundary Objects; Mediationsfunktion nur partiell gestützt.",
+    transfer:"Internationale Expert*innen, Governance- und Koordinationsprobleme zwischen Forschung/Versorgung auf deutsches Versorgungssystem übertragbar."
   },
   {
-    journal:"JMIR Aging", year:"2026", pmid:"43204840",
-    author:"Amabili G et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.2196/104686",
+    journal:"JMIR Form Res", year:"2026", pmid:"43192067",
+    author:"Kosman E et al.", pubdate:"15.12.2026",
+    added:"15.12.2026", doi:"10.2196/107055",
     pubtype:["Journal Article"], errata:[],
-    title:"Sozialroboter für leichte kognitive Beeinträchtigung: 6-Monate-Intervention in drei europäischen Ländern",
-    sum:"Multicenter Proof-of-Concept mit 44 älteren Erwachsenen mit MCI in Italien, Schweiz und Norwegen, die 6 Monate ein Hybrid-System (Roboter + Tablet + Aktivitätstracker) nutzten, Auswirkungen auf Gedächtnis, Einsamkeit und Lebensqualität.",
-    result:"Einsamkeit in italienischer kontrollierter Analyse signifikant niedriger nach Baseline-Anpassung (bereinigt diff −5,80, 95% KI −10,65 bis −0,96). Subjektive Gedächtnis unbereinigt rückläufig im gepoolten EG. System Usability Scale verbesserte sich signifikant (p=0,006) von 58,81 (SD 18,17) auf 68,54 (SD 18,54). Andere Outcomevariablen (Kognition, Lebensqualität, Wohlbefinden) ohne signifikante kontrollierte Unterschiede; gemischte Muster; kleine unkontrollierte Verbesserungen sollten vorsichtig interpretiert werden.",
-    transfer:"Italien, Schweiz (vergleichbare Systeme); kleine unkontrollierte Stichprobe, Replikation nötig."
+    title:"Nutzerzentrierte Entwicklung einer Endometriose-App für sexuelle Belastung",
+    sum:"Multiphase qualitative Studie (Free-List-Interviews n=20, Think-Aloud n=16, Fokusgruppen n=2) zur Erfassung von Versorgungsbedarfen und Gestaltung eines prototypischen DiGA-Kandidaten für Patienten mit Endometriose und sexueller Dysfunktion.",
+    result:"Patienten und HCP identifizierten Bedarf für zuverlässige Informationen, Validierung und empathische Kommunikation. Rückmeldungen priorisieren: Reduktion von Komplexität, Personalisierung, sensitive Wortwahl, flexible Pfade, Verknüpfung zu professioneller Unterstützung. Patienten-/HCP-Feedback informierte iterative Prototyp-Verbesserungen; Verbindung zwischen Bedarfen und Prototyp-Änderungen ist nachverfolgbar.",
+    transfer:"Deutsche Entwicklung (Berlin), Methodik auf andere gynäkologische Zustände und deutsche Versorgungskontexte übertragbar."
   },
   {
-    journal:"JMIR Hum Factors", year:"2026", pmid:"43204734",
-    author:"Göbel CH et al.", pubdate:"17.12.2026",
-    added:"17.12.2026", doi:"10.2196/112885",
-    pubtype:["Journal Article"], errata:[],
-    title:"Migräne-App in Routineversorgung: Langzeitnutzung, klinische Integration und KI-Funktion",
-    sum:"Cross-sectional Online-Befragung von 1.484 deutschen Nutzern einer frei zugänglichen Migräne-App zu Langzeitnutzung, Versorgungsintegration und Wahrnehmung einer KI-Informationsfunktion.",
-    result:"65,7% (974/1.482) nutzten App mind. 3 Jahre. Häufig genutzte Funktionen: Kopfschmerzerfassung 98,1%, Medikamentendokumentation 88,6%, Verlaufsanalyse 87,4%. 83,1% (1.232/1.483) nutzten App-Daten mind. gelegentlich in Arztgesprächen; 58,6% (869/1.483) berichteten, App trug zu Behandlungsentscheidungen bei. Längere Nutzungsdauer (aOR 1,52 pro Kategorie, 95% KI 1,37–1,68; p&lt;0,001) und höhere Nutzungsfrequenz (aOR 1,52, 95% KI 1,39–1,67; p&lt;0,001) assoziiert mit regelmäßiger Arztnutzung. 64,8% (961/1.483) waren sich KI-Funktion unbekannt; 16,3% (241/1.483) nutzten sie; 56,4% (136/241) beurteilten Antworten als hilfreich.",
-    transfer:"Deutschland (Datenquelle, vergleichbare Versicherungssysteme); kostenlos verfügbar, keine Verschreibungspflicht."
+    journal:"JMIR Res Protoc", year:"2026", pmid:"43202340",
+    author:"Blok DJ et al.", pubdate:"14.12.2026",
+    added:"17.12.2026", doi:"10.2196/98649",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"LLM-personalisierte Ernährungsbotschaften für Jugendliche: RCT-Protokoll zur Verhaltenswirkung",
+    sum:"RCT mit 586 Jugendlichen (11–16 Jahre, UK/Irland) zur Prüfung, ob LLM-angepasste Nachrichten (linguistischer Stil, Wortwahl, Emoji) pflanzliche Ernährung besser fördern als standardisierte Botschaften.",
+    result:"Datenerhebung September 2024–Juni 2025 abgeschlossen, Analysen durchgeführt. Hauptergebnisse publiziert September 2026 (Appetite-Journal, Januarausgabe 2027). Konkrete Effektzahlen im Abstract nicht genannt; Studie demonstriert Machbarkeit und Studienmethodik für LLM-basierte Intervention.",
+    transfer:"UK/Irland-Daten, populationsorientiert übertragbar; Methodik für deutsche Adoleszenten-Interventionen adaptierbar."
   },
   {
-    journal:"J Bodyw Mov Ther", year:"2026", pmid:"43200340",
-    author:"Griefahn A et al.", pubdate:"29.09.2026",
-    added:"17.12.2026", doi:"10.1016/j.jbmt.2026.09.030",
-    pubtype:["Journal Article"], errata:[],
-    title:"KI-gestützte Trainingsapp für Schulterschmerz: Schmerzreduktion und Wohlbefinden",
-    sum:"Retrospektive Analyse von 313 Patienten mit Schulterschmerz, die 8 Wochen ein KI-personalisiertes Trainingsprogramm nutzten, um Effekte auf Schmerzintensität, Wohlbefinden und App-Nutzung zu bewerten.",
-    result:"Schmerzintensität sank von 6,6 auf 3,95 auf der 11er-NRS (p&lt;0,001, partielles η²=0,51), Wohlbefinden stieg von 5,9 auf 6,8 (p&lt;0,001, partielles η²=0,11). Trainingsmenge und -häufigkeit waren signifikante Prädiktoren des Wohlbefindens (p=0,02). Die KI-App zeigte klinisch relevante Effekte auf Schmerzreduktion und Patientenwellbeing.",
-    transfer:"Deutsche Privatpraxen und Kliniken; proprietäre App, aber Methodik übertragbar."
+    journal:"PLoS One", year:"2026", pmid:"43131320",
+    author:"Consoli S et al.", pubdate:"03.12.2026",
+    added:"03.12.2026", doi:"10.1371/journal.pone.0364093",
+    pubtype:["Journal Article", "Comparative Study"], errata:[],
+    title:"LLM-Fine-Tuning zur Extraktion epidemiologischer Metadaten aus Ausbruchberichten",
+    sum:"Vergleich von In-Context-Learning vs. Fine-Tuning mehrerer LLMs zur automatisierten Extraktion strukturierter epidemiologischer Informationen aus WHO Disease Outbreak News an Beispiel der Nutzung für Outbreak-Surveillance.",
+    result:"Fine-Tuning verbessert Extraktionsgenauigkeit erheblich. Testdatensatz (Weltgesundheitsorganisation Disease Outbreak News): F1-Scores durchschnittlich 0.93–0.95. Fine-tuned mittlere Modelle performten robust, zeigen Machbarkeit für ressourcenarm ausgestattete Umgebungen. Potential, LLMs in epidemiologische Intelligence-Pipelines zu integrieren und Outbreak-Erkennung zu beschleunigen.",
+    transfer:"Mehrsprachig (Englisch, Spanisch) mit Fokus auf europäische Öffentliches-Gesundheit-Infra; Methodik auf deutsche Surveillance-Systeme übertragbar."
+  },
+  {
+    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43194060",
+    author:"Farmani V et al.", pubdate:"26.09.2026",
+    added:"15.12.2026", doi:"10.1186/s12911-026-03802-9",
+    pubtype:["Journal Article", "Comparative Study", "Multicenter Study"], errata:[],
+    title:"Kausalinferenz-Modelle für Individualisierte Schlaganfall-Thrombektomie-Entscheidungen",
+    sum:"Vergleich von sechs ML-Verfahren (Causal Forest, S/T/X-Learner) zur Vorhersage individualisierter Effekte erfolgreicher Rekanalisation nach Thrombektomie an 12.045 Schlaganfallpatienten aus deutschem Schlaganfallregister.",
+    result:"Paarweise Übereinstimmung der Behandlungsempfehlungen zwischen Modellen lag bei 90,1–96,4%. Geschätzte individuelle Behandlungseffekte korrelierten moderat bis stark (0,58–0,92; Median 0,76). Durchschnittliche Behandlungseffekte rangierten von 18,3–25,6%. Beyond-chance-Übereinstimmung (Cohen's Kappa Median 0,32) nur leicht bis moderat, Modellwahlentscheidungen beeinflussen Individualempfehlungen erheblich.",
+    transfer:"Deutsche Daten vom Schlaganfallregister, direkt auf deutsches Versorgungssystem übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2544,7 +2554,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "20.12.2026";
+const NEWS_STAND = "21.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},

@@ -1,5 +1,137 @@
 [
  {
+  "pmid": "43211188",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Aveyard N et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2196/101273",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "NHS-Setting mit englischem Gesundheitssystem und Epic-EHR, strukturell übertragbar auf vergleichbare deutsche Versorgungssysteme.",
+  "title": "Ambient-Voice-Dokumentation in NHS-Kliniken: Effekt auf Dokumentationszeit und klinisches Workflow",
+  "sum": "Protokoll einer prospektiven Evaluationsstudie in britischen Ambulanzen zur Messung der Auswirkungen von AI-gestützten Sprach-Scribes auf EHR-Arbeitszeit, Dokumentationsqualität und Clinician-Experience mittels gemischter Methoden.",
+  "result": "Baseline-Datenerfassung abgeschlossen (383.159 Ambulanzbesuche von 1.259 Klinikern, 121 Konsultanten, 1.054 Patienten/Betreuer). Interim-Ergebnisse für Frühjahr 2027 erwartet. Studienergebnisse sind noch ausstehend; Evaluationsrahmen als Modellvorlage für andere Healthcare-Organisationen mit Epic-EHR entwickelt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43211185",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Hu X et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2196/110929",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale qualitative Daten (vorwiegend englischsprachige Länder), Belastungserfahrungen und Governance-Anforderungen auf deutsche Praxis übertragbar.",
+  "title": "Erfahrungen von Klinikern mit KI-Scribes: systematische Synthese qualitativer Befunde",
+  "sum": "Systematische Übersicht qualitativer Studien (n=14, 2024–2026) zu Erfahrungen von Gesundheitsfachpersonen mit KI-gestützten Dokumentations-Assistenten hinsichtlich Nutzen, Sorgen und Implementierungsanforderungen.",
+  "result": "AI-Scribes reduzierten Dokumentationsbelastung, verschieben aber Dokumentationsarbeit zu Review und Korrektur. Sie verbessern Patient-Clinician-Interaktion, schaffen aber neue Kommunikationshürden. Vertrauen in Technologie, klare Accountability und Governance sind Voraussetzung für sichere Nutzung. 45 von 52 Befunden aus Real-World-Implementierung, 4 aus Simulationen. ConQual-Konfidenz hoch für 3 von 4 Synthesebefunden.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43211181",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Sapanel Y et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2196/108887",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Internationale Expert*innen, Governance- und Koordinationsprobleme zwischen Forschung/Versorgung auf deutsches Versorgungssystem übertragbar.",
+  "title": "Divergenzen zwischen Forschung und Implementierung bei Nutzenbewertung digitaler Therapeutika",
+  "sum": "Mixed-Methods-Studie (Group Concept Mapping n=37 Experten, Fokusgruppen n=12) zur Analyse von Unterschieden zwischen DTx-Forschern und Implementierern bei der Konzeptualisierung ökonomischen Nutzens als Barriere für Skalierung.",
+  "result": "58% von 59 Faktoren zeigten nahezu identische räumliche Logik; Konvergenz auf klinische und ökonomische Grundlagen. Divergenz konzentriert sich auf späte Life-Cycle-Phasen (Implementierung/Adoption): 3 High-Divergence-Cluster. Interoperabilität ist Implementierungs-Prerequisite für Umsetzer, aber Datenqualitätsfrage für Forscher. Concept-Maps zeigen Eigenschaften als Boundary Objects; Mediationsfunktion nur partiell gestützt.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43202340",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Blok DJ et al.",
+  "pubdate": "14.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.2196/98649",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "UK/Irland-Daten, populationsorientiert übertragbar; Methodik für deutsche Adoleszenten-Interventionen adaptierbar.",
+  "title": "LLM-personalisierte Ernährungsbotschaften für Jugendliche: RCT-Protokoll zur Verhaltenswirkung",
+  "sum": "RCT mit 586 Jugendlichen (11–16 Jahre, UK/Irland) zur Prüfung, ob LLM-angepasste Nachrichten (linguistischer Stil, Wortwahl, Emoji) pflanzliche Ernährung besser fördern als standardisierte Botschaften.",
+  "result": "Datenerhebung September 2024–Juni 2025 abgeschlossen, Analysen durchgeführt. Hauptergebnisse publiziert September 2026 (Appetite-Journal, Januarausgabe 2027). Konkrete Effektzahlen im Abstract nicht genannt; Studie demonstriert Machbarkeit und Studienmethodik für LLM-basierte Intervention.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43194060",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Farmani V et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1186/s12911-026-03802-9",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten vom Schlaganfallregister, direkt auf deutsches Versorgungssystem übertragbar.",
+  "title": "Kausalinferenz-Modelle für Individualisierte Schlaganfall-Thrombektomie-Entscheidungen",
+  "sum": "Vergleich von sechs ML-Verfahren (Causal Forest, S/T/X-Learner) zur Vorhersage individualisierter Effekte erfolgreicher Rekanalisation nach Thrombektomie an 12.045 Schlaganfallpatienten aus deutschem Schlaganfallregister.",
+  "result": "Paarweise Übereinstimmung der Behandlungsempfehlungen zwischen Modellen lag bei 90,1–96,4%. Geschätzte individuelle Behandlungseffekte korrelierten moderat bis stark (0,58–0,92; Median 0,76). Durchschnittliche Behandlungseffekte rangierten von 18,3–25,6%. Beyond-chance-Übereinstimmung (Cohen's Kappa Median 0,32) nur leicht bis moderat, Modellwahlentscheidungen beeinflussen Individualempfehlungen erheblich.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43192067",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Kosman E et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.2196/107055",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Entwicklung (Berlin), Methodik auf andere gynäkologische Zustände und deutsche Versorgungskontexte übertragbar.",
+  "title": "Nutzerzentrierte Entwicklung einer Endometriose-App für sexuelle Belastung",
+  "sum": "Multiphase qualitative Studie (Free-List-Interviews n=20, Think-Aloud n=16, Fokusgruppen n=2) zur Erfassung von Versorgungsbedarfen und Gestaltung eines prototypischen DiGA-Kandidaten für Patienten mit Endometriose und sexueller Dysfunktion.",
+  "result": "Patienten und HCP identifizierten Bedarf für zuverlässige Informationen, Validierung und empathische Kommunikation. Rückmeldungen priorisieren: Reduktion von Komplexität, Personalisierung, sensitive Wortwahl, flexible Pfade, Verknüpfung zu professioneller Unterstützung. Patienten-/HCP-Feedback informierte iterative Prototyp-Verbesserungen; Verbindung zwischen Bedarfen und Prototyp-Änderungen ist nachverfolgbar.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43131320",
+  "journal": "PLoS One",
+  "year": "2026",
+  "author": "Consoli S et al.",
+  "pubdate": "03.12.2026",
+  "added": "03.12.2026",
+  "doi": "10.1371/journal.pone.0364093",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Mehrsprachig (Englisch, Spanisch) mit Fokus auf europäische Öffentliches-Gesundheit-Infra; Methodik auf deutsche Surveillance-Systeme übertragbar.",
+  "title": "LLM-Fine-Tuning zur Extraktion epidemiologischer Metadaten aus Ausbruchberichten",
+  "sum": "Vergleich von In-Context-Learning vs. Fine-Tuning mehrerer LLMs zur automatisierten Extraktion strukturierter epidemiologischer Informationen aus WHO Disease Outbreak News an Beispiel der Nutzung für Outbreak-Surveillance.",
+  "result": "Fine-Tuning verbessert Extraktionsgenauigkeit erheblich. Testdatensatz (Weltgesundheitsorganisation Disease Outbreak News): F1-Scores durchschnittlich 0.93–0.95. Fine-tuned mittlere Modelle performten robust, zeigen Machbarkeit für ressourcenarm ausgestattete Umgebungen. Potential, LLMs in epidemiologische Intelligence-Pipelines zu integrieren und Outbreak-Erkennung zu beschleunigen.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43205954",
   "journal": "BMJ Open",
   "year": "2026",
