@@ -2458,78 +2458,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "21. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "22. Dez. 2026, 05:21 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Res Protoc", year:"2026", pmid:"43211188",
-    author:"Aveyard N et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.2196/101273",
+    journal:"JMIR Med Inform", year:"2026", pmid:"43222272",
+    author:"Graafsma J et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/89326",
+    pubtype:["Journal Article", "Observational Study", "Multicenter Study"], errata:[],
+    title:"Computergestützte Entscheidungsunterstützung in Apotheken: sehr niedriges Nutzungspotenzial",
+    sum:"Niederländische Studie untersuchte die Effizienz von klinischen Entscheidungsunterstützungs-Systemen (CDSS) in Apotheken bei Medikamenten-Sicherheitswarnungen für Antikoagulanzien und alle Medikamente anhand von Daten aus 82 Apotheken (50 öffentlich, 32 ambulant).",
+    result:"Bei 2.463 Benachrichtigungen zu Antikoagulanzien lag die CDSS-Effizienz (Anteil der Benachrichtigungen, die zu einer Intervention führten) bei 0,0 %; bei allen Medikamenten insgesamt 1,9 %. Die durchschnittliche Zeit pro Apotheke zum Bewerten der Benachrichtigungsrelevanz betrug etwa 1 Stunde 54 Minuten pro Tag. Eine Optimierung der CDSS ist notwendig, um Medikamentensicherheit zu verbessern.",
+    transfer:"Niederlande, vergleichbar deutsches Gesundheitswesen und Apothekenstruktur"
+  },
+  {
+    journal:"JMIR Cardio", year:"2026", pmid:"43222278",
+    author:"Starnecker F et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/89333",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"mHealth-App zur Risikokontrolle: weniger Menschen kennen Cholesterinwerte",
+    sum:"Deutsche Studie bewertete Nutzung einer kardiovaskulären mHealth-App (HerzFit) und die Erreichung von Behandlungszielen anhand von 8.171 Nutzern mit oder ohne kardiovaskuläre Erkrankung in der Routine-Versorgung.",
+    result:"Blutdruck wurde von 95,1 % mit kardiovaskulärer Erkrankung und 88,4 % ohne EKD selbst berichtet, Cholesterin nur von 51,8 % bzw. 33,6 %. Nutzer, die beide Werte eingaben, erreichten Blutdruckziele häufiger: 72,6 % vs. 63,7 % (Sekundärprävention). Die Daten zeigen Wissenslücken über Cholesterin und dass Doppelbewusstsein mit besserer Kontrolle korreliert.",
+    transfer:"Deutschland, deutsche Kliniken und Datengrundlage"
+  },
+  {
+    journal:"JMIR Form Res", year:"2026", pmid:"43222269",
+    author:"Tilg A et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/95471",
     pubtype:["Journal Article"], errata:[],
-    title:"Ambient-Voice-Dokumentation in NHS-Kliniken: Effekt auf Dokumentationszeit und klinisches Workflow",
-    sum:"Protokoll einer prospektiven Evaluationsstudie in britischen Ambulanzen zur Messung der Auswirkungen von AI-gestützten Sprach-Scribes auf EHR-Arbeitszeit, Dokumentationsqualität und Clinician-Experience mittels gemischter Methoden.",
-    result:"Baseline-Datenerfassung abgeschlossen (383.159 Ambulanzbesuche von 1.259 Klinikern, 121 Konsultanten, 1.054 Patienten/Betreuer). Interim-Ergebnisse für Frühjahr 2027 erwartet. Studienergebnisse sind noch ausstehend; Evaluationsrahmen als Modellvorlage für andere Healthcare-Organisationen mit Epic-EHR entwickelt.",
-    transfer:"NHS-Setting mit englischem Gesundheitssystem und Epic-EHR, strukturell übertragbar auf vergleichbare deutsche Versorgungssysteme."
+    title:"Push-Benachrichtigungen erhöhen Symptomberichtsrate in Kinderonkologie deutlich",
+    sum:"Österreichische Studie testete App-basierte Push-Benachrichtigungen zur Verbesserung der täglichen Symptomerfassung bei 19 pädiatrisch-onkologischen Patienten in einem kontrollierten Crossover-Design (ABAB, 2×2 Wochen).",
+    result:"Die durchschnittliche tägliche Erfassungsrate stieg von 37 % ohne Push-Benachrichtigungen auf 58,6 % mit Benachrichtigungen (absolute Steigerung 21,6 Prozentpunkte, OR 2,51, 95%-KI 1,73–3,66; p&lt;0,001). An Tagen mit Benachrichtigungen war die Quote am selben Tag erfasst (46 %) deutlich höher.",
+    transfer:"Österreich, vergleichbare klinische Strukturen zu Deutschland"
   },
   {
-    journal:"J Med Internet Res", year:"2026", pmid:"43211185",
-    author:"Hu X et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.2196/110929",
-    pubtype:["Journal Article", "Systematic Review", "Review"], errata:[],
-    title:"Erfahrungen von Klinikern mit KI-Scribes: systematische Synthese qualitativer Befunde",
-    sum:"Systematische Übersicht qualitativer Studien (n=14, 2024–2026) zu Erfahrungen von Gesundheitsfachpersonen mit KI-gestützten Dokumentations-Assistenten hinsichtlich Nutzen, Sorgen und Implementierungsanforderungen.",
-    result:"AI-Scribes reduzierten Dokumentationsbelastung, verschieben aber Dokumentationsarbeit zu Review und Korrektur. Sie verbessern Patient-Clinician-Interaktion, schaffen aber neue Kommunikationshürden. Vertrauen in Technologie, klare Accountability und Governance sind Voraussetzung für sichere Nutzung. 45 von 52 Befunden aus Real-World-Implementierung, 4 aus Simulationen. ConQual-Konfidenz hoch für 3 von 4 Synthesebefunden.",
-    transfer:"Internationale qualitative Daten (vorwiegend englischsprachige Länder), Belastungserfahrungen und Governance-Anforderungen auf deutsche Praxis übertragbar."
-  },
-  {
-    journal:"J Med Internet Res", year:"2026", pmid:"43211181",
-    author:"Sapanel Y et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.2196/108887",
+    journal:"JMIR Mhealth Uhealth", year:"2026", pmid:"43222522",
+    author:"Chen P et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/96194",
     pubtype:["Journal Article"], errata:[],
-    title:"Divergenzen zwischen Forschung und Implementierung bei Nutzenbewertung digitaler Therapeutika",
-    sum:"Mixed-Methods-Studie (Group Concept Mapping n=37 Experten, Fokusgruppen n=12) zur Analyse von Unterschieden zwischen DTx-Forschern und Implementierern bei der Konzeptualisierung ökonomischen Nutzens als Barriere für Skalierung.",
-    result:"58% von 59 Faktoren zeigten nahezu identische räumliche Logik; Konvergenz auf klinische und ökonomische Grundlagen. Divergenz konzentriert sich auf späte Life-Cycle-Phasen (Implementierung/Adoption): 3 High-Divergence-Cluster. Interoperabilität ist Implementierungs-Prerequisite für Umsetzer, aber Datenqualitätsfrage für Forscher. Concept-Maps zeigen Eigenschaften als Boundary Objects; Mediationsfunktion nur partiell gestützt.",
-    transfer:"Internationale Expert*innen, Governance- und Koordinationsprobleme zwischen Forschung/Versorgung auf deutsches Versorgungssystem übertragbar."
+    title:"Digitale Therapeutik mit Blasen-Tagebuch: höhere Remissions- und Heilungsraten",
+    sum:"Chinesische Studie verglich digitale Therapeutika (mini-programm mit elektronischem Blasen-Tagebuch, Trainings-Erinnerungen, Timing-Voiding-Guidance) plus Verhaltensstandardtherapie mit Standardtherapie allein bei 353 OAB-Patienten in der urologischen Routine.",
+    result:"DTx-Gruppe erreichte 78,8 % Remissionsrate (≥50%-Symptomsenkung) versus 58,0 % Kontrolle (p&lt;0,001) und 39,4 % Heilungsrate versus 19,1 % (p&lt;0,001). Multivariable Regression identifizierte DTx als unabhängigen Prädiktor für Remission (OR 1,718, 95%-KI 1,028–2,893) und Heilung (OR 2,212, 95%-KI 1,310–3,766). Keine schwerwiegenden unerwünschten Ereignisse.",
+    transfer:"China, aber klinische Versorgungslogik und Ergebnismessung übertragbar"
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43192067",
-    author:"Kosman E et al.", pubdate:"15.12.2026",
-    added:"15.12.2026", doi:"10.2196/107055",
+    journal:"JMIR Mhealth Uhealth", year:"2026", pmid:"43192001",
+    author:"Korsten SF et al.", pubdate:"15.12.2026",
+    added:"15.12.2026", doi:"10.2196/100238",
+    pubtype:["Journal Article", "Observational Study"], errata:[],
+    title:"Tabak-Raucherentwöhnung per App: Qualität moderat, Evidenzlücken groß",
+    sum:"Deutsche Systematische Übersicht evaluierte 90 öffentlich verfügbare mHealth-Apps zur Tabakabhängigkeitsbehandlung nach Qualität (MARS-G), Evidenzgrundlage und Leitlinien-Konformität in einem Benchmarking-Ansatz.",
+    result:"Durchschnittliche Qualität moderat (Mittelwert 3,19/5,0, SD 0,65). 83 % der Apps (n=75) hatten keine nachgewiesene Evidenzbasis. Text-Messaging war häufigste evidenzbasierte und leitlinienempfohlene Intervention (70 %). 10,0–18,8 % der Apps enthielten potentiell unsichere Inhalte; kein signifikanter Unterschied zwischen Modellen. Nutzer-Ratings korrelierten nicht mit Expert-Bewertungen (r=0,07, p=0,65).",
+    transfer:"Deutschland, deutsche Studiengruppenuniversitäten und Sprachraum"
+  },
+  {
+    journal:"Comput Biol Med", year:"2027", pmid:"43171960",
+    author:"Frid S et al.", pubdate:"01.01.2027",
+    added:"11.12.2026", doi:"10.1016/j.compbiomed.2026.112143",
     pubtype:["Journal Article"], errata:[],
-    title:"Nutzerzentrierte Entwicklung einer Endometriose-App für sexuelle Belastung",
-    sum:"Multiphase qualitative Studie (Free-List-Interviews n=20, Think-Aloud n=16, Fokusgruppen n=2) zur Erfassung von Versorgungsbedarfen und Gestaltung eines prototypischen DiGA-Kandidaten für Patienten mit Endometriose und sexueller Dysfunktion.",
-    result:"Patienten und HCP identifizierten Bedarf für zuverlässige Informationen, Validierung und empathische Kommunikation. Rückmeldungen priorisieren: Reduktion von Komplexität, Personalisierung, sensitive Wortwahl, flexible Pfade, Verknüpfung zu professioneller Unterstützung. Patienten-/HCP-Feedback informierte iterative Prototyp-Verbesserungen; Verbindung zwischen Bedarfen und Prototyp-Änderungen ist nachverfolgbar.",
-    transfer:"Deutsche Entwicklung (Berlin), Methodik auf andere gynäkologische Zustände und deutsche Versorgungskontexte übertragbar."
-  },
-  {
-    journal:"JMIR Res Protoc", year:"2026", pmid:"43202340",
-    author:"Blok DJ et al.", pubdate:"14.12.2026",
-    added:"17.12.2026", doi:"10.2196/98649",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"LLM-personalisierte Ernährungsbotschaften für Jugendliche: RCT-Protokoll zur Verhaltenswirkung",
-    sum:"RCT mit 586 Jugendlichen (11–16 Jahre, UK/Irland) zur Prüfung, ob LLM-angepasste Nachrichten (linguistischer Stil, Wortwahl, Emoji) pflanzliche Ernährung besser fördern als standardisierte Botschaften.",
-    result:"Datenerhebung September 2024–Juni 2025 abgeschlossen, Analysen durchgeführt. Hauptergebnisse publiziert September 2026 (Appetite-Journal, Januarausgabe 2027). Konkrete Effektzahlen im Abstract nicht genannt; Studie demonstriert Machbarkeit und Studienmethodik für LLM-basierte Intervention.",
-    transfer:"UK/Irland-Daten, populationsorientiert übertragbar; Methodik für deutsche Adoleszenten-Interventionen adaptierbar."
-  },
-  {
-    journal:"PLoS One", year:"2026", pmid:"43131320",
-    author:"Consoli S et al.", pubdate:"03.12.2026",
-    added:"03.12.2026", doi:"10.1371/journal.pone.0364093",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"LLM-Fine-Tuning zur Extraktion epidemiologischer Metadaten aus Ausbruchberichten",
-    sum:"Vergleich von In-Context-Learning vs. Fine-Tuning mehrerer LLMs zur automatisierten Extraktion strukturierter epidemiologischer Informationen aus WHO Disease Outbreak News an Beispiel der Nutzung für Outbreak-Surveillance.",
-    result:"Fine-Tuning verbessert Extraktionsgenauigkeit erheblich. Testdatensatz (Weltgesundheitsorganisation Disease Outbreak News): F1-Scores durchschnittlich 0.93–0.95. Fine-tuned mittlere Modelle performten robust, zeigen Machbarkeit für ressourcenarm ausgestattete Umgebungen. Potential, LLMs in epidemiologische Intelligence-Pipelines zu integrieren und Outbreak-Erkennung zu beschleunigen.",
-    transfer:"Mehrsprachig (Englisch, Spanisch) mit Fokus auf europäische Öffentliches-Gesundheit-Infra; Methodik auf deutsche Surveillance-Systeme übertragbar."
-  },
-  {
-    journal:"BMC Med Inform Decis Mak", year:"2026", pmid:"43194060",
-    author:"Farmani V et al.", pubdate:"26.09.2026",
-    added:"15.12.2026", doi:"10.1186/s12911-026-03802-9",
-    pubtype:["Journal Article", "Comparative Study", "Multicenter Study"], errata:[],
-    title:"Kausalinferenz-Modelle für Individualisierte Schlaganfall-Thrombektomie-Entscheidungen",
-    sum:"Vergleich von sechs ML-Verfahren (Causal Forest, S/T/X-Learner) zur Vorhersage individualisierter Effekte erfolgreicher Rekanalisation nach Thrombektomie an 12.045 Schlaganfallpatienten aus deutschem Schlaganfallregister.",
-    result:"Paarweise Übereinstimmung der Behandlungsempfehlungen zwischen Modellen lag bei 90,1–96,4%. Geschätzte individuelle Behandlungseffekte korrelierten moderat bis stark (0,58–0,92; Median 0,76). Durchschnittliche Behandlungseffekte rangierten von 18,3–25,6%. Beyond-chance-Übereinstimmung (Cohen's Kappa Median 0,32) nur leicht bis moderat, Modellwahlentscheidungen beeinflussen Individualempfehlungen erheblich.",
-    transfer:"Deutsche Daten vom Schlaganfallregister, direkt auf deutsches Versorgungssystem übertragbar."
+    title:"LLM-gestützte De-Identifikation klinischer Texte: 0,94–0,97 F1-Score im Realdaten-Benchmark",
+    sum:"Spanische Studie benchmarkte neun Large Language Models an 4.479 klinischen Dokumenten (spanisch, katalanisch, zweisprachig) zur automatisierten Anonymisierung für die sichere Sekundärnutzung von EHR-Daten.",
+    result:"Mehrere Modelle erreichten F1-Scores &gt;0,94 für Spanisch und zweisprachige Dokumente, 0,93 für Katalanisch im End-to-End-De-Identifikations-Szenario. Rückrufwerte überschritten 0,95. Identifikationsfehler waren Hauptquelle von Fehlern; indirekte Identifikatoren blieben in 8,0–32,0 % der Dokumente unerkannt. Ausführungszeiten und Kosten variierten erheblich zwischen Modellen.",
+    transfer:"Spanien/Katalonien, vergleichbare EU-Datenschutzanforderungen und MDR-Kontext"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2540,7 +2530,7 @@ const RADAR_STAND = "21.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ki-gesundheit";
 const RADAR_EIGENES = 2;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-11", "2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-26", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2554,7 +2544,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "21.12.2026";
+const NEWS_STAND = "22.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
