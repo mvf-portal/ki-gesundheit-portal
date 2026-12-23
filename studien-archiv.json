@@ -1,5 +1,136 @@
 [
  {
+  "pmid": "43227328",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Shen Y et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/99208",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Erkenntnisse zu Implementierungsbarrieren und Organisationsfaktoren übertragbar.",
+  "title": "mHealth-Apps in Seniorenversorgung: Erfahrungen von Gemeindehelfern in China",
+  "sum": "Qualitative Interviews mit 15 Gemeindehelfern (8 Pflegekräfte, 5 Ärzte, 2 TCM-Praktiker) über Nutzung von mHealth-Apps zur Gesundheitsmanagement älterer Menschen.",
+  "result": "Drei Themen: (1) Ambivalente Nutzung – Effizienzgewinne vs. Dauererreichbarkeit und Angst; (2) Verflochtene Herausforderungen – Systeminstabilität, digitale Fähigkeiten älterer Patienten, unzureichende organisatorische Unterstützung; (3) Rollenspezifische Wahrnehmungen (Pflegekräfte: Reduktion Schreibarbeit; Ärzte: kontinuierliche Überwachung).",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226992",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Eden KB et al.",
+  "pubdate": "01.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.50175",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; zeigt Integrationspotenzial, Datengüte-Problem in EHRs universal.",
+  "title": "Web-Checkliste mit EHR-Integration identifiziert Brustkrebs-Risikofaktoren besser",
+  "sum": "Querschnittsstudie einer webgestützten Patienten-Checkliste (MammoScreen Decision Aid) zur Erfassung von Brustkrebsrisiken, integriert mit EHR an Universitätsklinik.",
+  "result": "Von 2686 Eingeladenen: 82,8 % öffneten Portal-Nachricht, 43,8 % nutzen Checkliste (n=974). Unter 958 Teilnehmern: 32,6 % meldeten neue Risikoinformation, 15,7 % actionable Risikofaktoren, 9,3 % unsicher. Checkliste identifizierte 14,8 % (129/869) für genetische Beratung geeignet vs. 5,4 % (47/869) nach EHR-Abfrage allein (Differenz 9,4 %; 95 % CI 7,2–11,7 %; p<0,001). Mehr als doppelt so viele Patienten erkannt als EHR-only.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226762",
+  "journal": "JMIR Nurs",
+  "year": "2026",
+  "author": "Ghirotti MELP et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/100402",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Studien; weist auf Datenlücken hin, nicht auf Versorgungsgültigkeit.",
+  "title": "Chatbots gegen perinatale Depression: Systematische Übersicht ohne Wirksamkeitsnachweis",
+  "sum": "Scoping Review von 9 Publikationen (8 abgeschlossene Studien, 1 Protokoll) zu Chatbots und Sprachassistenten für psychische Belastung in Perinatalzeit.",
+  "result": "Eine RCT zeigte bescheidene kurzfristige PHQ-9-Verbesserung, aber keine signifikanten EPDS- oder Angst-Effekte. Erhebliche Heterogenität in Studiendesigns, Plattformen und Outcomes. Sichere Risikodetektion und Eskalationspfade schlecht dokumentiert. Aktuelle Evidenz reicht nicht aus, um Wirksamkeit, Sicherheit oder Zugangserleichterung zu belegen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43226705",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Foo D et al.",
+  "pubdate": "22.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.2196/96267",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, vergleichbar mit deutschem Versorgungsauftrag, generischer Rahmen.",
+  "title": "Sicherheitsstandards für Direct-to-Consumer-Telemedizin: Delphi-Konsens",
+  "sum": "Modified-Delphi-Studie zur Entwicklung von Sicherheits- und Qualitätsstandards für DTC-Telemedizin-Plattformen in Australien mit 24 Experten.",
+  "result": "24 Panelisten (Runde 1), 20 (Runde 2). Runde 1: Alle 48 Items erreichtenKonsens (≥70 %), 35 (73 %) erzielten 100 % Zustimmung. Runde 2: 27 neue/überarbeitete Items, 2 verfehlt Konsens (Antibiotikastewardship 65 %, psychosoziales Risiko 65 %). Sechs Domänen: klinische Governance, sichere/wirksame Versorgung, Patienten-Partnership, Haftung Therapeut, Marketing, Technologie/Datensicherheit.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43225224",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhang Y et al.",
+  "pubdate": "07.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.3389/fpubh.2026.1986696",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz; ethische Taxonomie relevant für deutschsprachigen Kontext.",
+  "title": "Ethische Dilemmata von Angehörigen in KI-gestützter Demenzversorgung",
+  "sum": "Qualitative Meta-Synthese von 11 Studien zu ethischen Herausforderungen und Adaptationsstrategien von Familienangehörigen bei KI- und digital-gestützter Demenzversorgung.",
+  "result": "Vier synthetisierte Befunde: (1) stufenweise Anpassung unter technologischer Ermächtigung; (2) ethische Spannungen nach technischer Intervention; (3) ethische Verwirrung durch Opazität; (4) diverse Reaktionen auf Dilemmata. Drei Ebenen der Mediation: instrumentell, relational, Subjektivität. ConQual: Befunde 1,2,4 moderate Konfidenz, Befund 3 niedrig. Sorgen: Privatsphäre, Verantwortungszuschreibung, Authentizität der Versorgung.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222538",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Notsu H et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/94750",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Proof-of-Concept; erfordert prospektive Validierung vor Versorgungseinsatz.",
+  "title": "LLM als Trainingspartner statt Therapeut: Lernen durch Lehren in CBT",
+  "sum": "Entwicklung eines Dual-Persona-Chatbots (Gemini), bei dem Patienten Fertigkeiten trainieren, indem sie einen KI-\"Studenten\" unterrichten, statt Therapie-Ersatz durch KI.",
+  "result": "Interrater-Reliabilität ICC 0,83. Version 3 erzielte höchste Bewertungen. Größte Verbesserungen von V2 zu V3: Klarheit der Anleitung (+2,13 Punkte), angemessenes Support-Niveau (+1,47), klinische Risikodetektion (+1,47), Nutzungsnutzen (+1,32) auf 4-Punkte-Skala.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43222533",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Woldaregay AZ et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/91880",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien technisch fortgeschritten; zeigt Möglichkeiten, nicht Umsetzbarkeit morgen.",
+  "title": "NLP für klinische Texte in skandinavischen Sprachen: Systematischer Überblick",
+  "sum": "Systematische Übersicht über Natural Language Processing-Methoden für norwegische, schwedische und dänische klinische Texte in EHRs von 2010 bis 2026.",
+  "result": "163 Studien eingeschlossen: 15,3 % norwegisch, 63,8 % schwedisch, 20,2 % dänisch. Transformer-Modelle wurden unterschiedlich häufig adoptiert. Für Aufgaben wie Deidentifikation gab es erheblich weniger Studien zu Norwegisch und Dänisch. Begrenzte Ressourcenteilung und Cross-Country-Zusammenarbeit identifiziert.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43222522",
   "journal": "JMIR Mhealth Uhealth",
   "year": "2026",
