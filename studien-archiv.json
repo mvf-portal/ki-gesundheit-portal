@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43232268",
+  "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+  "year": "2026",
+  "author": "Komodromos Z et al.",
+  "pubdate": "Juli 2026",
+  "added": "23.12.2026",
+  "doi": "10.1109/EMBC60369.2026.11836628",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europa, anonymisierte Surveillance-Daten, Methode auf andere Länder mit Datenmangel anwendbar",
+  "title": "Cross-Country Learning: Epidemie-Vorhersage mit Daten mehrerer europäischer Länder",
+  "sum": "Maschinelles-Learning-Ansatz zur COVID-19-Fallzahl-Vorhersage, der Daten aus mehreren europäischen Ländern kombiniert, um die Genauigkeit bei einzelnen Ländern (hier: Zypern) mit begrenzten historischen Daten zu verbessern.",
+  "result": "Kombination von Daten mehrerer Länder führte zu konsistenten Verbesserungen gegenüber Modellen, die nur auf Landesdaten trainiert wurden. Framework nutzt nur aggregierte, öffentlich verfügbare COVID-19-Indikatoren und vermeidet Einzeldatenschutz-Risiken.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229169",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Fusiak J et al.",
+  "pubdate": "18.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12911-026-03987-z",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, LMU München, vergleichbare Dokumentationsstandards und Ethik-Anforderungen",
+  "title": "Digitale Entscheidungshilfe für Patienten: Usability-Tests in MS-Behandlung",
+  "sum": "Entwicklung und Usability-Prüfung eines webgestützten Entscheidungs-Tools (EPAMed-MS) für Patienten mit Multipler Sklerose zur Präferenzklärung bei Therapiewahl mittels strukturierter Paarvergleiche.",
+  "result": "Acht Testpersonen (drei MS-Patienten, drei CML-Patienten, zwei Kliniker) bewerteten das Prototyp generell als verständlich und hilfreich für Konsultationsvorbereitung. Kritik: fehlende Fachbegriff-Erklärungen, größere Schrifttypen, kürzere Elicitierungssektionen nötig.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229166",
+  "journal": "BMC Med Inform Decis Mak",
+  "year": "2026",
+  "author": "Pisani N et al.",
+  "pubdate": "05.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12911-026-03884-5",
+  "pubtype": [
+   "Journal Article",
+   "Research Support, Non-U.S. Gov't"
+  ],
+  "errata": [],
+  "transfer": "Italien und Deutschland, klinische MRT-Routinenbilder, Versorgungsrelevanz als Entscheidungsunterstützung erwiesen",
+  "title": "Radiomics und Machine Learning zur Differenzierung von Parkinson und MSA",
+  "sum": "Radiomics-basiertes Machine-Learning-Modell zur Unterscheidung von Parkinson-Erkrankung und Multisystematrophie anhand konventioneller T1-gewichteter MRT-Bilder mit Explainable-AI-Analyse.",
+  "result": "150 Probanden (55 Kontrollen, 50 PD, 45 MSA). Beste Klassifikationsgenauigkeit bis 90% beim Vergleich PD vs. MSA und HC vs. MSA; Kleinhirn, Hirnstamm und Pons waren diskriminanteste Regionen. SHAP-Analyse bestätigte radiomische Merkmale dieser Regionen als Hauptprädiktor.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229060",
+  "journal": "BMC Pediatr",
+  "year": "2026",
+  "author": "Gerhardinger K et al.",
+  "pubdate": "21.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12887-026-08192-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, direktes Versorgungssystem, Barrieren und Chancen für Praxis klar benannt",
+  "title": "App-Unterstützung bei Allergie-Prävention: Kinderärzte-Perspektive in Deutschland",
+  "sum": "Qualitative Studie (elf Interviews, drei Fokusgruppen) mit 20 deutschen Pädiatern über ihre Strategien zur Prognose und Prävention von Nahrungsmittelallergien sowie Einstellungen zu digitaler Unterstützung.",
+  "result": "Kinderärzte nutzen vor allem Familien- und Eigenanamnese, teilweise nicht-evidenzbasierte Methoden (z.B. Pendel). Nicht alle kommunizierten erhöhtes Risiko wegen limitierter Therapieoptionen und Zeitmangel. Offen für Apps zur Information und Datennutzung, aber besorgt wegen ethischer Fragen und elterlicher Unsicherheit durch Biomarker-Prognosen.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43229031",
+  "journal": "BMC Infect Dis",
+  "year": "2026",
+  "author": "Trinkmann F et al.",
+  "pubdate": "27.08.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12879-026-14243-0",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Frankreich und Deutschland, Multi-Center-Kohorte, warnt vor naiver Modell-Pooling in heterogenen Kohorten",
+  "title": "Machine Learning für COVID-19-Prognose bei Malignomen: Problem der subtyp-spezifischen Feature-Bias",
+  "sum": "Retrospektive Entwicklung und externe Validierung von ML-Modellen zur COVID-19-Schweregrad-Prognose bei Patienten mit Lungen- oder hämatologischen Malignomen; Analyse von Feature-Selection-Bias bei gemeinsamen vs. stratifizierten Modellen.",
+  "result": "Joint-Modell: interner AUC 0,75 (95% CI 0,69–0,79), extern 0,72 (95% CI 0,62–0,82). Cluster-Ablation zeigte kritische biologische Divergenz: Albumin und Kreatinin zeigten in Joint-Modell prädiktive Funktion, in subtyp-spezifischen Analysen diminuierte diese oder invertierte sich; subtyp-optimierte Signaturen teilten nur Alter, ECOG-Status und Lymphopenie.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
+  "pmid": "43186228",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Zamberg I et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.2196/86677",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Schweiz, vergleichbare Strukturen zu Deutschland, direkt umsetzbares Plattform-Design",
+  "title": "mHealth-Plattform für ärztliche Leitlinien: Usability-Studie in zwei Schweizer Kliniken",
+  "sum": "Bewertung der Benutzerfreundlichkeit einer Mobile-Health-Plattform zur Verbreitung von klinischen Handlungsempfehlungen an Anästhesisten in zwei Schweizer Universitätskliniken.",
+  "result": "45 Ärzte bewerteten die Plattform mit MAUQ-Score 5,44 von 7 Punkten (95% CI 5,23–5,65), ohne signifikante Unterschiede zwischen Institutionen oder Erfahrungslevel. 95% nutzten mobile Geräte; Routine-Training-E-Mails sanken um etwa 56%.",
+  "aufgenommen": "2026-12-24"
+ },
+ {
   "pmid": "43227328",
   "journal": "J Med Internet Res",
   "year": "2026",
