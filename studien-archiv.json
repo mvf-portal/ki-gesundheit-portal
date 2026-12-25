@@ -1,5 +1,136 @@
 [
  {
+  "pmid": "43239986",
+  "journal": "JMIR Mhealth Uhealth",
+  "year": "2026",
+  "author": "Şencan IMM et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2196/101184",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Europäische Metaanalyse, direkter Fokus auf deutsche Risikogruppen; Ergebnisse aber insgesamt zu wenig spezifisch.",
+  "title": "mHealth-Apps zur Verhaltensänderung bei sozial benachteiligten und migrierten Gruppen: Wirksamkeit und Nutzung",
+  "sum": "Scoping Review von 24 europäischen Studien zu Effektivität, Nutzung und Barrieren von Gesundheits-Apps bei Personen mit niedrigem sozioökonomischem Status oder Migrationshintergrund.",
+  "result": "Von 24 Studien berichteten 5 zur Effektivität (Ergebnisse gemischt: eine RCT zeigte verbesserte körperliche Aktivität; andere nur longitudinale Veränderungen oder SES-abhängige Unterschiede), 17 zur Nutzung, 7 zu Barrieren/Erleichterungen. Häufige Barrieren: begrenzte digitale Kompetenz, kulturelle Nichtpassung, fehlende menschliche Interaktion. Evidenz zu Wartbarkeit und migrationsspezifischen Effekten sehr begrenzt.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43238059",
+  "journal": "Curr Oncol",
+  "year": "2026",
+  "author": "Jeutner J et al.",
+  "pubdate": "12.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3390/curroncol33120787",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten (Charité), deutsche Dokumentationspflichten, höchste Relevanz für deutsches System.",
+  "title": "LLM-gestützte Entscheidungsunterstützung für Prostatakrebsbehandlung: interne Validierung an Charité Berlin",
+  "sum": "Interne Validierungsstudie an der Charité Berlin von 934 Prostatakrebsfällen mit einem Hybrid-CDSS (LLM-basierte Datenextraktion + regelbasierte Entscheidungslogik) für nicht-metastasierte Prostatakrebsbehandlung.",
+  "result": "Unter ärztlich verifizierten Angaben: gewichtete κ=0,973 (95% KI: 0,965–0,981), vollständige Übereinstimmung in 92,4%. Unter vollautomatischer Extraktion mit bestem von zehn LLMs: κ=0,944 (95% KI: 0,931–0,956). Übereinstimmung für nicht-chirurgische Modalitäten nahezu perfekt (κ=0,94–0,98), für radikale Prostatektomie substantiell (κ=0,78) aufgrund von Komorbiditäten. Prospektive Validierung empfohlen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43237654",
+  "journal": "Kidney360",
+  "year": "2026",
+  "author": "Halliday K et al.",
+  "pubdate": "01.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.34067/KID.0000001309",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanadisches Sozialversicherungssystem ähnlich deutschem; Implementierungsdesign übertragbar, aber proprietäres Tool.",
+  "title": "Elektronische Entscheidungsunterstützung für Nierenfunktion-angepasste Dosierung: kanadische Implementierungsstudie",
+  "sum": "Kanadische Mixed-Methods-Implementierungsstudie (12 Apotheken, 86 Patienten) zum eDoseCKD-Tool zur automatisierten Medikamenten-Dosisanpassung bei CKD, evaluiert nach RE-AIM-Rahmen.",
+  "result": "Erreichte 86% der Apotheken und 92% der berechtigten Patienten (Reach). 93 Medikamente wurden angepasst (häufigste: Famotidin, Metformin, Gabapentinoide, Antikoagulanzien). Zwei leichte unerwünschte Ereignisse. Zufriedenheit: Patient 4,6/5, Apotheker 4,9/5. Adoption: 86% Apotheken, 86% Apotheker beteiligt. Implementierungstreue: 91% der Anpassungen stimmten mit Empfehlungen überein. 91% der Anpassungen blieben bei 3-Monats-Follow-up bestehen, alle Apotheker nutzten Tool nach 6 Monaten weiter.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233501",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Mols RE et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/97721",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien, vergleichbares System; Digitalisierungsgrad deutlich höher als Deutschland, aber Versorgungsauftrag ähnlich.",
+  "title": "Digitale Nachsorge nach Herztransplantation: mHTX-App für patientenzentrierte Versorgung",
+  "sum": "Dänisches Protokoll einer 3-phasigen Studie (Design, Machbarkeitsprüfung mit 25, RCT mit 200 Patienten) zur mobilen App für herztransa plantierte Patienten mit integrierter Patientenberichte und Case Management.",
+  "result": "Designphase (WP1) 2025 gestartet mit partizipativem Co-Design. Machbarkeitsstudie (WP2) Mai–Juni 2025 abgeschlossen, Ergebnisse informieren Verfeinerung. RCT-Rekrutierung (WP3) seit September 2025, Follow-up bis Oktober 2027. Analyseergebnisse und Publikation 2028 erwartet. Vorliegende Ergebnisse noch keine quantitativen Outcomes.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43233489",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "May S et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/110081",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, deutsche Kardiologen, vergleichbares System, hohe Übertragbarkeit.",
+  "title": "mHealth-Apps zur Hypertonie-Behandlung: Einstellung und Informationsbedarf deutscher Kardiologen",
+  "sum": "Querschnittsbefragung von 200 deutschen Kardiologen zu Nutzung, Haltung und Informationsbedarf gegenüber mHealth-Apps für Hypertonie-Management.",
+  "result": "92% (184/200) positive oder eher positive Haltung; 79% (158/200) würden Apps empfehlen. Aber nur 20% fühlen sich gut informiert. Höchster Informationsbedarf zu Effektivität (3,7/5), verfügbaren Apps und Kosten. Wahrgenommene Barrieren: fehlende Vergütung (89,5%), technische Integrationsprobleme (81,5%). Positive Einstellung korreliert stark mit Empfehlungsneigung (γ=0,795) und wahrgenommener Nützlichkeit (γ=0,870).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43231301",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Hristamyan M et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.2196/101144",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Mitteleuropäische medizinische Ausbildung, aber deutlich weniger Digitalisierung; nur explorativ zur Fachentwicklung relevant.",
+  "title": "KI-Kompetenz und Haltung bei Medizinstudierenden: Bulgarische Universität im Vergleich",
+  "sum": "Querschnittsbefragung von 732 Medizinstudierenden (240 Englisch-, 492 Bulgarischsprachig) an der Universität Plovdiv zu KI-Vertrautheit, Haltungen, Sorgen und Ausbildungsbedarf.",
+  "result": "KI-Vertrautheit hoch in beiden Kohorten (88,3% vs. 89,6%, p=0,37). Internationale Studierende nutzten KI häufiger zum Lernen (69,6% vs. 44,1%, adjusted OR 2,11; p<0,001) und erwarteten häufiger berufliche Veränderungen (70,0% vs. 56,1%, OR 1,99; p<0,001). Ethische Bedenken unterschiedlich: Internationale fokussierten auf Datenschutz/Einwilligung, bulgarische auf Misstrauen der Technologie. Nur 31,8%/36,4% fühlten sich für KI-Arbeit vorbereitet; Unterstützung für Lehrplan-Integration identisch (51,2% vs. 51,0%).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43185910",
+  "journal": "JMIR Cardio",
+  "year": "2026",
+  "author": "Gerdes R et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.2196/96359",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, aber Reanimationsergebnisse stark ortsabhängig; Vergleichbarkeit mit deutschen Strukturen begrenzt.",
+  "title": "Smartphone-Apps für Erste-Hilfe-Alarmierung: Effekte auf Reanimation bei Herzstillstand",
+  "sum": "Scoping Review von 45 Studien (n=973 Originalartikel gescreent) zur Wirksamkeit von Apps zur Alarmierung ehrenamtlicher Helfer bei außerklinischem Herzstillstand (OHCA).",
+  "result": "28 Studien zu Verfahrenszeiten: reduzierte Reaktionszeiten dokumentiert. 29 zu Reanimationsprozessen: Reanimation durch Laien oft erhöht. 16 zu klinischen Ergebnissen: gemischte Evidenz – einige Studien zeigten verbesserte Überlebensraten, andere keinen signifikanten Unterschied. 17 zu Auswirkungen auf Helfer: wenige schwerwiegende Verletzungen oder psychische Belastungen. Ergebnisse variierten je nach Systemmerkmalen und regionalen Faktoren.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43232268",
   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
   "year": "2026",
