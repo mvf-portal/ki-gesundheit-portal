@@ -2471,78 +2471,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "26. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Mhealth Uhealth", year:"2026", pmid:"43239986",
-    author:"Şencan IMM et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.2196/101184",
-    pubtype:["Journal Article", "Scoping Review", "Review"], errata:[],
-    title:"mHealth-Apps zur Verhaltensänderung bei sozial benachteiligten und migrierten Gruppen: Wirksamkeit und Nutzung",
-    sum:"Scoping Review von 24 europäischen Studien zu Effektivität, Nutzung und Barrieren von Gesundheits-Apps bei Personen mit niedrigem sozioökonomischem Status oder Migrationshintergrund.",
-    result:"Von 24 Studien berichteten 5 zur Effektivität (Ergebnisse gemischt: eine RCT zeigte verbesserte körperliche Aktivität; andere nur longitudinale Veränderungen oder SES-abhängige Unterschiede), 17 zur Nutzung, 7 zu Barrieren/Erleichterungen. Häufige Barrieren: begrenzte digitale Kompetenz, kulturelle Nichtpassung, fehlende menschliche Interaktion. Evidenz zu Wartbarkeit und migrationsspezifischen Effekten sehr begrenzt.",
-    transfer:"Europäische Metaanalyse, direkter Fokus auf deutsche Risikogruppen; Ergebnisse aber insgesamt zu wenig spezifisch."
+    journal:"RMD Open", year:"2026", pmid:"43241124",
+    author:"Kremer P et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/rmdopen-2026-007591",
+    pubtype:["Journal Article", "Randomized Controlled Trial", "Multicenter Study"], errata:[],
+    title:"LLM-gestützte Entscheidungsunterstützung in der Rheumatologie: RCT mit zertifiziertem System",
+    sum:"Randomisierte Studie an 82 Rheumatologen aus zwei Ländern, die die Auswirkung eines zertifizierten LLM-basierten Entscheidungssystems auf diagnostische Genauigkeit, Verarbeitungszeit und wahrgenommene Unterstützungsqualität untersucht.",
+    result:"Top-1-Genauigkeit stieg in Intervention von 22,2 % auf 33,3 %, in Kontrolle von 23,3 % auf 35,0 % (kein signifikanter Unterschied: OR 0,99, p=0,979). Fallbearbeitungszeit mit KI-Unterstützung deutlich kürzer (94 s vs. 206 s, p&lt;0,001). Wahrgenommene Unterstützungsqualität höher in Interventionsgruppe. Explorativ: persistente Überconfidence und deutliche KI-Überabhängigkeit beobachtet.",
+    transfer:"Deutsche und österreichische Kliniken, vergleichbare Gesundheitssysteme"
   },
   {
-    journal:"JMIR Res Protoc", year:"2026", pmid:"43233501",
-    author:"Mols RE et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.2196/97721",
+    journal:"NEJM AI", year:"2026", pmid:"43184028",
+    author:"Alfsen ST et al.", pubdate:"14.12.2026",
+    added:"14.12.2026", doi:"10.1056/AIcs2600962",
     pubtype:["Journal Article"], errata:[],
-    title:"Digitale Nachsorge nach Herztransplantation: mHTX-App für patientenzentrierte Versorgung",
-    sum:"Dänisches Protokoll einer 3-phasigen Studie (Design, Machbarkeitsprüfung mit 25, RCT mit 200 Patienten) zur mobilen App für herztransa plantierte Patienten mit integrierter Patientenberichte und Case Management.",
-    result:"Designphase (WP1) 2025 gestartet mit partizipativem Co-Design. Machbarkeitsstudie (WP2) Mai–Juni 2025 abgeschlossen, Ergebnisse informieren Verfeinerung. RCT-Rekrutierung (WP3) seit September 2025, Follow-up bis Oktober 2027. Analyseergebnisse und Publikation 2028 erwartet. Vorliegende Ergebnisse noch keine quantitativen Outcomes.",
-    transfer:"Skandinavien, vergleichbares System; Digitalisierungsgrad deutlich höher als Deutschland, aber Versorgungsauftrag ähnlich."
+    title:"Fehler bei klinischer Nutzung eines Ambient-AI-Scribes: norwegische Prospektivstudie",
+    sum:"Prospektive fünfwöchige Evaluation eines kommerziellen Ambient-Digital-Scribe in vier norwegischen Ambulanzen zur Erfassung von Fehlern, die klinische Folgen haben könnten.",
+    result:"578 Draft-Noten generiert, 355 Nachbewertungsformulare eingereicht (61,4 %). Mindestens ein Major Error (könnte Behandlung, Verlauf oder Diagnose beeinflussen) in 42 von 355 Fällen (11,8 %, 95%-KI 8,9–15,6 %). Bei Rückbewertung durch Untersucher: potenzieller Schaden gering bis moderat in 37 (88,1 %), erheblich in 3 (7,1 %), 2 unbestimmt, keine schwerwiegend/lebensbedrohlich. Fehler eher in Spracherkennung (45,2 %) als in KI-Draft (33,3 %); 14,3 % in beiden. Häufigste Fehlertypen: sachlich (57,1 %), Halluzinationen/Hinzufügungen (28,6 %), Auslassungen (23,8 %). Minor Errors in 51,0 % der Formulare; Entwurfsqualität in 67,6 % als gut oder sehr gut bewertet.",
+    transfer:"Nordeuropäischer Setting, Warnsignal für dokumentationsabhängige Verfahren"
   },
   {
-    journal:"JMIR Hum Factors", year:"2026", pmid:"43233489",
-    author:"May S et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.2196/110081",
+    journal:"Int J Med Inform", year:"2027", pmid:"43171864",
+    author:"May S et al.", pubdate:"01.03.2027",
+    added:"11.12.2026", doi:"10.1016/j.ijmedinf.2026.106860",
     pubtype:["Journal Article"], errata:[],
-    title:"mHealth-Apps zur Hypertonie-Behandlung: Einstellung und Informationsbedarf deutscher Kardiologen",
-    sum:"Querschnittsbefragung von 200 deutschen Kardiologen zu Nutzung, Haltung und Informationsbedarf gegenüber mHealth-Apps für Hypertonie-Management.",
-    result:"92% (184/200) positive oder eher positive Haltung; 79% (158/200) würden Apps empfehlen. Aber nur 20% fühlen sich gut informiert. Höchster Informationsbedarf zu Effektivität (3,7/5), verfügbaren Apps und Kosten. Wahrgenommene Barrieren: fehlende Vergütung (89,5%), technische Integrationsprobleme (81,5%). Positive Einstellung korreliert stark mit Empfehlungsneigung (γ=0,795) und wahrgenommener Nützlichkeit (γ=0,870).",
-    transfer:"Deutsche Daten, deutsche Kardiologen, vergleichbares System, hohe Übertragbarkeit."
+    title:"Elektronische Patientenakte in deutschen Notaufnahmen: Implementierungserfahrungen und klinische Nutzbarkeit",
+    sum:"Qualitative Studie mit 20 semistrukturierten Interviews in deutschen Notaufnahmen zur Implementierung, Nutzung und wahrgenommenen klinischen Effekten der ePA in den ersten vier Monaten nach verpflichtender Verfügbarkeit.",
+    result:"Nur 4 von 20 Teilnehmern berichteten klinische Nutzung oder Tests; 14 keine berufliche Nutzung; 2 Unterschied zur lokalen EHR unklar. Trotz geringer Routinenutzung: sektorübergreifende Information als hochrelevant wahrgenommen, besonders bei unzuverlässiger Patientenhistorie. Wahrgenommene Barrieren: schlechte Integration in Spitalssysteme, zusätzliche Authentifizierungsschritte, unzuverlässige Infrastruktur, unklare Zuständigkeiten, undifferenzierte Zugangsrechte. Fachkräfte betonten Notwendigkeit notfallspezifischer Zusammenfassung und direkter Workflow-Integration.",
+    transfer:"Deutsche Studie zur neuen ePA-Implementierung im klinischen Betrieb"
   },
   {
-    journal:"JMIR Hum Factors", year:"2026", pmid:"43231301",
-    author:"Hristamyan M et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.2196/101144",
+    journal:"Front Public Health", year:"2026", pmid:"43213899",
+    author:"Zhang Q et al.", pubdate:"04.12.2026",
+    added:"19.12.2026", doi:"10.3389/fpubh.2026.2000483",
     pubtype:["Journal Article"], errata:[],
-    title:"KI-Kompetenz und Haltung bei Medizinstudierenden: Bulgarische Universität im Vergleich",
-    sum:"Querschnittsbefragung von 732 Medizinstudierenden (240 Englisch-, 492 Bulgarischsprachig) an der Universität Plovdiv zu KI-Vertrautheit, Haltungen, Sorgen und Ausbildungsbedarf.",
-    result:"KI-Vertrautheit hoch in beiden Kohorten (88,3% vs. 89,6%, p=0,37). Internationale Studierende nutzten KI häufiger zum Lernen (69,6% vs. 44,1%, adjusted OR 2,11; p&lt;0,001) und erwarteten häufiger berufliche Veränderungen (70,0% vs. 56,1%, OR 1,99; p&lt;0,001). Ethische Bedenken unterschiedlich: Internationale fokussierten auf Datenschutz/Einwilligung, bulgarische auf Misstrauen der Technologie. Nur 31,8%/36,4% fühlten sich für KI-Arbeit vorbereitet; Unterstützung für Lehrplan-Integration identisch (51,2% vs. 51,0%).",
-    transfer:"Mitteleuropäische medizinische Ausbildung, aber deutlich weniger Digitalisierung; nur explorativ zur Fachentwicklung relevant."
+    title:"LLM-generierte Fragen gegen Gesundheitsmysterien: Intervention mit gemessenem Verhaltensergebnis",
+    sum:"Online-Experiment mit 275 Teilnehmern, das LLM-generierte Multiple-Choice-Fragen zu 160 Debunking-Artikeln über Gesundheitsmysterien einsetzt, um Engagement und Überzeugungskraft zu erhöhen und Korrekturvertrauen zu messen.",
+    result:"Etwa 60 % der Artikel ergaben hochwertige Multiple-Choice-Fragen ohne Item-Writing-Flaws. Engagement mit LLM-generierten Fragen vs. reines Lesen: signifikant höhere wahrgenommene Überzeugungskraft und höheres Vertrauen in Korrekturinformation für zwischenmenschliche Korrektur. Wahrgenommene Überzeugungskraft partiell mediierend für Effekt auf Vertrauen. Artikellänge und tägliche Lesegewohnheiten formbaren Engagement-Ergebnisse.",
+    transfer:"Methode zur Gesundheitskommunikation, sprachunabhängig von kulturellem Kontext übertragbar"
   },
   {
-    journal:"JMIR Cardio", year:"2026", pmid:"43185910",
-    author:"Gerdes R et al.", pubdate:"14.12.2026",
-    added:"14.12.2026", doi:"10.2196/96359",
-    pubtype:["Journal Article", "Scoping Review", "Review"], errata:[],
-    title:"Smartphone-Apps für Erste-Hilfe-Alarmierung: Effekte auf Reanimation bei Herzstillstand",
-    sum:"Scoping Review von 45 Studien (n=973 Originalartikel gescreent) zur Wirksamkeit von Apps zur Alarmierung ehrenamtlicher Helfer bei außerklinischem Herzstillstand (OHCA).",
-    result:"28 Studien zu Verfahrenszeiten: reduzierte Reaktionszeiten dokumentiert. 29 zu Reanimationsprozessen: Reanimation durch Laien oft erhöht. 16 zu klinischen Ergebnissen: gemischte Evidenz – einige Studien zeigten verbesserte Überlebensraten, andere keinen signifikanten Unterschied. 17 zu Auswirkungen auf Helfer: wenige schwerwiegende Verletzungen oder psychische Belastungen. Ergebnisse variierten je nach Systemmerkmalen und regionalen Faktoren.",
-    transfer:"Internationale Evidenz, aber Reanimationsergebnisse stark ortsabhängig; Vergleichbarkeit mit deutschen Strukturen begrenzt."
+    journal:"Psychiatr Pol", year:"2026", pmid:"43227429",
+    author:"Piwińska J et al.", pubdate:"30.11.2026",
+    added:"22.12.2026", doi:"10.12740/PP/213416",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"App-basierte CBT für Körperbild und emotionales Essverhalten: RCT mit gemessenen Effekten",
+    sum:"Online-RCT mit 131 nicht-klinischen Teilnehmern zur Wirkung der COGITO-App mit mood-enhancing CBT-Techniken auf Körperbild, emotionales Essverhalten und verwandte Variablen über zwei Wochen.",
+    result:"App-Gruppe zeigte vs. Kontrolle signifikante Verbesserung bei Körperbild (p=0,018, η²partial=0,04), nicht bei emotionalem Essverhalten (p&gt;0,05). Signifikante Verbesserung in App-Gruppe bei Schlafqualität (p=0,021, η²partial=0,04), Angst (p=0,042, η²partial=0,03) und Interoception (p=0,024, η²partial=0,04).",
+    transfer:"Europäische App-Studie mit gemessenem klinischen Effekt"
   },
   {
-    journal:"Curr Oncol", year:"2026", pmid:"43238059",
-    author:"Jeutner J et al.", pubdate:"12.12.2026",
-    added:"24.12.2026", doi:"10.3390/curroncol33120787",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"LLM-gestützte Entscheidungsunterstützung für Prostatakrebsbehandlung: interne Validierung an Charité Berlin",
-    sum:"Interne Validierungsstudie an der Charité Berlin von 934 Prostatakrebsfällen mit einem Hybrid-CDSS (LLM-basierte Datenextraktion + regelbasierte Entscheidungslogik) für nicht-metastasierte Prostatakrebsbehandlung.",
-    result:"Unter ärztlich verifizierten Angaben: gewichtete κ=0,973 (95% KI: 0,965–0,981), vollständige Übereinstimmung in 92,4%. Unter vollautomatischer Extraktion mit bestem von zehn LLMs: κ=0,944 (95% KI: 0,931–0,956). Übereinstimmung für nicht-chirurgische Modalitäten nahezu perfekt (κ=0,94–0,98), für radikale Prostatektomie substantiell (κ=0,78) aufgrund von Komorbiditäten. Prospektive Validierung empfohlen.",
-    transfer:"Deutsche Daten (Charité), deutsche Dokumentationspflichten, höchste Relevanz für deutsches System."
-  },
-  {
-    journal:"Kidney360", year:"2026", pmid:"43237654",
-    author:"Halliday K et al.", pubdate:"01.12.2026",
-    added:"24.12.2026", doi:"10.34067/KID.0000001309",
+    journal:"BMC Palliat Care", year:"2026", pmid:"43235376",
+    author:"Muehlensiepen F et al.", pubdate:"06.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12904-026-02362-z",
     pubtype:["Journal Article"], errata:[],
-    title:"Elektronische Entscheidungsunterstützung für Nierenfunktion-angepasste Dosierung: kanadische Implementierungsstudie",
-    sum:"Kanadische Mixed-Methods-Implementierungsstudie (12 Apotheken, 86 Patienten) zum eDoseCKD-Tool zur automatisierten Medikamenten-Dosisanpassung bei CKD, evaluiert nach RE-AIM-Rahmen.",
-    result:"Erreichte 86% der Apotheken und 92% der berechtigten Patienten (Reach). 93 Medikamente wurden angepasst (häufigste: Famotidin, Metformin, Gabapentinoide, Antikoagulanzien). Zwei leichte unerwünschte Ereignisse. Zufriedenheit: Patient 4,6/5, Apotheker 4,9/5. Adoption: 86% Apotheken, 86% Apotheker beteiligt. Implementierungstreue: 91% der Anpassungen stimmten mit Empfehlungen überein. 91% der Anpassungen blieben bei 3-Monats-Follow-up bestehen, alle Apotheker nutzten Tool nach 6 Monaten weiter.",
-    transfer:"Kanadisches Sozialversicherungssystem ähnlich deutschem; Implementierungsdesign übertragbar, aber proprietäres Tool."
+    title:"Digitale Gesundheit in Hospiz- und Palliativversorgung: nationale Befragung deutschen Fachpersonals",
+    sum:"Nationale Querschnittsbefragung von 618 deutschen Hospiz- und Palliativfachkräften zu Adoption, Einstellungen und wahrgenommenen Hürden bei digitalen Technologien.",
+    result:"Etablierte Tools verbreitet (Computer 99 %, E-Mail 98 %, elektronische Patientendokumentation 73 %), patientenorientierte Technologien seltener (Videosprechstunde 20 %, Mobile-Health-Apps 29 %). 69 % keine regelmäßige KI-Nutzung; 12,7 % maximale Bereitschaft zu regelmäßiger KI-Nutzung. Digitale Gesundheit als weniger geeignet für Hospiz- und Palliativcare wahrgenommen (M=3,53 vs. 4,00 für allgemeines Gesundheitswesen). Hauptbarrieren: unzureichende Infrastruktur (75 %), begrenzte Digitalkompetenz von Patienten (67 %) und Angehörigen (62 %).",
+    transfer:"Deutsche Erhebung, direkter Bezug zur Versorgungsrealität hierzulande"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2567,7 +2557,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "25.12.2026";
+const NEWS_STAND = "26.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},

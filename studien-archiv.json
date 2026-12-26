@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43241124",
+  "journal": "RMD Open",
+  "year": "2026",
+  "author": "Kremer P et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/rmdopen-2026-007591",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche und österreichische Kliniken, vergleichbare Gesundheitssysteme",
+  "title": "LLM-gestützte Entscheidungsunterstützung in der Rheumatologie: RCT mit zertifiziertem System",
+  "sum": "Randomisierte Studie an 82 Rheumatologen aus zwei Ländern, die die Auswirkung eines zertifizierten LLM-basierten Entscheidungssystems auf diagnostische Genauigkeit, Verarbeitungszeit und wahrgenommene Unterstützungsqualität untersucht.",
+  "result": "Top-1-Genauigkeit stieg in Intervention von 22,2 % auf 33,3 %, in Kontrolle von 23,3 % auf 35,0 % (kein signifikanter Unterschied: OR 0,99, p=0,979). Fallbearbeitungszeit mit KI-Unterstützung deutlich kürzer (94 s vs. 206 s, p<0,001). Wahrgenommene Unterstützungsqualität höher in Interventionsgruppe. Explorativ: persistente Überconfidence und deutliche KI-Überabhängigkeit beobachtet.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43235376",
+  "journal": "BMC Palliat Care",
+  "year": "2026",
+  "author": "Muehlensiepen F et al.",
+  "pubdate": "06.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12904-026-02362-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Erhebung, direkter Bezug zur Versorgungsrealität hierzulande",
+  "title": "Digitale Gesundheit in Hospiz- und Palliativversorgung: nationale Befragung deutschen Fachpersonals",
+  "sum": "Nationale Querschnittsbefragung von 618 deutschen Hospiz- und Palliativfachkräften zu Adoption, Einstellungen und wahrgenommenen Hürden bei digitalen Technologien.",
+  "result": "Etablierte Tools verbreitet (Computer 99 %, E-Mail 98 %, elektronische Patientendokumentation 73 %), patientenorientierte Technologien seltener (Videosprechstunde 20 %, Mobile-Health-Apps 29 %). 69 % keine regelmäßige KI-Nutzung; 12,7 % maximale Bereitschaft zu regelmäßiger KI-Nutzung. Digitale Gesundheit als weniger geeignet für Hospiz- und Palliativcare wahrgenommen (M=3,53 vs. 4,00 für allgemeines Gesundheitswesen). Hauptbarrieren: unzureichende Infrastruktur (75 %), begrenzte Digitalkompetenz von Patienten (67 %) und Angehörigen (62 %).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43227429",
+  "journal": "Psychiatr Pol",
+  "year": "2026",
+  "author": "Piwińska J et al.",
+  "pubdate": "30.11.2026",
+  "added": "22.12.2026",
+  "doi": "10.12740/PP/213416",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Europäische App-Studie mit gemessenem klinischen Effekt",
+  "title": "App-basierte CBT für Körperbild und emotionales Essverhalten: RCT mit gemessenen Effekten",
+  "sum": "Online-RCT mit 131 nicht-klinischen Teilnehmern zur Wirkung der COGITO-App mit mood-enhancing CBT-Techniken auf Körperbild, emotionales Essverhalten und verwandte Variablen über zwei Wochen.",
+  "result": "App-Gruppe zeigte vs. Kontrolle signifikante Verbesserung bei Körperbild (p=0,018, η²partial=0,04), nicht bei emotionalem Essverhalten (p>0,05). Signifikante Verbesserung in App-Gruppe bei Schlafqualität (p=0,021, η²partial=0,04), Angst (p=0,042, η²partial=0,03) und Interoception (p=0,024, η²partial=0,04).",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43213899",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhang Q et al.",
+  "pubdate": "04.12.2026",
+  "added": "19.12.2026",
+  "doi": "10.3389/fpubh.2026.2000483",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Methode zur Gesundheitskommunikation, sprachunabhängig von kulturellem Kontext übertragbar",
+  "title": "LLM-generierte Fragen gegen Gesundheitsmysterien: Intervention mit gemessenem Verhaltensergebnis",
+  "sum": "Online-Experiment mit 275 Teilnehmern, das LLM-generierte Multiple-Choice-Fragen zu 160 Debunking-Artikeln über Gesundheitsmysterien einsetzt, um Engagement und Überzeugungskraft zu erhöhen und Korrekturvertrauen zu messen.",
+  "result": "Etwa 60 % der Artikel ergaben hochwertige Multiple-Choice-Fragen ohne Item-Writing-Flaws. Engagement mit LLM-generierten Fragen vs. reines Lesen: signifikant höhere wahrgenommene Überzeugungskraft und höheres Vertrauen in Korrekturinformation für zwischenmenschliche Korrektur. Wahrgenommene Überzeugungskraft partiell mediierend für Effekt auf Vertrauen. Artikellänge und tägliche Lesegewohnheiten formbaren Engagement-Ergebnisse.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43184028",
+  "journal": "NEJM AI",
+  "year": "2026",
+  "author": "Alfsen ST et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1056/AIcs2600962",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Nordeuropäischer Setting, Warnsignal für dokumentationsabhängige Verfahren",
+  "title": "Fehler bei klinischer Nutzung eines Ambient-AI-Scribes: norwegische Prospektivstudie",
+  "sum": "Prospektive fünfwöchige Evaluation eines kommerziellen Ambient-Digital-Scribe in vier norwegischen Ambulanzen zur Erfassung von Fehlern, die klinische Folgen haben könnten.",
+  "result": "578 Draft-Noten generiert, 355 Nachbewertungsformulare eingereicht (61,4 %). Mindestens ein Major Error (könnte Behandlung, Verlauf oder Diagnose beeinflussen) in 42 von 355 Fällen (11,8 %, 95%-KI 8,9–15,6 %). Bei Rückbewertung durch Untersucher: potenzieller Schaden gering bis moderat in 37 (88,1 %), erheblich in 3 (7,1 %), 2 unbestimmt, keine schwerwiegend/lebensbedrohlich. Fehler eher in Spracherkennung (45,2 %) als in KI-Draft (33,3 %); 14,3 % in beiden. Häufigste Fehlertypen: sachlich (57,1 %), Halluzinationen/Hinzufügungen (28,6 %), Auslassungen (23,8 %). Minor Errors in 51,0 % der Formulare; Entwurfsqualität in 67,6 % als gut oder sehr gut bewertet.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
+  "pmid": "43171864",
+  "journal": "Int J Med Inform",
+  "year": "2027",
+  "author": "May S et al.",
+  "pubdate": "01.03.2027",
+  "added": "11.12.2026",
+  "doi": "10.1016/j.ijmedinf.2026.106860",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Studie zur neuen ePA-Implementierung im klinischen Betrieb",
+  "title": "Elektronische Patientenakte in deutschen Notaufnahmen: Implementierungserfahrungen und klinische Nutzbarkeit",
+  "sum": "Qualitative Studie mit 20 semistrukturierten Interviews in deutschen Notaufnahmen zur Implementierung, Nutzung und wahrgenommenen klinischen Effekten der ePA in den ersten vier Monaten nach verpflichtender Verfügbarkeit.",
+  "result": "Nur 4 von 20 Teilnehmern berichteten klinische Nutzung oder Tests; 14 keine berufliche Nutzung; 2 Unterschied zur lokalen EHR unklar. Trotz geringer Routinenutzung: sektorübergreifende Information als hochrelevant wahrgenommen, besonders bei unzuverlässiger Patientenhistorie. Wahrgenommene Barrieren: schlechte Integration in Spitalssysteme, zusätzliche Authentifizierungsschritte, unzuverlässige Infrastruktur, unklare Zuständigkeiten, undifferenzierte Zugangsrechte. Fachkräfte betonten Notwendigkeit notfallspezifischer Zusammenfassung und direkter Workflow-Integration.",
+  "aufgenommen": "2026-12-26"
+ },
+ {
   "pmid": "43239986",
   "journal": "JMIR Mhealth Uhealth",
   "year": "2026",
