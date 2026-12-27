@@ -1,5 +1,139 @@
 [
  {
+  "pmid": "43242119",
+  "journal": "Psychooncology",
+  "year": "2026",
+  "author": "Spahrkäs SS et al.",
+  "pubdate": "Dez. 2026",
+  "added": "25.12.2026",
+  "doi": "10.1002/pon.70662",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, vergleichbare Versorgungsstrukturen, sozialversicherungsbasiert.",
+  "title": "DiGA gegen Krebsermüdung: Wirksamkeit und Sicherheit im RCT",
+  "sum": "Deutsche RCT mit 215 Krebspatienten, die eine Multimoda-App plus Standardbetreuung mit Standardbetreuung allein verglichen über 12 Wochen bei tumorbedingtter Fatigue.",
+  "result": "Die App-Gruppe zeigte statistisch und klinisch signifikante Reduktion der Fatigue (MD -0,79; 95%-KI -1,29 bis -0,30; p=0,0016) und Verbesserung der Lebensqualität (MD 0,90; 95%-KI 0,16 bis 1,64; p=0,0178) gegenüber Kontrolle. Keine App-bezogenen Nebenwirkungen. Konsistente Effekte über Subgruppen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43241952",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Saelmans A et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/openhrt-2026-004550",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "UK-System mit vergleichbarer Primärversorgung, aber primär zu spezifisch für deutschland-Übertragbarkeit ohne Rekalibrierung.",
+  "title": "Kardiovaskuläre Risikoprognose: externe Validierung über zehn Jahre hinweg",
+  "sum": "Externe Validierung von fünf QRISK-Modellversionen (I bis IV) auf Basis von zehn Längsschnitt-Registern einschließlich britischer Primärdaten von 2007 bis 2024.",
+  "result": "Modellaktualisierungen zeigten geringen Effekt auf Diskrimination; Verbesserungen zwischen Versionen waren attributabel Änderungen der Populationszusammensetzung statt echter Modelloptimierung. Kalibrierung zeigte moderate Risikoüberschätzung; Netto-Nutzen an UK-Schwelle überwiegend negativ. Diskrimination stabil (0,80–0,87), klinischer Nutzen erfordert weitere Bewertung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239985",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Flathers M et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2196/108791",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Benchmarking-Praxis, für Deutschland regulatorisch relevant aber keine System-spezifischen Daten.",
+  "title": "Benchmarks für LLM-Sicherheit in der Psyche: Systematische Kartierung",
+  "sum": "Systematische Übersicht von 173 öffentlich verfügbaren Benchmarks zur Bewertung von LLMs in der psychischen Gesundheit (Publikationen 2012–Februar 2026).",
+  "result": "70% der Benchmarks erschienen 2024 oder später. Häufigste Inhalte: Risikobewertung (40%), therapeutische Fertigkeiten (30%), Diagnose (30%); Bias/Stigma nur 8%. Datenquellen: Social Media (39%), LLM-simuliert (32%), klinische Interviews (12%), EHR (6%). Ethics Review 30%, menschliche Leistungs-Baseline 16%, Dataset-Demografie 14%, Hidden Test Sets 2%. 47% nutzten LLM/automatisierte Methoden bei Item-Generierung oder Bewertung (90% in 2026-Präview).",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43239755",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Martis G et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.2196/91692",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "UK-Setting, proof-of-concept für Datenschutz durch On-Device-Processing, aber noch frühe Feasibility ohne klinische Validation.",
+  "title": "On-Device-LLM zur Vorhersage täglichen Wohlbefindens aus Smartphone-Daten",
+  "sum": "Machbarkeitsstudie mit 10 Erwachsenen über 30 Tage: lokale LLMs verarbeiten Sensor- und Social-Media-Daten täglich zur Vorhersage von Well-Being-Scores (Warwick-Edinburgh-Skala, 14–70).",
+  "result": "Fine-getunte Modelle erreichten auf Test-Set MAE 2,7–3,3 (bei Spanne 14–70), Token-Accuracy ≥95%. Fine-tuned Llama 3.2-1B: MAE 2,76 (Accuracy 95%). Kombinierte physische und virtuelle Eingaben zeigten ~10% relative MAE-Reduktion vs. Single-Modality. Memory-Footprint 1,6–1,7 GB für 1B-Modelle. Zero-Shot schlecht (MAE 12–28); Few-Shot und RAG intermediate. Kleine Stichprobe, keine externe Validierung; keine Belege für klinischen Nutzen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43229191",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Shi M et al.",
+  "pubdate": "18.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12933-026-03483-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, genuine deutsche Kohortendaten und Versorgungskontext mit Metabolom-Biobanking.",
+  "title": "Machine-Learning-Vorhersage von metabolischem Syndrom in deutschen Bevölkerungsdaten",
+  "sum": "Deutsche KORA-Kohort (n=1449, 6,5 Jahre Follow-up) mit Machine-Learning und Explainable AI: 136 Baseline-Features (121 Metabolite, 15 klinisch) zur Vorhersage von neuem metabolischem Syndrom; externe Replikation in UK Biobank (n=9394).",
+  "result": "248/1449 (17,1%) entwickelten MetS in KORA. Zehn-Feature-Modell: AUROC 0,787–0,820, besser als nur MetS-Komponenten (0,651–0,780), aber kein signifikanter Vorteil über sechs klinische Variablen allein (0,796–0,824). XAI identifizierte Nüchtern-Glukose und diastolischen Druck als Prädiktoren. Acht Prädiktoren in UK Biobank repliziert (signifikant, konsistente Richtung). Externe Modellvalidation noch nicht durchgeführt; klinischer Nutzen der Einzelrisiko-Stratifikation unklar.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43224360",
+  "journal": "BMC Med Educ",
+  "year": "2026",
+  "author": "Pedrosa AJ et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12909-026-11021-z",
+  "pubtype": [
+   "Journal Article",
+   "Scoping Review"
+  ],
+  "errata": [],
+  "transfer": "Europa (Autor aus Estland, teilweise deutschsprachiger Kontext), Implementierungsforschung zur Ausbildungsqualität übertragbar.",
+  "title": "Qualitätsindikatoren in Palliativmedizin-Ausbildung: AI-gestützte Synthese",
+  "sum": "Scoping Review mit AI-gestützter Datenextraktion (GPT-4o): 89 Evaluationsstudien zu Palliativmedizin-Ausbildung (2014–Mai 2024) zur Identifikation von Qualitätsindikatoren. Human Verification aller AI-Extraktionen.",
+  "result": "14 Qualitätsindikatoren identifiziert und in strukturelle (z.B. Curriculum-Entwicklung, lokale Expertise, Organisationsunterstützung), Prozess- (Flexibilität, Peer-Learning, Erfahrungsorientierung, Reflexion/Feedback, Assessment) und Ergebnisindikatoren (Kompetenz-Enhancement, Lernerfeedback, Praxis-Impact, Nachhaltigkeit) kategorisiert. Teile Alignment über Ausbildungsebenen; Unterschiede zwischen Undergraduate-, Postgraduate- und kontinuierlicher Fortbildung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43224345",
+  "journal": "BMC Med Ethics",
+  "year": "2026",
+  "author": "Gass SJ et al.",
+  "pubdate": "03.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12910-026-01635-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Tansania, aber ethische Prinzipien für digitale mHealth-Interventionen transnational anwendbar, Modell für Implementierungsforschung in Afrika.",
+  "title": "Ethische Gestaltung automatisierter SMS-Testeinladungen: Fokusgruppen in Tansania",
+  "sum": "Qualitative Studie (Fokusgruppen vor Pilot, Telefoninterviews während/nach): SMS-gestützte Referrral-Testeinladungen für HIV mit Analyse unter vier Ethik-Prinzipien (Transparenz, Agency, Accountability, Zugang).",
+  "result": "Interpretationen der Nachrichtenherkunft und des Zwecks variierten; Vertrauen und Engagement abhängig von Verständnis. Manche Teilnehmende sahen Nachrichten als unterstützend an, andere waren verunsichert über Auswahlkriterien. Reaktionen auf Weitergabe von Telefonnummern ohne vorherige Zustimmung waren gemischt. Vertraulichkeit, Timing und Inhalt beeinflussten Akzeptanz. Erkenntnisse führten zu Systemgestaltungs-Modifikationen; Partizipatives, kontextspezifisches Design als zentral identifiziert.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43241124",
   "journal": "RMD Open",
   "year": "2026",
