@@ -2225,9 +2225,9 @@
            Wortlaut vom Herausgeber festgelegt (24.10.2026); er muss gleich
            lauten wie auf „Über die Knowledge-Hubs" und „Themen & Quellen". -->
       <div class="studies-ki"><span class="ki-pille">Von KI ausgewählt und zusammengefasst</span></div>
-      <div class="studies-claim">Digitalisierung, KI &amp; Gesundheit — mit Bezug zu Deutschland ausgewählt</div>
+      <div class="studies-claim">Digitalisierung, KI &amp; Gesundheit, mit Bezug zu Deutschland ausgewählt</div>
       <div class="studies-status" id="studiesStatus" hidden></div>
-      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues — an Wochenenden häufig —, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach digitalen Anwendungen und Künstlicher Intelligenz in Verbindung mit der Gesundheitsversorgung. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Gesundheitssystemen und solche, die eine Anwendung in der Versorgung untersuchen — nicht die reine Methodenentwicklung ohne klinischen Bezug.</div>
+      <div class="studies-hint">Bei den Suchergebnissen handelt es sich um eine Momentaufnahme, um keinen Live-Feed. Die Liste wird jeden Morgen um 6 Uhr automatisch aus PubMed geholt, auf Deutsch zusammengefasst und neu veröffentlicht. Bringt PubMed an einem Tag nichts Neues, an Wochenenden häufig, bleiben die zuletzt gefundenen Studien aktuell, bis neue hinzukommen. Gesucht wird nach digitalen Anwendungen und Künstlicher Intelligenz in Verbindung mit der Gesundheitsversorgung. Ausgewählt wird nach Übertragbarkeit auf Deutschland: Vorrang haben Arbeiten aus vergleichbaren Gesundheitssystemen und solche, die eine Anwendung in der Versorgung untersuchen, nicht die reine Methodenentwicklung ohne klinischen Bezug.</div>
       <div class="studies-sub">Datenbank: <b>PubMed</b>, nach Datum sortiert · jede Studie mit deutscher Zusammenfassung · Zuletzt aktualisiert: <b id="snapDate">Momentaufnahme</b></div>
       <div class="dl-row">
         <span class="dl-label">Download:</span>
@@ -2286,7 +2286,7 @@
          Double-Opt-in und Einwilligung verwaltet werden. -->
     <div class="nl">
       <div class="nl-title">Studien-Newsletter</div>
-      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail — mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
+      <p class="nl-text">Diese Studienauswahl kommt auf Wunsch jeden Morgen per E-Mail, mit deutschen Zusammenfassungen und den Ergebniszahlen, dazu Word- und Excel-Download. Kostenfrei, jederzeit kündbar.</p>
       <a class="nl-btn" id="nlLink" href="newsletter.html">Newsletter abonnieren</a>
       <span class="nl-host">Kostenfrei, mit Bestätigung per E-Mail, jederzeit kündbar.</span>
     </div>
@@ -2328,7 +2328,7 @@ const CATS = [
    hinweis:"Die Informatik publiziert anders als die Medizin: begutachtete Konferenzbeiträge zählen hier mehr als Zeitschriftenaufsätze, und vieles erscheint zuerst als Preprint. Wer nur medizinische Datenbanken durchsucht, findet die Methodenarbeiten nicht."},
   {id:"evidenz", h:210, num:"04", name:"Systematische Reviews & Evidenzsynthesen"},
   {id:"modelle", h:196, num:"05", name:"KI-Modelle, Daten & Standards",
-   hinweis:"Diese Quellen liefern Modelle, Datensätze und Spezifikationen — keine Publikationen. Ein Suchbegriff führt hier zu einem Modell auf Hugging Face, einem Datensatz auf PhysioNet oder einem FHIR-Profil, nicht zu einer Studie."},
+   hinweis:"Diese Quellen liefern Modelle, Datensätze und Spezifikationen, keine Publikationen. Ein Suchbegriff führt hier zu einem Modell auf Hugging Face, einem Datensatz auf PhysioNet oder einem FHIR-Profil, nicht zu einer Studie."},
   {id:"policy", h:338, num:"06", name:"Regulierung, HTA & Gesundheitspolitik (international)"},
   {id:"praxis", h:38, num:"07", name:"Digitale Anwendungen & Versorgungspraxis"},
   {id:"openaccess", h:150, num:"08", name:"Open Access & Discovery"},
@@ -2341,131 +2341,131 @@ const CATS = [
 // === DB-BLOCK-START (themenspezifisch) ===
 const DB = [
   // 1 — Deutschsprachig: Digitalisierung, KI & Gesundheit
-  {c:"deutsch", n:"gematik", de:1, d:"Nationale Agentur für digitale Medizin — Telematikinfrastruktur, ePA, E-Rezept, Spezifikationen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gematik.de/"},
-  {c:"deutsch", n:"BfArM", de:1, d:"Bundesinstitut für Arzneimittel und Medizinprodukte — Medizinprodukte-Software, DiGA, Forschungsdatenzentrum, Terminologien.", t:"live", u:"https://www.bfarm.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?nn=1013702&templateQueryString=%s"},
+  {c:"deutsch", n:"gematik", de:1, d:"Nationale Agentur für digitale Medizin, Telematikinfrastruktur, ePA, E-Rezept, Spezifikationen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gematik.de/"},
+  {c:"deutsch", n:"BfArM", de:1, d:"Bundesinstitut für Arzneimittel und Medizinprodukte, Medizinprodukte-Software, DiGA, Forschungsdatenzentrum, Terminologien.", t:"live", u:"https://www.bfarm.de/SiteGlobals/Forms/Suche/Servicesuche_Formular.html?nn=1013702&templateQueryString=%s"},
   {c:"deutsch", n:"Bundesgesundheitsministerium", de:1, d:"Gesetze und Vorhaben zur Digitalisierung: Digital-Gesetz, Gesundheitsdatennutzungsgesetz, Digitalisierungsstrategie.", t:"live", u:"https://www.bundesgesundheitsministerium.de/suche?tx_solr%5Bq%5D=%s"},
-  {c:"deutsch", n:"Gemeinsamer Bundesausschuss (G-BA)", de:1, d:"Richtlinien, Erprobungen und Bewertungen — auch zu Telemedizin und digitalen Anwendungen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.g-ba.de/"},
-  {c:"deutsch", n:"IQWiG", de:1, d:"Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen — Nutzenbewertungen und Methodenpapiere. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.iqwig.de/"},
+  {c:"deutsch", n:"Gemeinsamer Bundesausschuss (G-BA)", de:1, d:"Richtlinien, Erprobungen und Bewertungen, auch zu Telemedizin und digitalen Anwendungen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.g-ba.de/"},
+  {c:"deutsch", n:"IQWiG", de:1, d:"Institut für Qualität und Wirtschaftlichkeit im Gesundheitswesen, Nutzenbewertungen und Methodenpapiere. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.iqwig.de/"},
   {c:"deutsch", n:"Kassenärztliche Bundesvereinigung (KBV)", de:1, d:"Praxisverwaltungssysteme, Zertifizierung, Videosprechstunde, Telematik im ambulanten Bereich. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.kbv.de/html/telematikinfrastruktur.php"},
   {c:"deutsch", n:"Zentralinstitut für die kassenärztliche Versorgung (Zi)", de:1, d:"Versorgungsdaten und Analysen zur ambulanten Versorgung, darunter Digitalisierungsgrad und Abrechnungsdaten. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.zi.de/"},
-  {c:"deutsch", n:"Medizininformatik-Initiative", de:1, d:"Bundesweiter Verbund der Universitätskliniken — Kerndatensatz, Datenintegrationszentren, Nutzung von Behandlungsdaten für die Forschung.", t:"live", u:"https://www.medizininformatik-initiative.de/?s=%s"},
-  {c:"deutsch", n:"bvitg", de:1, d:"Bundesverband Gesundheits-IT — Positionen und Marktsicht der Hersteller von Krankenhaus- und Praxissoftware.", t:"live", u:"https://www.bvitg.de/?s=%s"},
-  {c:"deutsch", n:"HL7 Deutschland", de:1, d:"Deutsche Anwendergruppe der Interoperabilitätsstandards HL7 und FHIR — Profile, Leitfäden, Veranstaltungen.", t:"live", u:"https://www.hl7.de/?s=%s"},
+  {c:"deutsch", n:"Medizininformatik-Initiative", de:1, d:"Bundesweiter Verbund der Universitätskliniken, Kerndatensatz, Datenintegrationszentren, Nutzung von Behandlungsdaten für die Forschung.", t:"live", u:"https://www.medizininformatik-initiative.de/?s=%s"},
+  {c:"deutsch", n:"bvitg", de:1, d:"Bundesverband Gesundheits-IT, Positionen und Marktsicht der Hersteller von Krankenhaus- und Praxissoftware.", t:"live", u:"https://www.bvitg.de/?s=%s"},
+  {c:"deutsch", n:"HL7 Deutschland", de:1, d:"Deutsche Anwendergruppe der Interoperabilitätsstandards HL7 und FHIR, Profile, Leitfäden, Veranstaltungen.", t:"live", u:"https://www.hl7.de/?s=%s"},
   {c:"deutsch", n:"Deutscher Ethikrat", de:1, d:"Stellungnahmen zu Künstlicher Intelligenz, Mensch-Maschine-Verhältnis und Datennutzung in der Medizin. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.ethikrat.org/publikationen/"},
-  {c:"deutsch", n:"gesund.bund.de", de:1, d:"Nationales Gesundheitsportal des Bundes — geprüfte Gesundheitsinformationen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://gesund.bund.de/"},
-  {c:"deutsch", n:"ELGA (Österreich)", de:1, d:"Elektronische Gesundheitsakte Österreichs — Betrieb, Rechtsrahmen und Anwendungen im DACH-Vergleich.", t:"portal", u:"https://www.elga.gv.at/"},
-  {c:"deutsch", n:"eHealth Suisse", de:1, d:"Kompetenz- und Koordinationsstelle von Bund und Kantonen — elektronisches Patientendossier der Schweiz.", t:"live", u:"https://www.e-health-suisse.ch/suche?tx_solr%5Bq%5D=%s"},
-  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften — Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
-  {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED) — u. a. GMDS-Tagungsbände zur Medizinischen Informatik.", t:"portal", u:"https://www.egms.de/"},
-  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung — durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=ki-hub&utm_medium=referral&utm_campaign=ki-portal", b:0},
-  {c:"deutsch", n:"Knowledge-Hub Versorgungsforschung", de:1, d:"Schwesterportal von Monitor Versorgungsforschung — dieselbe Suche über alle Datenbanken der Versorgungsforschung.", t:"portal", u:"https://wissen.m-vf.de/"},
-  {c:"deutsch", n:"Knowledge-Hub Hitze, Klima & Gesundheit", de:1, d:"Schwesterportal zum Themenfeld Klimawandel und Gesundheit — Fachdatenbanken, Klimadaten und Hitzeschutz.", t:"portal", u:"https://klima.m-vf.de/"},
-  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland – Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
+  {c:"deutsch", n:"gesund.bund.de", de:1, d:"Nationales Gesundheitsportal des Bundes, geprüfte Gesundheitsinformationen. Begriff nach Öffnen eingeben.", t:"portal", u:"https://gesund.bund.de/"},
+  {c:"deutsch", n:"ELGA (Österreich)", de:1, d:"Elektronische Gesundheitsakte Österreichs, Betrieb, Rechtsrahmen und Anwendungen im DACH-Vergleich.", t:"portal", u:"https://www.elga.gv.at/"},
+  {c:"deutsch", n:"eHealth Suisse", de:1, d:"Kompetenz- und Koordinationsstelle von Bund und Kantonen, elektronisches Patientendossier der Schweiz.", t:"live", u:"https://www.e-health-suisse.ch/suche?tx_solr%5Bq%5D=%s"},
+  {c:"deutsch", n:"LIVIVO (ZB MED)", de:1, d:"Größtes deutschsprachiges Suchportal der Lebenswissenschaften. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.livivo.de/"},
+  {c:"deutsch", n:"German Medical Science (GMS)", de:1, d:"Open-Access-Portal deutscher medizinischer Fachgesellschaften (AWMF/ZB MED): u. a. GMDS-Tagungsbände zur Medizinischen Informatik.", t:"portal", u:"https://www.egms.de/"},
+  {c:"deutsch", n:"Monitor Versorgungsforschung", de:1, d:"Deutsche Fachzeitschrift für Politik, Praxis & Forschung der Versorgung, durchsuchbares Facharchiv.", t:"live", u:"https://www.monitor-versorgungsforschung.de/?s=%s&utm_source=ki-hub&utm_medium=referral&utm_campaign=ki-portal", b:0},
+  {c:"deutsch", n:"Knowledge-Hub Versorgungsforschung", de:1, d:"Schwesterportal von Monitor Versorgungsforschung, dieselbe Suche über alle Datenbanken der Versorgungsforschung.", t:"portal", u:"https://wissen.m-vf.de/"},
+  {c:"deutsch", n:"Knowledge-Hub Hitze, Klima & Gesundheit", de:1, d:"Schwesterportal zum Themenfeld Klimawandel und Gesundheit, Fachdatenbanken, Klimadaten und Hitzeschutz.", t:"portal", u:"https://klima.m-vf.de/"},
+  {c:"deutsch", n:"Gesundheitsinformation.de (IQWiG)", de:1, d:"Evidenzbasierte Patienteninformation des IQWiG und von Cochrane Deutschland. Krankheitsbilder, Behandlungen, Vorsorge, jeweils mit der Studienlage dahinter. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.gesundheitsinformation.de/"},
 
   // 2 — Bibliografisch international
   {c:"biblio", n:"PubMed / MEDLINE", d:"Die zentrale biomedizinische Datenbank der US-Nationalbibliothek (NLM). >37 Mio. Nachweise.", t:"live", u:"https://pubmed.ncbi.nlm.nih.gov/?term=%s", b:1},
   {c:"biblio", n:"PubMed Central (PMC)", d:"Volltext-Archiv frei zugänglicher biomedizinischer Artikel.", t:"live", u:"https://www.ncbi.nlm.nih.gov/pmc/?term=%s", b:1},
   {c:"biblio", n:"Europe PMC", d:"Europäisches Pendant zu PMC mit Volltexten, Preprints und Fördermittel-Nachweisen.", t:"live", u:"https://europepmc.org/search?query=%s", b:1},
-  {c:"biblio", n:"JMIR — Journal of Medical Internet Research", d:"Die führende Zeitschriftenfamilie der digitalen Gesundheit, vollständig Open Access — von mHealth bis KI in der Versorgung.", t:"live", u:"https://www.jmir.org/search?any=%s"},
+  {c:"biblio", n:"JMIR, Journal of Medical Internet Research", d:"Die führende Zeitschriftenfamilie der digitalen Gesundheit, vollständig Open Access, von mHealth bis KI in der Versorgung.", t:"live", u:"https://www.jmir.org/search?any=%s"},
   {c:"biblio", n:"npj Digital Medicine", d:"Open-Access-Zeitschrift von Nature zu digitaler Medizin und maschinellem Lernen in der Klinik. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.nature.com/npjdigitalmed/"},
   {c:"biblio", n:"The Lancet Digital Health", d:"Klinisch ausgerichtete Zeitschrift zu digitalen Technologien und KI in der Gesundheitsversorgung. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.thelancet.com/journals/landig/home"},
   {c:"biblio", n:"Embase", d:"Biomedizin & Pharmakologie mit starkem Europa-Fokus (Elsevier).", t:"lic", u:"https://www.embase.com/"},
-  {c:"biblio", n:"Web of Science", d:"Interdisziplinäre Zitationsdatenbank (Clarivate) — deckt Medizin und Informatik gleichermaßen ab.", t:"lic", u:"https://www.webofscience.com/"},
+  {c:"biblio", n:"Web of Science", d:"Interdisziplinäre Zitationsdatenbank (Clarivate): deckt Medizin und Informatik gleichermaßen ab.", t:"lic", u:"https://www.webofscience.com/"},
   {c:"biblio", n:"Scopus", d:"Große Abstract- & Zitationsdatenbank (Elsevier).", t:"lic", u:"https://www.scopus.com/"},
-  {c:"biblio", n:"CINAHL", d:"Pflege & Gesundheitsfachberufe (EBSCO) — digitale Assistenz, Telepflege, Dokumentationssysteme.", t:"lic", u:"https://www.ebsco.com/products/research-databases/cinahl-database"},
-  {c:"biblio", n:"APA PsycInfo", d:"Psychologie & Verhaltenswissenschaften — Mensch-Technik-Interaktion, digitale Therapieangebote, Vertrauen in Algorithmen.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
-  {c:"biblio", n:"Inspec", d:"Bibliografische Datenbank der Physik, Elektrotechnik und Informatik (IET) — die technische Gegenseite zu MEDLINE.", t:"lic", u:"https://www.theiet.org/publishing/inspec/"},
+  {c:"biblio", n:"CINAHL", d:"Pflege & Gesundheitsfachberufe (EBSCO): digitale Assistenz, Telepflege, Dokumentationssysteme.", t:"lic", u:"https://www.ebsco.com/products/research-databases/cinahl-database"},
+  {c:"biblio", n:"APA PsycInfo", d:"Psychologie & Verhaltenswissenschaften, Mensch-Technik-Interaktion, digitale Therapieangebote, Vertrauen in Algorithmen.", t:"lic", u:"https://www.apa.org/pubs/databases/psycinfo"},
+  {c:"biblio", n:"Inspec", d:"Bibliografische Datenbank der Physik, Elektrotechnik und Informatik (IET): die technische Gegenseite zu MEDLINE.", t:"lic", u:"https://www.theiet.org/publishing/inspec/"},
 
   // 3 — Informatik & KI-Forschung
-  {c:"informatik", n:"IEEE Xplore", d:"Zeitschriften und Konferenzbände der IEEE — Biomedical and Health Informatics, Medical Imaging, Signalverarbeitung.", t:"live", u:"https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=%s"},
-  {c:"informatik", n:"ACM Digital Library", d:"Volltextbibliothek der Association for Computing Machinery — Konferenzen zu Mensch-Computer-Interaktion, Fairness und Gesundheitsinformatik.", t:"live", u:"https://dl.acm.org/action/doSearch?AllField=%s"},
+  {c:"informatik", n:"IEEE Xplore", d:"Zeitschriften und Konferenzbände der IEEE, Biomedical and Health Informatics, Medical Imaging, Signalverarbeitung.", t:"live", u:"https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=%s"},
+  {c:"informatik", n:"ACM Digital Library", d:"Volltextbibliothek der Association for Computing Machinery, Konferenzen zu Mensch-Computer-Interaktion, Fairness und Gesundheitsinformatik.", t:"live", u:"https://dl.acm.org/action/doSearch?AllField=%s"},
   {c:"informatik", n:"arXiv", d:"Der zentrale Preprint-Server der Informatik. Neue KI-Verfahren erscheinen hier Monate vor jeder Zeitschrift.", t:"live", u:"https://arxiv.org/search/?searchtype=all&query=%s"},
-  {c:"informatik", n:"dblp", d:"Vollständige Bibliografie der Informatik (Universität Trier) — der zuverlässigste Weg zum Werkverzeichnis einer Autorin oder eines Autors.", t:"live", u:"https://dblp.org/search?q=%s"},
-  {c:"informatik", n:"OpenReview", d:"Offene Begutachtung großer KI-Konferenzen (ICLR, NeurIPS) — Beiträge samt Gutachten und Erwiderungen.", t:"live", u:"https://openreview.net/search?query=%s"},
-  {c:"informatik", n:"ACL Anthology", d:"Volltextarchiv der Computerlinguistik — maßgeblich für Sprachmodelle und die Verarbeitung klinischer Texte. Begriff nach Öffnen eingeben.", t:"portal", u:"https://aclanthology.org/"},
-  {c:"informatik", n:"Proceedings of Machine Learning Research", d:"Konferenzbände von ICML, AISTATS und der Machine Learning for Healthcare Conference — frei zugänglich.", t:"portal", u:"https://proceedings.mlr.press/"},
+  {c:"informatik", n:"dblp", d:"Vollständige Bibliografie der Informatik (Universität Trier): der zuverlässigste Weg zum Werkverzeichnis einer Autorin oder eines Autors.", t:"live", u:"https://dblp.org/search?q=%s"},
+  {c:"informatik", n:"OpenReview", d:"Offene Begutachtung großer KI-Konferenzen (ICLR, NeurIPS): Beiträge samt Gutachten und Erwiderungen.", t:"live", u:"https://openreview.net/search?query=%s"},
+  {c:"informatik", n:"ACL Anthology", d:"Volltextarchiv der Computerlinguistik, maßgeblich für Sprachmodelle und die Verarbeitung klinischer Texte. Begriff nach Öffnen eingeben.", t:"portal", u:"https://aclanthology.org/"},
+  {c:"informatik", n:"Proceedings of Machine Learning Research", d:"Konferenzbände von ICML, AISTATS und der Machine Learning for Healthcare Conference, frei zugänglich.", t:"portal", u:"https://proceedings.mlr.press/"},
   {c:"informatik", n:"NeurIPS Proceedings", d:"Vollständiges Archiv der größten KI-Konferenz, alle Jahrgänge frei im Volltext.", t:"portal", u:"https://papers.nips.cc/"},
-  {c:"informatik", n:"AMIA", d:"American Medical Informatics Association — Tagungsbände der medizinischen Informatik, über PMC frei zugänglich.", t:"portal", u:"https://www.amia.org/"},
+  {c:"informatik", n:"AMIA", d:"American Medical Informatics Association, Tagungsbände der medizinischen Informatik, über PMC frei zugänglich.", t:"portal", u:"https://www.amia.org/"},
   {c:"informatik", n:"IMIA Yearbook of Medical Informatics", d:"Jährliche Übersicht der International Medical Informatics Association zum Stand des Fachs.", t:"portal", u:"https://www.imia-medinfo.org/"},
 
   // 4 — Evidenzsynthesen
-  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien — Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
+  {c:"evidenz", n:"Cochrane Library", d:"Systematische Reviews & kontrollierte Studien, Goldstandard der Evidenzsynthese.", t:"live", u:"https://www.cochranelibrary.com/search?q=%s"},
   {c:"evidenz", n:"Epistemonikos", d:"Datenbank systematischer Reviews und ihrer eingeschlossenen Studien.", t:"live", u:"https://www.epistemonikos.org/en/search?q=%s"},
   {c:"evidenz", n:"Trip Database", d:"Klinische Suchmaschine für evidenzbasierte Antworten & Leitlinien.", t:"live", u:"https://www.tripdatabase.com/search?criteria=%s"},
-  {c:"evidenz", n:"INAHTA HTA Database", d:"Internationales Netzwerk der HTA-Agenturen — Bewertungen digitaler Technologien aus aller Welt.", t:"live", u:"https://www.inahta.org/?s=%s"},
+  {c:"evidenz", n:"INAHTA HTA Database", d:"Internationales Netzwerk der HTA-Agenturen, Bewertungen digitaler Technologien aus aller Welt.", t:"live", u:"https://www.inahta.org/?s=%s"},
   {c:"evidenz", n:"Campbell Collaboration", d:"Systematische Reviews zu sozialen und bildungsbezogenen Interventionen, Evidence & Gap Maps.", t:"live", u:"https://onlinelibrary.wiley.com/action/doSearch?SeriesKey=18911803&AllField=%s"},
   {c:"evidenz", n:"PROSPERO", d:"Internationales Register geplanter systematischer Reviews (CRD, York).", t:"portal", u:"https://www.crd.york.ac.uk/prospero/"},
   {c:"evidenz", n:"JBI EBP Database", d:"Evidenzsynthesen des Joanna Briggs Institute.", t:"portal", u:"https://jbi.global/ebp"},
 
   // 5 — KI-Modelle, Daten & Standards (keine Publikationen)
-  {c:"modelle", n:"Hugging Face", d:"Größtes offenes Verzeichnis von KI-Modellen und Datensätzen — hier liegen die medizinischen Sprach- und Bildmodelle selbst, nicht nur ihre Beschreibung.", t:"live", u:"https://huggingface.co/models?search=%s"},
+  {c:"modelle", n:"Hugging Face", d:"Größtes offenes Verzeichnis von KI-Modellen und Datensätzen, hier liegen die medizinischen Sprach- und Bildmodelle selbst, nicht nur ihre Beschreibung.", t:"live", u:"https://huggingface.co/models?search=%s"},
   {c:"modelle", n:"Papers with Code", d:"Verbindet Veröffentlichungen mit dem zugehörigen Quellcode und den Bestenlisten der Benchmarks. Begriff nach Öffnen eingeben.", t:"portal", u:"https://paperswithcode.com/"},
-  {c:"modelle", n:"PhysioNet", d:"Archiv klinischer Forschungsdaten (MIT) — Intensivdaten wie MIMIC, EKG- und Signaldatenbanken, meist nach Schulung zugänglich.", t:"live", u:"https://physionet.org/content/?topic=%s"},
+  {c:"modelle", n:"PhysioNet", d:"Archiv klinischer Forschungsdaten (MIT): Intensivdaten wie MIMIC, EKG- und Signaldatenbanken, meist nach Schulung zugänglich.", t:"live", u:"https://physionet.org/content/?topic=%s"},
   {c:"modelle", n:"Kaggle", d:"Datensätze und Wettbewerbe des maschinellen Lernens, darunter zahlreiche medizinische Bild- und Tabellendaten.", t:"live", u:"https://www.kaggle.com/search?q=%s"},
   {c:"modelle", n:"OpenML", d:"Offene Plattform für Datensätze, Aufgaben und reproduzierbare Experimente. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.openml.org/"},
   {c:"modelle", n:"re3data", d:"Verzeichnis von über 3.000 Forschungsdaten-Repositorien, nach Fach und Zugangsbedingung filterbar. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.re3data.org/"},
-  {c:"modelle", n:"OHDSI / OMOP", d:"Weltweiter Verbund für ein gemeinsames Datenmodell von Behandlungsdaten — Grundlage vieler internationaler Auswertungen.", t:"live", u:"https://www.ohdsi.org/?s=%s"},
-  {c:"modelle", n:"Simplifier.net", d:"Verzeichnis der FHIR-Profile und Implementierungsleitfäden — auch die deutschen Profile von gematik und MII liegen hier.", t:"live", u:"https://simplifier.net/search?q=%s"},
-  {c:"modelle", n:"HL7 FHIR", d:"Der maßgebliche Interoperabilitätsstandard für Gesundheitsdaten — Spezifikation im Volltext.", t:"portal", u:"https://www.hl7.org/fhir/"},
-  {c:"modelle", n:"SNOMED CT Browser", d:"Internationale klinische Terminologie — seit 2021 mit deutscher Landeslizenz frei nutzbar.", t:"portal", u:"https://browser.ihtsdotools.org/"},
-  {c:"modelle", n:"LOINC", d:"Standardisierte Codes für Laborwerte und Messungen — unverzichtbar für den Datenaustausch. Begriff nach Öffnen eingeben.", t:"portal", u:"https://loinc.org/search/"},
+  {c:"modelle", n:"OHDSI / OMOP", d:"Weltweiter Verbund für ein gemeinsames Datenmodell von Behandlungsdaten, Grundlage vieler internationaler Auswertungen.", t:"live", u:"https://www.ohdsi.org/?s=%s"},
+  {c:"modelle", n:"Simplifier.net", d:"Verzeichnis der FHIR-Profile und Implementierungsleitfäden, auch die deutschen Profile von gematik und MII liegen hier.", t:"live", u:"https://simplifier.net/search?q=%s"},
+  {c:"modelle", n:"HL7 FHIR", d:"Der maßgebliche Interoperabilitätsstandard für Gesundheitsdaten, Spezifikation im Volltext.", t:"portal", u:"https://www.hl7.org/fhir/"},
+  {c:"modelle", n:"SNOMED CT Browser", d:"Internationale klinische Terminologie, seit 2021 mit deutscher Landeslizenz frei nutzbar.", t:"portal", u:"https://browser.ihtsdotools.org/"},
+  {c:"modelle", n:"LOINC", d:"Standardisierte Codes für Laborwerte und Messungen, unverzichtbar für den Datenaustausch. Begriff nach Öffnen eingeben.", t:"portal", u:"https://loinc.org/search/"},
   {c:"modelle", n:"ICD-11 (WHO)", d:"Aktuelle Fassung der internationalen Klassifikation der Krankheiten, vollständig digital angelegt.", t:"portal", u:"https://icd.who.int/browse11"},
-  {c:"modelle", n:"Forschungsdatenzentrum Gesundheit (FDZ)", de:1, d:"Abrechnungsdaten aller gesetzlich Versicherten beim BfArM — Antragsweg, Datensatzbeschreibung, Metadaten.", t:"portal", u:"https://www.forschungsdatenzentrum-gesundheit.de/"},
+  {c:"modelle", n:"Forschungsdatenzentrum Gesundheit (FDZ)", de:1, d:"Abrechnungsdaten aller gesetzlich Versicherten beim BfArM, Antragsweg, Datensatzbeschreibung, Metadaten.", t:"portal", u:"https://www.forschungsdatenzentrum-gesundheit.de/"},
   {c:"modelle", n:"Forschungsdatenportal Gesundheit", de:1, d:"Zentraler Zugang zu Datensätzen der Medizininformatik-Initiative und weiterer Verbünde.", t:"portal", u:"https://forschen-fuer-gesundheit.de/"},
 
   // 6 — Regulierung, HTA & Gesundheitspolitik international
-  {c:"policy", n:"WHO — Digital Health", d:"Globale Strategie, Leitlinien zur Ethik und Governance von KI im Gesundheitswesen, Länderberichte.", t:"portal", u:"https://www.who.int/health-topics/digital-health"},
-  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO — Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
-  {c:"policy", n:"EU AI Act — Explorer", d:"Durchsuchbare Fassung der KI-Verordnung mit Erwägungsgründen und Fristen — die Hochrisiko-Einstufung betrifft Medizinprodukte unmittelbar.", t:"live", u:"https://artificialintelligenceact.eu/?s=%s"},
-  {c:"policy", n:"EUR-Lex", d:"Amtliche Rechtsquelle der EU — Verordnungstexte zu KI, MDR, Datenschutz und Gesundheitsdatenraum. Begriff nach Öffnen eingeben.", t:"portal", u:"https://eur-lex.europa.eu/homepage.html"},
-  {c:"policy", n:"Europäische Kommission — Digitale Strategie", d:"Politik und Rechtsetzung zu KI, Daten und dem Europäischen Gesundheitsdatenraum (EHDS).", t:"live", u:"https://digital-strategy.ec.europa.eu/en/search?text=%s"},
-  {c:"policy", n:"EMA — Künstliche Intelligenz", d:"Europäische Arzneimittelagentur: Reflexionspapier und Arbeitsplan zum Einsatz von KI im Lebenszyklus von Arzneimitteln.", t:"portal", u:"https://www.ema.europa.eu/en/about-us/how-we-work/big-data/artificial-intelligence"},
-  {c:"policy", n:"FDA — KI-fähige Medizinprodukte", d:"Fortlaufend gepflegte Liste der in den USA zugelassenen Produkte mit KI-Funktion — die belastbarste Übersicht des Marktes.", t:"portal", u:"https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-device-list"},
-  {c:"policy", n:"NICE", d:"Britische Bewertungsbehörde — Evidenzrahmen für digitale Gesundheitstechnologien, frühe Wertbestimmung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
+  {c:"policy", n:"WHO, Digital Health", d:"Globale Strategie, Leitlinien zur Ethik und Governance von KI im Gesundheitswesen, Länderberichte.", t:"portal", u:"https://www.who.int/health-topics/digital-health"},
+  {c:"policy", n:"WHO IRIS", d:"Institutionelles Repositorium der WHO, Volltexte aller Berichte und Leitlinien.", t:"live", u:"https://iris.who.int/discover?query=%s"},
+  {c:"policy", n:"EU AI Act, Explorer", d:"Durchsuchbare Fassung der KI-Verordnung mit Erwägungsgründen und Fristen, die Hochrisiko-Einstufung betrifft Medizinprodukte unmittelbar.", t:"live", u:"https://artificialintelligenceact.eu/?s=%s"},
+  {c:"policy", n:"EUR-Lex", d:"Amtliche Rechtsquelle der EU, Verordnungstexte zu KI, MDR, Datenschutz und Gesundheitsdatenraum. Begriff nach Öffnen eingeben.", t:"portal", u:"https://eur-lex.europa.eu/homepage.html"},
+  {c:"policy", n:"Europäische Kommission, Digitale Strategie", d:"Politik und Rechtsetzung zu KI, Daten und dem Europäischen Gesundheitsdatenraum (EHDS).", t:"live", u:"https://digital-strategy.ec.europa.eu/en/search?text=%s"},
+  {c:"policy", n:"EMA, Künstliche Intelligenz", d:"Europäische Arzneimittelagentur: Reflexionspapier und Arbeitsplan zum Einsatz von KI im Lebenszyklus von Arzneimitteln.", t:"portal", u:"https://www.ema.europa.eu/en/about-us/how-we-work/big-data/artificial-intelligence"},
+  {c:"policy", n:"FDA, KI-fähige Medizinprodukte", d:"Fortlaufend gepflegte Liste der in den USA zugelassenen Produkte mit KI-Funktion, die belastbarste Übersicht des Marktes.", t:"portal", u:"https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-device-list"},
+  {c:"policy", n:"NICE", d:"Britische Bewertungsbehörde, Evidenzrahmen für digitale Gesundheitstechnologien, frühe Wertbestimmung.", t:"live", u:"https://www.nice.org.uk/search?q=%s"},
   {c:"policy", n:"GOV.UK (MHRA und DHSC)", d:"Britische Regulierung von Software als Medizinprodukt, KI-Leitfäden und Regierungsberichte.", t:"live", u:"https://www.gov.uk/search/all?keywords=%s"},
-  {c:"policy", n:"OECD — Digital Health", d:"Ländervergleiche zu Gesundheitsdaten, Digitalisierungsgrad und KI-Politik.", t:"portal", u:"https://www.oecd.org/en/topics/digital-health.html"},
+  {c:"policy", n:"OECD, Digital Health", d:"Ländervergleiche zu Gesundheitsdaten, Digitalisierungsgrad und KI-Politik.", t:"portal", u:"https://www.oecd.org/en/topics/digital-health.html"},
   {c:"policy", n:"Ada Lovelace Institute", d:"Unabhängige Forschung zu Datenpolitik und KI-Regulierung, mit eigenem Schwerpunkt Gesundheit.", t:"live", u:"https://www.adalovelaceinstitute.org/?s=%s"},
   {c:"policy", n:"Nuffield Council on Bioethics", d:"Ethische Analysen zu KI in Diagnose und Therapie, Datenspende und Genomik.", t:"live", u:"https://www.nuffieldbioethics.org/?s=%s"},
   {c:"policy", n:"Europäischer Gesundheitsdatenraum (EHDS)", d:"Rechtsrahmen für die Primär- und Sekundärnutzung von Gesundheitsdaten in der EU.", t:"portal", u:"https://health.ec.europa.eu/ehealth-digital-health-and-care/european-health-data-space_en"},
 
   // 7 — Digitale Anwendungen & Versorgungspraxis
-  {c:"praxis", n:"DiGA-Verzeichnis (BfArM)", de:1, d:"Amtliches Verzeichnis der erstattungsfähigen digitalen Gesundheitsanwendungen — mit Evidenznachweis je Anwendung. Begriff nach Öffnen eingeben.", t:"portal", u:"https://diga.bfarm.de/de/verzeichnis"},
-  {c:"praxis", n:"DiPA-Verzeichnis (BfArM)", de:1, d:"Digitale Pflegeanwendungen — das Pendant zur DiGA für die Pflegeversicherung.", t:"portal", u:"https://diga.bfarm.de/de/dipa/verzeichnis"},
-  {c:"praxis", n:"gematik Fachportal", de:1, d:"Spezifikationen, Zulassungen und Betriebsstand der Telematikinfrastruktur — die technische Referenz für ePA und E-Rezept.", t:"portal", u:"https://fachportal.gematik.de/"},
+  {c:"praxis", n:"DiGA-Verzeichnis (BfArM)", de:1, d:"Amtliches Verzeichnis der erstattungsfähigen digitalen Gesundheitsanwendungen, mit Evidenznachweis je Anwendung. Begriff nach Öffnen eingeben.", t:"portal", u:"https://diga.bfarm.de/de/verzeichnis"},
+  {c:"praxis", n:"DiPA-Verzeichnis (BfArM)", de:1, d:"Digitale Pflegeanwendungen, das Pendant zur DiGA für die Pflegeversicherung.", t:"portal", u:"https://diga.bfarm.de/de/dipa/verzeichnis"},
+  {c:"praxis", n:"gematik Fachportal", de:1, d:"Spezifikationen, Zulassungen und Betriebsstand der Telematikinfrastruktur, die technische Referenz für ePA und E-Rezept.", t:"portal", u:"https://fachportal.gematik.de/"},
   {c:"praxis", n:"DigitalRadar Krankenhaus", de:1, d:"Bundesweite Reifegradmessung der Krankenhausdigitalisierung im Rahmen des Krankenhauszukunftsgesetzes.", t:"portal", u:"https://www.digitalradar-krankenhaus.de/"},
-  {c:"praxis", n:"Krankenhauszukunftsfonds (BAS)", de:1, d:"Förderung der Krankenhausdigitalisierung — Fördertatbestände, Antragsverfahren, Berichte.", t:"portal", u:"https://www.bundesamtsozialesicherung.de/de/themen/krankenhauszukunftsfonds/"},
-  {c:"praxis", n:"NHS England — Digital", d:"Umsetzungserfahrung des größten staatlichen Gesundheitssystems Europas. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.england.nhs.uk/digitaltechnology/"},
-  {c:"praxis", n:"NHS — Digital Technology Assessment Criteria", d:"Prüfkriterien für digitale Anwendungen im NHS — das britische Gegenstück zum DiGA-Verfahren.", t:"portal", u:"https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac"},
-  {c:"praxis", n:"HIMSS", d:"Internationaler Fachverband der Gesundheits-IT — Reifegradmodelle (EMRAM) und Marktüberblick. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.himss.org/"},
+  {c:"praxis", n:"Krankenhauszukunftsfonds (BAS)", de:1, d:"Förderung der Krankenhausdigitalisierung, Fördertatbestände, Antragsverfahren, Berichte.", t:"portal", u:"https://www.bundesamtsozialesicherung.de/de/themen/krankenhauszukunftsfonds/"},
+  {c:"praxis", n:"NHS England, Digital", d:"Umsetzungserfahrung des größten staatlichen Gesundheitssystems Europas. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.england.nhs.uk/digitaltechnology/"},
+  {c:"praxis", n:"NHS, Digital Technology Assessment Criteria", d:"Prüfkriterien für digitale Anwendungen im NHS, das britische Gegenstück zum DiGA-Verfahren.", t:"portal", u:"https://digital.nhs.uk/services/digital-technology-assessment-criteria-dtac"},
+  {c:"praxis", n:"HIMSS", d:"Internationaler Fachverband der Gesundheits-IT, Reifegradmodelle (EMRAM) und Marktüberblick. Begriff nach Öffnen eingeben.", t:"portal", u:"https://www.himss.org/"},
   {c:"praxis", n:"Global Digital Health Monitor", d:"Ländervergleich des Digitalisierungsstands von Gesundheitssystemen weltweit.", t:"portal", u:"https://digitalhealthmonitor.org/"},
 
   // 8 — Open Access & Discovery
   {c:"openaccess", n:"Google Scholar", d:"Breite Suchmaschine für wissenschaftliche Literatur inkl. grauer Literatur & Zitationen.", t:"live", u:"https://scholar.google.com/scholar?q=%s", b:1},
   {c:"openaccess", n:"Semantic Scholar", d:"KI-gestützte Discovery mit Zitationskontext (Allen Institute).", t:"live", u:"https://www.semanticscholar.org/search?q=%s&sort=relevance"},
   {c:"openaccess", n:"OpenAlex", d:"Offener Katalog von >250 Mio. Werken, Autoren & Institutionen.", t:"live", u:"https://openalex.org/works?filter=default.search%3A%s", b:1},
-  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine — >400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
+  {c:"openaccess", n:"BASE", d:"Bielefeld Academic Search Engine, mehr als 400 Mio. Dokumente aus Repositorien.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s"},
   {c:"openaccess", n:"CORE", d:"Weltweit größte Sammlung offener Volltexte aus Repositorien.", t:"live", u:"https://core.ac.uk/search?q=%s"},
-  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals — qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
-  {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente — bei KI-Verfahren oft der schnellere Weg zum Stand der Technik.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
+  {c:"openaccess", n:"DOAJ", d:"Directory of Open Access Journals, qualitätsgeprüfte OA-Artikel.", t:"live", u:'https://doaj.org/search/articles?source=%7B%22query%22%3A%7B%22query_string%22%3A%7B%22query%22%3A%22%s%22%2C%22default_operator%22%3A%22AND%22%7D%7D%7D'},
+  {c:"openaccess", n:"The Lens", d:"Verknüpfte Suche über Publikationen und Patente, bei KI-Verfahren oft der schnellere Weg zum Stand der Technik.", t:"live", u:"https://www.lens.org/lens/search/scholar/list?q=%s"},
   {c:"openaccess", n:"Dimensions", d:"Publikationen, Förderung, Patente & klinische Studien vernetzt (Digital Science).", t:"live", u:"https://app.dimensions.ai/discover/publication?search_text=%s"},
   {c:"openaccess", n:"Zenodo", d:"Offenes Repositorium (CERN) für Artikel, Daten, Software und Modellgewichte.", t:"live", u:"https://zenodo.org/search?q=%s", b:1},
 
   // 9 — Studienregister & Preprints
   {c:"register", n:"ClinicalTrials.gov", d:"Weltweit größtes Register klinischer Studien (NLM).", t:"live", u:"https://clinicaltrials.gov/search?term=%s", b:1},
-  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien — Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
+  {c:"register", n:"DRKS", de:1, d:"Deutsches Register Klinischer Studien. Begriff nach Öffnen eingeben.", t:"portal", u:"https://drks.de/"},
   {c:"register", n:"Health Study Hub (NFDI4Health)", de:1, d:"Verzeichnis deutscher Studien der klinischen, epidemiologischen und Public-Health-Forschung, getragen vom DFG-Konsortium NFDI4Health. Führt auch laufende und unveröffentlichte Studien sowie deren Material: Fragebögen, Datenwörterbücher, Codebücher und Verfahrensanweisungen. Deutsche Titel sind enthalten. Achtung: Ein Leerzeichen wirkt dort als OR, nicht als AND.", t:"live", u:"https://health-study-hub.de/search?q=%s", b:1},
-  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform — Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
+  {c:"register", n:"WHO ICTRP", d:"International Clinical Trials Registry Platform, Meta-Suche über alle Register.", t:"portal", u:"https://trialsearch.who.int/"},
   {c:"register", n:"EU CTIS", d:"Öffentliches Register klinischer Prüfungen der EU nach Verordnung 536/2014. Begriff nach Öffnen eingeben.", t:"portal", u:"https://euclinicaltrials.eu/"},
   {c:"register", n:"medRxiv", d:"Preprint-Server für die medizinischen & Gesundheitswissenschaften.", t:"live", u:"https://www.medrxiv.org/search/%s", b:1},
-  {c:"register", n:"OSF", d:"Open Science Framework — Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
-  {c:"register", n:"Graue Literatur (über BASE)", d:"Berichte, Dissertationen & Konferenzbeiträge — bei diesem Thema besonders ergiebig.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
+  {c:"register", n:"OSF", d:"Open Science Framework, Preprints, Daten, Code & Präregistrierungen.", t:"live", u:"https://osf.io/search/?q=%s"},
+  {c:"register", n:"Graue Literatur (über BASE)", d:"Berichte, Dissertationen & Konferenzbeiträge, bei diesem Thema besonders ergiebig.", t:"live", u:"https://www.base-search.net/Search/Results?lookfor=%s&type=all&filter[]=f_dctypenorm%3A%224%22"},
 
   // 10 — Volltext beschaffen (legale Wege zum Volltext hinter der Bezahlschranke)
   {c:"volltext", n:"Nationallizenzen (DFG)", de:1, d:"DFG-finanzierte Lizenzen für Zeitschriftenarchive und E-Books. Privatpersonen mit Wohnsitz in Deutschland können sich kostenlos registrieren.", t:"live", u:"https://www.nationallizenzen.de/@@search?SearchableText=%s", b:0},
-  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI — über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
+  {c:"volltext", n:"Unpaywall", d:"Findet legale Open-Access-Fassungen zu einer DOI, über 50 Mio. Volltexte aus Repositorien und Verlagen. DOI nach dem Öffnen eingeben.", t:"portal", u:"https://unpaywall.org/"},
   {c:"volltext", n:"Open Access Button", d:"Sucht frei zugängliche Fassungen und fordert sie bei Bedarf direkt beim Autor an. DOI oder Titel nach dem Öffnen eingeben.", t:"portal", u:"https://openaccessbutton.org/"},
-  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken — Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
-  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt — Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
+  {c:"volltext", n:"subito", de:1, d:"Direktlieferdienst wissenschaftlicher Bibliotheken. Aufsätze und Bücher kostenpflichtig, aber schnell und lizenzkonform.", t:"live", u:"https://search.subito-doc.de/vufind/Search/Results?lookfor=%s&type=AllFields", b:1},
+  {c:"volltext", n:"Fernleihe (K10plus)", de:1, d:"Verbundkatalog mit Bestandsnachweis: zeigt, welche Bibliothek den Titel führt. Bestellung über die eigene Bibliothek.", t:"live", u:"https://opac.k10plus.de/DB=2.299/CMD?ACT=SRCHA&IKT=1016&SRT=YOP&TRM=%s"},
 ];
 // === DB-BLOCK-ENDE ===
 
@@ -2712,7 +2712,7 @@ CATS.forEach(cat=>{
     a.innerHTML =
       '<div class="card-top"><span class="card-name">'+x.n+'</span><span class="card-kennz">'+badge+
     (x.b===1 ? '<span class="boolmark ja" title="Geprüft: wertet AND, OR und NOT aus">AND/OR ✓</span>'
-     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus – sie werden als Wörter mitgesucht">AND/OR ✗</span>'
+     : x.b===0 ? '<span class="boolmark nein" title="Geprüft: wertet die Operatoren nicht aus, sie werden als Wörter mitgesucht">AND/OR ✗</span>'
      : '')+'</span></div>'+
       '<div class="card-desc">'+x.d+'</div>'+
       '<div class="card-foot">'+foot+'</div>';
@@ -2766,7 +2766,7 @@ document.getElementById('snapDate').textContent = SNAP_DATE;
   if(stunden !== null && stunden > 30){
     const tage = Math.floor(stunden / 24);
     el.dataset.art = 'ausfall';
-    el.textContent = 'Die automatische Aktualisierung ist ausgefallen — die Liste '
+    el.textContent = 'Die automatische Aktualisierung ist ausgefallen, die Liste '
       + 'stammt vom ' + SNAP_DATE.replace(/,.*/, '') + (tage >= 1 ? ' (vor ' + tage + ' Tag' + (tage>1?'en':'') + ')' : '')
       + '. Ursache ist eine technische Störung, nicht fehlende Studien.';
     el.hidden = false;
@@ -3244,7 +3244,7 @@ function ladeArchiv(){
       const aktuell = new Set(STUDIES.map(s=>s.pmid));
       const aeltere = alle.filter(e=>!aktuell.has(e.pmid));
       if(!aeltere.length){
-        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse — '
+        archiveBody.innerHTML = '<p class="arch-status">Noch keine älteren Ergebnisse. '
           + 'das Archiv füllt sich mit jeder Aktualisierung.</p>';
         return;
       }
@@ -4422,7 +4422,7 @@ function mtZeichnen(){
     metaListeEl.innerHTML = fertig
       ? '<p class="meta-leer">Keine der abgefragten Datenbanken hat zu <b>'
         + htmlEsc(mtBegriff) + '</b> einen Treffer geliefert. Die Kacheln unten '
-        + 'führen zu den übrigen Datenbanken — dort kann es anders aussehen.</p>'
+        + 'führen zu den übrigen Datenbanken, dort kann es anders aussehen.</p>'
       : '<p class="meta-leer">Die Datenbanken werden abgefragt …</p>';
   } else {
     metaListeEl.innerHTML = liste.map(function(t){
@@ -4464,13 +4464,13 @@ function mtZeichnen(){
   const dubletten = MT_QUELLEN.reduce(function(n, q){
     const s = mtStand[q.id]; return n + ((s && s.anzahl) || 0); }, 0) - mtListe.length;
   metaSubEl.innerHTML = '<b>&bdquo;' + htmlEsc(mtRoh) + '&ldquo;</b> in '
-    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht — <b>' + mtListe.length
+    + MT_QUELLEN.length + ' Datenbanken gleichzeitig gesucht, <b>' + mtListe.length
     + '</b> Fundstellen' + (dubletten > 0 ? ', ' + dubletten + ' Dublette'
         + (dubletten === 1 ? '' : 'n') + ' zusammengelegt' : '') + '.'
     + (mtArt !== 'alle' ? ' Angezeigt werden <b>' + alle.length + '</b> davon '
         + 'mit der Art <b>' + htmlEsc(mtArt) + '</b>.' : '')
     + (mtBegriff !== mtRoh ? ' Gesucht wurde als <b>' + htmlEsc(mtBegriff)
-        + '</b> — internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
+        + '</b>: internationale Datenbanken kennen den deutschen Begriff nicht.' : '');
 
   mtZeichneBlaetter(blaetter, alle.length);
 
@@ -4708,7 +4708,7 @@ function mtDateiname(endung){
 
 function mtKopfzeile(){
   return 'Suchbegriff: ' + mtRoh + (mtBegriff !== mtRoh ? ' (gesucht als: ' + mtBegriff + ')' : '')
-    + ' — Abfrage vom ' + new Date().toLocaleDateString('de-DE')
+    + ', Abfrage vom ' + new Date().toLocaleDateString('de-DE')
     + ', ' + mtListe.length + ' Fundstellen';
 }
 
@@ -4917,7 +4917,7 @@ metaBlaetterEl.addEventListener('click', function(e){
 input.addEventListener('input', function(){ goMetaBtn.disabled = !input.value.trim(); });
 
 metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
-  + 'Zugriff auf ihre Inhalte erlauben — derzeit <b>' + MT_QUELLEN.length
+  + 'Zugriff auf ihre Inhalte erlauben, derzeit <b>' + MT_QUELLEN.length
   + '</b> der <b>' + DB.length + '</b> eingebundenen. Die übrigen, darunter '
   + 'Cochrane, LIVIVO und das DRKS, halten ihre Inhalte für eine solche Abfrage '
   + 'verschlossen; sie sind über die Kacheln unter dieser Liste zu öffnen, der '
@@ -4928,11 +4928,11 @@ metaFussEl.innerHTML = 'Abgefragt werden die Datenbanken, die einen direkten '
   + 'weiter vorn eine Arbeit in mehreren Listen steht, desto weiter oben steht '
   + 'sie hier. Studienregister, Preprints und Repositorien beantworten eine '
   + 'andere Frage als eine Literaturdatenbank und stehen deshalb etwas weiter '
-  + 'unten — der Filter <b>Art</b> holt sie nach vorn.'
+  + 'unten. Der Filter <b>Art</b> holt sie nach vorn.'
   + '<br>Wo ein Verweis <b>Volltext</b> steht, gibt es eine legale frei '
   + 'zugängliche Fassung; nachgeschlagen wird sie über Unpaywall.'
   + '<br>Titel und Zusammenfassungen stehen in der Sprache, in der die Arbeit '
-  + 'erschienen ist — meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
+  + 'erschienen ist, meist Englisch. Wir empfehlen den Browser <b>Chrome</b>: '
   + 'Dort lässt sich die gesamte Seite mit einem Rechtsklick → <b>„Auf Deutsch '
   + 'übersetzen“</b> ins Deutsche bringen, auch die Zusammenfassungen.';
 
