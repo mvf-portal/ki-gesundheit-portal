@@ -2471,78 +2471,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "28. Dez. 2026, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Open Heart", year:"2026", pmid:"43241952",
-    author:"Saelmans A et al.", pubdate:"25.12.2026",
-    added:"25.12.2026", doi:"10.1136/openhrt-2026-004550",
-    pubtype:["Journal Article", "Observational Study", "Multicenter Study", "Validation Study"], errata:[],
-    title:"Kardiovaskuläre Risikoprognose: externe Validierung über zehn Jahre hinweg",
-    sum:"Externe Validierung von fünf QRISK-Modellversionen (I bis IV) auf Basis von zehn Längsschnitt-Registern einschließlich britischer Primärdaten von 2007 bis 2024.",
-    result:"Modellaktualisierungen zeigten geringen Effekt auf Diskrimination; Verbesserungen zwischen Versionen waren attributabel Änderungen der Populationszusammensetzung statt echter Modelloptimierung. Kalibrierung zeigte moderate Risikoüberschätzung; Netto-Nutzen an UK-Schwelle überwiegend negativ. Diskrimination stabil (0,80–0,87), klinischer Nutzen erfordert weitere Bewertung.",
-    transfer:"UK-System mit vergleichbarer Primärversorgung, aber primär zu spezifisch für deutschland-Übertragbarkeit ohne Rekalibrierung."
+    journal:"BMJ Open", year:"2026", pmid:"43243304",
+    author:"Derector E et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-123129",
+    pubtype:["Journal Article", "Comparative Study"], errata:[],
+    title:"Retrieval-augmented versus Standard LLM: Guideline-Konformität in der Intensivmedizin",
+    sum:"Vergleich zweier LLM-Varianten (RAG vs. Standard-Generative) bei der Beantwortung von 80 Fallvignetten aus der Intensivmedizin anhand etablierter Leitlinien.",
+    result:"Spezialisierte RAG-Plattform (OpenEvidence) erzielte 95,0%-Konformität zu Leitlinien versus 72,5% bei Standard-LLM (Gemini); Halluzinationen bei Quellenangaben in 23% der Fehler, fast ausschließlich bei Non-RAG-Modellen; Temporal instability bei RAG bei komplexen Fällen nach 2 Monaten (-22,0 Punkte).",
+    transfer:"Prinzipien übertragbar, klinische Validierung in EU-Systemen notwendig."
   },
   {
-    journal:"J Med Internet Res", year:"2026", pmid:"43239985",
-    author:"Flathers M et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.2196/108791",
-    pubtype:["Journal Article", "Scoping Review", "Review"], errata:[],
-    title:"Benchmarks für LLM-Sicherheit in der Psyche: Systematische Kartierung",
-    sum:"Systematische Übersicht von 173 öffentlich verfügbaren Benchmarks zur Bewertung von LLMs in der psychischen Gesundheit (Publikationen 2012–Februar 2026).",
-    result:"70% der Benchmarks erschienen 2024 oder später. Häufigste Inhalte: Risikobewertung (40%), therapeutische Fertigkeiten (30%), Diagnose (30%); Bias/Stigma nur 8%. Datenquellen: Social Media (39%), LLM-simuliert (32%), klinische Interviews (12%), EHR (6%). Ethics Review 30%, menschliche Leistungs-Baseline 16%, Dataset-Demografie 14%, Hidden Test Sets 2%. 47% nutzten LLM/automatisierte Methoden bei Item-Generierung oder Bewertung (90% in 2026-Präview).",
-    transfer:"Internationale Benchmarking-Praxis, für Deutschland regulatorisch relevant aber keine System-spezifischen Daten."
+    journal:"Open Heart", year:"2026", pmid:"43241950",
+    author:"Huang Y et al.", pubdate:"25.12.2026",
+    added:"25.12.2026", doi:"10.1136/openhrt-2026-004470",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
+    title:"KI-basierte Vorhersage von Vorhofflimmern aus Ruhe-EKG: Metaanalyse",
+    sum:"Systematische Übersicht und Metaanalyse von 18 Studien zu KI-Modellen zur AF-Risikostratifizierung anhand von Ruhe-EKGs über verschiedene Zeitfenster (kurz-, mittel-, langfristig).",
+    result:"Kurzfristig (≤1 Monat): Sensitivität 0,75, Spezifität 0,77, AUC 0,82; Mittelfristig: 0,71, 0,80, 0,83; Langfristig: 0,70, 0,76, 0,76; keine signifikanten Unterschiede zwischen Prognose-Horizonten (p=0,879); KI-Modelle erreichten höhere AUC als CHARGE-AF-Score (Differenz 0,08, p=0,011); AF-assoziierte Hazard Ratios 1,23–4,29.",
+    transfer:"Methodisch robust, externe Validierung in EU-Kohorten fehlt noch."
   },
   {
-    journal:"JMIR Form Res", year:"2026", pmid:"43239755",
-    author:"Martis G et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.2196/91692",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"On-Device-LLM zur Vorhersage täglichen Wohlbefindens aus Smartphone-Daten",
-    sum:"Machbarkeitsstudie mit 10 Erwachsenen über 30 Tage: lokale LLMs verarbeiten Sensor- und Social-Media-Daten täglich zur Vorhersage von Well-Being-Scores (Warwick-Edinburgh-Skala, 14–70).",
-    result:"Fine-getunte Modelle erreichten auf Test-Set MAE 2,7–3,3 (bei Spanne 14–70), Token-Accuracy ≥95%. Fine-tuned Llama 3.2-1B: MAE 2,76 (Accuracy 95%). Kombinierte physische und virtuelle Eingaben zeigten ~10% relative MAE-Reduktion vs. Single-Modality. Memory-Footprint 1,6–1,7 GB für 1B-Modelle. Zero-Shot schlecht (MAE 12–28); Few-Shot und RAG intermediate. Kleine Stichprobe, keine externe Validierung; keine Belege für klinischen Nutzen.",
-    transfer:"UK-Setting, proof-of-concept für Datenschutz durch On-Device-Processing, aber noch frühe Feasibility ohne klinische Validation."
-  },
-  {
-    journal:"BMC Med Educ", year:"2026", pmid:"43224360",
-    author:"Pedrosa AJ et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.1186/s12909-026-11021-z",
-    pubtype:["Journal Article", "Scoping Review"], errata:[],
-    title:"Qualitätsindikatoren in Palliativmedizin-Ausbildung: AI-gestützte Synthese",
-    sum:"Scoping Review mit AI-gestützter Datenextraktion (GPT-4o): 89 Evaluationsstudien zu Palliativmedizin-Ausbildung (2014–Mai 2024) zur Identifikation von Qualitätsindikatoren. Human Verification aller AI-Extraktionen.",
-    result:"14 Qualitätsindikatoren identifiziert und in strukturelle (z.B. Curriculum-Entwicklung, lokale Expertise, Organisationsunterstützung), Prozess- (Flexibilität, Peer-Learning, Erfahrungsorientierung, Reflexion/Feedback, Assessment) und Ergebnisindikatoren (Kompetenz-Enhancement, Lernerfeedback, Praxis-Impact, Nachhaltigkeit) kategorisiert. Teile Alignment über Ausbildungsebenen; Unterschiede zwischen Undergraduate-, Postgraduate- und kontinuierlicher Fortbildung.",
-    transfer:"Europa (Autor aus Estland, teilweise deutschsprachiger Kontext), Implementierungsforschung zur Ausbildungsqualität übertragbar."
-  },
-  {
-    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43229191",
-    author:"Shi M et al.", pubdate:"18.12.2026",
-    added:"22.12.2026", doi:"10.1186/s12933-026-03483-8",
+    journal:"BMJ Health Care Inform", year:"2026", pmid:"43241119",
+    author:"McMullan L et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/bmjhci-2025-101900",
     pubtype:["Journal Article"], errata:[],
-    title:"Machine-Learning-Vorhersage von metabolischem Syndrom in deutschen Bevölkerungsdaten",
-    sum:"Deutsche KORA-Kohort (n=1449, 6,5 Jahre Follow-up) mit Machine-Learning und Explainable AI: 136 Baseline-Features (121 Metabolite, 15 klinisch) zur Vorhersage von neuem metabolischem Syndrom; externe Replikation in UK Biobank (n=9394).",
-    result:"248/1449 (17,1%) entwickelten MetS in KORA. Zehn-Feature-Modell: AUROC 0,787–0,820, besser als nur MetS-Komponenten (0,651–0,780), aber kein signifikanter Vorteil über sechs klinische Variablen allein (0,796–0,824). XAI identifizierte Nüchtern-Glukose und diastolischen Druck als Prädiktoren. Acht Prädiktoren in UK Biobank repliziert (signifikant, konsistente Richtung). Externe Modellvalidation noch nicht durchgeführt; klinischer Nutzen der Einzelrisiko-Stratifikation unklar.",
-    transfer:"Deutschland, genuine deutsche Kohortendaten und Versorgungskontext mit Metabolom-Biobanking."
+    title:"Machine Learning für Vorhersage von Nichterscheinen zu Kinderarztvorstellen",
+    sum:"XGBoost-Modell zur Prognose von Kinderausfällen in Ambulanzen, trainiert auf NHS-Daten (Jan 2022–April 2025) mit Termin-, Postleitzahl- und Demografiefaktoren.",
+    result:"AUC 0,689; Expected Calibration Error 0,008; Modell erfolgreich in Dashboard implementiert für Risk-Scoring; über 3 Jahre &gt;1 Million Pfund durch Nichterscheinen verschwendet bei 11,1% Ausfallquote; Prognosen ermöglichen proaktive Kontaktaufnahme oder rechtzeitige Stornierung.",
+    transfer:"NHS-System, strukturell vergleichbar mit deutschen Kassensystemen."
   },
   {
-    journal:"Psychooncology", year:"2026", pmid:"43242119",
-    author:"Spahrkäs SS et al.", pubdate:"Dez. 2026",
-    added:"25.12.2026", doi:"10.1002/pon.70662",
-    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"DiGA gegen Krebsermüdung: Wirksamkeit und Sicherheit im RCT",
-    sum:"Deutsche RCT mit 215 Krebspatienten, die eine Multimoda-App plus Standardbetreuung mit Standardbetreuung allein verglichen über 12 Wochen bei tumorbedingtter Fatigue.",
-    result:"Die App-Gruppe zeigte statistisch und klinisch signifikante Reduktion der Fatigue (MD -0,79; 95%-KI -1,29 bis -0,30; p=0,0016) und Verbesserung der Lebensqualität (MD 0,90; 95%-KI 0,16 bis 1,64; p=0,0178) gegenüber Kontrolle. Keine App-bezogenen Nebenwirkungen. Konsistente Effekte über Subgruppen.",
-    transfer:"Deutschland, vergleichbare Versorgungsstrukturen, sozialversicherungsbasiert."
+    journal:"JMIR Med Educ", year:"2026", pmid:"43222061",
+    author:"Morlock L et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.2196/111600",
+    pubtype:["Journal Article", "Multicenter Study"], errata:[],
+    title:"Generative AI Literacy bei Zahnmedizinstudierenden: Deutschland, 5 Universitäten",
+    sum:"Messung tatsächlicher KI-Kompetenz (nicht Selbsteinschätzung) von 136 Zahnmedizinstudierenden mittels validiertem Test (GLAT) an deutschen Universitäten.",
+    result:"Mittlerer GLAT-Score 10,22 von 20 Punkten (51,1% korrekt); 96,3% nutzten LLM, aber Nutzungshäufigkeit korrelierte nicht mit Kompetenz (p=0,14); höheres Vertrauen in KI-Outputs assoziiert mit niedrigeren Scores (p&lt;0,001); kein GLAT-Item bezog sich auf zahnmedizinische Anwendungen.",
+    transfer:"Deutsche Daten, vergleichbare Hochschulsysteme, zeigt Versorgungsrisiko."
   },
   {
-    journal:"BMC Med Ethics", year:"2026", pmid:"43224345",
-    author:"Gass SJ et al.", pubdate:"03.10.2026",
-    added:"21.12.2026", doi:"10.1186/s12910-026-01635-9",
+    journal:"Health Policy", year:"2026", pmid:"43171988",
+    author:"Komenda M et al.", pubdate:"02.12.2026",
+    added:"11.12.2026", doi:"10.1016/j.healthpol.2026.105854",
     pubtype:["Journal Article"], errata:[],
-    title:"Ethische Gestaltung automatisierter SMS-Testeinladungen: Fokusgruppen in Tansania",
-    sum:"Qualitative Studie (Fokusgruppen vor Pilot, Telefoninterviews während/nach): SMS-gestützte Referrral-Testeinladungen für HIV mit Analyse unter vier Ethik-Prinzipien (Transparenz, Agency, Accountability, Zugang).",
-    result:"Interpretationen der Nachrichtenherkunft und des Zwecks variierten; Vertrauen und Engagement abhängig von Verständnis. Manche Teilnehmende sahen Nachrichten als unterstützend an, andere waren verunsichert über Auswahlkriterien. Reaktionen auf Weitergabe von Telefonnummern ohne vorherige Zustimmung waren gemischt. Vertraulichkeit, Timing und Inhalt beeinflussten Akzeptanz. Erkenntnisse führten zu Systemgestaltungs-Modifikationen; Partizipatives, kontextspezifisches Design als zentral identifiziert.",
-    transfer:"Tansania, aber ethische Prinzipien für digitale mHealth-Interventionen transnational anwendbar, Modell für Implementierungsforschung in Afrika."
+    title:"Virtueller Datenzugang für Forschung: Tschechische Implementierung des EHDS-Modells",
+    sum:"Beschreibung eines neuartigen virtuellen Datenzugangsmodells in der Tschechischen Republik (seit 2025) zur Umsetzung der EU-Verordnung zum Europäischen Gesundheitsdatenraum: Sandbox mit strukturell realistischen, nicht identifizierbaren Daten zur Testung von Analyseskripten.",
+    result:"Integration von 63 Registern ins Nationale Gesundheitsinformationssystem (NHIS); Forscher entwickeln Queries in virtueller Umgebung, genehmigte Skripte laufen auf echten Daten mit Disclosure-Kontrolle; Pilot-Use-Cases in Kardiologie, Onkologie und Krebskontrolle zeigten Potenzial für Public-Health-Strategien und Reduktion administrativer Verzögerungen; Framework ermöglicht methodische Vorbereitung ohne Datenschutz-Exposition.",
+    transfer:"EU-Mitgliedstaat, direkter Bezug zur EHDS und DSGVO, skalierbar für Deutschland."
+  },
+  {
+    journal:"Genome Med", year:"2026", pmid:"43207008",
+    author:"Hu J et al.", pubdate:"02.09.2026",
+    added:"17.12.2026", doi:"10.1186/s13073-026-01744-5",
+    pubtype:["Journal Article"], errata:[],
+    title:"Deep Learning zur genetischen Risikostratifizierung bei ALS über 13 Länder",
+    sum:"Entwicklung und externe Validierung eines Capsule-Network-Deep-Learning-Modells zur genetischen Risikostratifizierung bei sporadischer ALS (&gt;90% aller ALS) auf Daten von 47.000 Personen aus 13 Ländern, neun verschiedene Genotypisierungsplattformen.",
+    result:"Training auf multinationalen Daten substantiell verbessert Performance: mittlere Genauigkeit 81% in Leave-Half-Out-Validierung über 12 Kohorten (36.090 Personen); unabhängiger Testdatensatz (3.948 Europäer): AUC 0,79, übertrifft konventionelle polygenic risk scores und andere ML-Ansätze; in Screening-Simulationen: positiver Vorhersagewert vergleichbar mit bekannten ALS-Mutations-Screenings (z.B. FUS, C9orf72); Framework unabhängig von Genotypisierungsplattform anwendbar.",
+    transfer:"Europäische Kohorten, externe Validierung robust, genetischer Screening-Rahmen übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2567,7 +2557,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "27.12.2026";
+const NEWS_STAND = "28.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},

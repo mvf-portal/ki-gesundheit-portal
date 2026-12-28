@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43243304",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Derector E et al.",
+  "pubdate": "26.12.2026",
+  "added": "26.12.2026",
+  "doi": "10.1136/bmjopen-2026-123129",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Prinzipien übertragbar, klinische Validierung in EU-Systemen notwendig.",
+  "title": "Retrieval-augmented versus Standard LLM: Guideline-Konformität in der Intensivmedizin",
+  "sum": "Vergleich zweier LLM-Varianten (RAG vs. Standard-Generative) bei der Beantwortung von 80 Fallvignetten aus der Intensivmedizin anhand etablierter Leitlinien.",
+  "result": "Spezialisierte RAG-Plattform (OpenEvidence) erzielte 95,0%-Konformität zu Leitlinien versus 72,5% bei Standard-LLM (Gemini); Halluzinationen bei Quellenangaben in 23% der Fehler, fast ausschließlich bei Non-RAG-Modellen; Temporal instability bei RAG bei komplexen Fällen nach 2 Monaten (-22,0 Punkte).",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43241950",
+  "journal": "Open Heart",
+  "year": "2026",
+  "author": "Huang Y et al.",
+  "pubdate": "25.12.2026",
+  "added": "25.12.2026",
+  "doi": "10.1136/openhrt-2026-004470",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "Methodisch robust, externe Validierung in EU-Kohorten fehlt noch.",
+  "title": "KI-basierte Vorhersage von Vorhofflimmern aus Ruhe-EKG: Metaanalyse",
+  "sum": "Systematische Übersicht und Metaanalyse von 18 Studien zu KI-Modellen zur AF-Risikostratifizierung anhand von Ruhe-EKGs über verschiedene Zeitfenster (kurz-, mittel-, langfristig).",
+  "result": "Kurzfristig (≤1 Monat): Sensitivität 0,75, Spezifität 0,77, AUC 0,82; Mittelfristig: 0,71, 0,80, 0,83; Langfristig: 0,70, 0,76, 0,76; keine signifikanten Unterschiede zwischen Prognose-Horizonten (p=0,879); KI-Modelle erreichten höhere AUC als CHARGE-AF-Score (Differenz 0,08, p=0,011); AF-assoziierte Hazard Ratios 1,23–4,29.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43241119",
+  "journal": "BMJ Health Care Inform",
+  "year": "2026",
+  "author": "McMullan L et al.",
+  "pubdate": "24.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.1136/bmjhci-2025-101900",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "NHS-System, strukturell vergleichbar mit deutschen Kassensystemen.",
+  "title": "Machine Learning für Vorhersage von Nichterscheinen zu Kinderarztvorstellen",
+  "sum": "XGBoost-Modell zur Prognose von Kinderausfällen in Ambulanzen, trainiert auf NHS-Daten (Jan 2022–April 2025) mit Termin-, Postleitzahl- und Demografiefaktoren.",
+  "result": "AUC 0,689; Expected Calibration Error 0,008; Modell erfolgreich in Dashboard implementiert für Risk-Scoring; über 3 Jahre >1 Million Pfund durch Nichterscheinen verschwendet bei 11,1% Ausfallquote; Prognosen ermöglichen proaktive Kontaktaufnahme oder rechtzeitige Stornierung.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43222061",
+  "journal": "JMIR Med Educ",
+  "year": "2026",
+  "author": "Morlock L et al.",
+  "pubdate": "21.12.2026",
+  "added": "21.12.2026",
+  "doi": "10.2196/111600",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Daten, vergleichbare Hochschulsysteme, zeigt Versorgungsrisiko.",
+  "title": "Generative AI Literacy bei Zahnmedizinstudierenden: Deutschland, 5 Universitäten",
+  "sum": "Messung tatsächlicher KI-Kompetenz (nicht Selbsteinschätzung) von 136 Zahnmedizinstudierenden mittels validiertem Test (GLAT) an deutschen Universitäten.",
+  "result": "Mittlerer GLAT-Score 10,22 von 20 Punkten (51,1% korrekt); 96,3% nutzten LLM, aber Nutzungshäufigkeit korrelierte nicht mit Kompetenz (p=0,14); höheres Vertrauen in KI-Outputs assoziiert mit niedrigeren Scores (p<0,001); kein GLAT-Item bezog sich auf zahnmedizinische Anwendungen.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43207008",
+  "journal": "Genome Med",
+  "year": "2026",
+  "author": "Hu J et al.",
+  "pubdate": "02.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s13073-026-01744-5",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Kohorten, externe Validierung robust, genetischer Screening-Rahmen übertragbar.",
+  "title": "Deep Learning zur genetischen Risikostratifizierung bei ALS über 13 Länder",
+  "sum": "Entwicklung und externe Validierung eines Capsule-Network-Deep-Learning-Modells zur genetischen Risikostratifizierung bei sporadischer ALS (>90% aller ALS) auf Daten von 47.000 Personen aus 13 Ländern, neun verschiedene Genotypisierungsplattformen.",
+  "result": "Training auf multinationalen Daten substantiell verbessert Performance: mittlere Genauigkeit 81% in Leave-Half-Out-Validierung über 12 Kohorten (36.090 Personen); unabhängiger Testdatensatz (3.948 Europäer): AUC 0,79, übertrifft konventionelle polygenic risk scores und andere ML-Ansätze; in Screening-Simulationen: positiver Vorhersagewert vergleichbar mit bekannten ALS-Mutations-Screenings (z.B. FUS, C9orf72); Framework unabhängig von Genotypisierungsplattform anwendbar.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
+  "pmid": "43171988",
+  "journal": "Health Policy",
+  "year": "2026",
+  "author": "Komenda M et al.",
+  "pubdate": "02.12.2026",
+  "added": "11.12.2026",
+  "doi": "10.1016/j.healthpol.2026.105854",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "EU-Mitgliedstaat, direkter Bezug zur EHDS und DSGVO, skalierbar für Deutschland.",
+  "title": "Virtueller Datenzugang für Forschung: Tschechische Implementierung des EHDS-Modells",
+  "sum": "Beschreibung eines neuartigen virtuellen Datenzugangsmodells in der Tschechischen Republik (seit 2025) zur Umsetzung der EU-Verordnung zum Europäischen Gesundheitsdatenraum: Sandbox mit strukturell realistischen, nicht identifizierbaren Daten zur Testung von Analyseskripten.",
+  "result": "Integration von 63 Registern ins Nationale Gesundheitsinformationssystem (NHIS); Forscher entwickeln Queries in virtueller Umgebung, genehmigte Skripte laufen auf echten Daten mit Disclosure-Kontrolle; Pilot-Use-Cases in Kardiologie, Onkologie und Krebskontrolle zeigten Potenzial für Public-Health-Strategien und Reduktion administrativer Verzögerungen; Framework ermöglicht methodische Vorbereitung ohne Datenschutz-Exposition.",
+  "aufgenommen": "2026-12-28"
+ },
+ {
   "pmid": "43242119",
   "journal": "Psychooncology",
   "year": "2026",
