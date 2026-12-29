@@ -2471,68 +2471,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "28. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "29. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"BMJ Open", year:"2026", pmid:"43243304",
-    author:"Derector E et al.", pubdate:"26.12.2026",
-    added:"26.12.2026", doi:"10.1136/bmjopen-2026-123129",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Retrieval-augmented versus Standard LLM: Guideline-Konformität in der Intensivmedizin",
-    sum:"Vergleich zweier LLM-Varianten (RAG vs. Standard-Generative) bei der Beantwortung von 80 Fallvignetten aus der Intensivmedizin anhand etablierter Leitlinien.",
-    result:"Spezialisierte RAG-Plattform (OpenEvidence) erzielte 95,0%-Konformität zu Leitlinien versus 72,5% bei Standard-LLM (Gemini); Halluzinationen bei Quellenangaben in 23% der Fehler, fast ausschließlich bei Non-RAG-Modellen; Temporal instability bei RAG bei komplexen Fällen nach 2 Monaten (-22,0 Punkte).",
-    transfer:"Prinzipien übertragbar, klinische Validierung in EU-Systemen notwendig."
-  },
-  {
-    journal:"Open Heart", year:"2026", pmid:"43241950",
-    author:"Huang Y et al.", pubdate:"25.12.2026",
-    added:"25.12.2026", doi:"10.1136/openhrt-2026-004470",
-    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
-    title:"KI-basierte Vorhersage von Vorhofflimmern aus Ruhe-EKG: Metaanalyse",
-    sum:"Systematische Übersicht und Metaanalyse von 18 Studien zu KI-Modellen zur AF-Risikostratifizierung anhand von Ruhe-EKGs über verschiedene Zeitfenster (kurz-, mittel-, langfristig).",
-    result:"Kurzfristig (≤1 Monat): Sensitivität 0,75, Spezifität 0,77, AUC 0,82; Mittelfristig: 0,71, 0,80, 0,83; Langfristig: 0,70, 0,76, 0,76; keine signifikanten Unterschiede zwischen Prognose-Horizonten (p=0,879); KI-Modelle erreichten höhere AUC als CHARGE-AF-Score (Differenz 0,08, p=0,011); AF-assoziierte Hazard Ratios 1,23–4,29.",
-    transfer:"Methodisch robust, externe Validierung in EU-Kohorten fehlt noch."
-  },
-  {
-    journal:"BMJ Health Care Inform", year:"2026", pmid:"43241119",
-    author:"McMullan L et al.", pubdate:"24.12.2026",
-    added:"24.12.2026", doi:"10.1136/bmjhci-2025-101900",
+    journal:"JMIR Hum Factors", year:"2026", pmid:"43231434",
+    author:"Jansen P et al.", pubdate:"23.12.2026",
+    added:"23.12.2026", doi:"10.2196/105094",
     pubtype:["Journal Article"], errata:[],
-    title:"Machine Learning für Vorhersage von Nichterscheinen zu Kinderarztvorstellen",
-    sum:"XGBoost-Modell zur Prognose von Kinderausfällen in Ambulanzen, trainiert auf NHS-Daten (Jan 2022–April 2025) mit Termin-, Postleitzahl- und Demografiefaktoren.",
-    result:"AUC 0,689; Expected Calibration Error 0,008; Modell erfolgreich in Dashboard implementiert für Risk-Scoring; über 3 Jahre &gt;1 Million Pfund durch Nichterscheinen verschwendet bei 11,1% Ausfallquote; Prognosen ermöglichen proaktive Kontaktaufnahme oder rechtzeitige Stornierung.",
-    transfer:"NHS-System, strukturell vergleichbar mit deutschen Kassensystemen."
+    title:"Telemedizin-gestützte Zahnmedizin in Pflegeheimen: Machbarkeit und Akzeptanz",
+    sum:"Feasibility-Studie zu Teledentalmedizin mit Pflegepersonal-Unterstützung in einem deutschen Pflegeheim; Vergleich mit klinischer Referenzuntersuchung zur diagnostischen Konkordanz und Akzeptanz bei Bewohner*innen.",
+    result:"11 Bewohner*innen eingeschlossen, 10 (90,9 %) absolvierten Telemedizin-Assessment erfolgreich. Patienten-Zufriedenheit hoch. Zahnebenen-Diagnostik: Erkennung fehlender Zähne 100 % Sensitivität, 99,5 % Spezifität; schwer zerstörter Zähne 88,9 % Sensitivität, 100 % Spezifität; Füllungen und initiale Karies nur 54–68 % Sensitivität trotz 99+ % Spezifität. Strukturelle Befunde zuverlässig, feine Pathologie limitiert. Patient-Level-Triage in allen Fällen konkordant, keine übersehenen Notfälle.",
+    transfer:"Deutschland (Aachen), deutsches Pflegeheim-Setting, Alltagsbedingungen."
   },
   {
-    journal:"JMIR Med Educ", year:"2026", pmid:"43222061",
-    author:"Morlock L et al.", pubdate:"21.12.2026",
-    added:"21.12.2026", doi:"10.2196/111600",
-    pubtype:["Journal Article", "Multicenter Study"], errata:[],
-    title:"Generative AI Literacy bei Zahnmedizinstudierenden: Deutschland, 5 Universitäten",
-    sum:"Messung tatsächlicher KI-Kompetenz (nicht Selbsteinschätzung) von 136 Zahnmedizinstudierenden mittels validiertem Test (GLAT) an deutschen Universitäten.",
-    result:"Mittlerer GLAT-Score 10,22 von 20 Punkten (51,1% korrekt); 96,3% nutzten LLM, aber Nutzungshäufigkeit korrelierte nicht mit Kompetenz (p=0,14); höheres Vertrauen in KI-Outputs assoziiert mit niedrigeren Scores (p&lt;0,001); kein GLAT-Item bezog sich auf zahnmedizinische Anwendungen.",
-    transfer:"Deutsche Daten, vergleichbare Hochschulsysteme, zeigt Versorgungsrisiko."
+    journal:"BMC Med Res Methodol", year:"2026", pmid:"43224167",
+    author:"Steinmann M et al.", pubdate:"21.12.2026",
+    added:"21.12.2026", doi:"10.1186/s12874-026-03108-4",
+    pubtype:["Journal Article", "Validation Study"], errata:[],
+    title:"Kodierungsvalidität von RSV-Diagnosen in deutschen Krankenversicherungsdaten",
+    sum:"Validierungsstudie zu Diagnose-Kodierung in deutschen gesetzlichen Versicherungsdaten; Vergleich ambulanter gegen stationäre RSV-Codes als Methode zur Fallidentifikation ohne externe Labor-Verlinkung.",
+    result:"14,9 Mio. Person-Quartale Kinder ≤2 Jahre (2007–2023) analysiert. Ambulante RSV-Kodierung gegenüber stationär (Referenz): Sensitivität nur 7,0–19,6 %, aber Spezifität 99,5–99,9 %. Positive Prädiktive Werte 9,7–17,5 %, negative &gt;99 %. Für die meisten stationären Fälle fehlte ambulante Kodierung. Abhängigkeit von dokumentiertem Test; über Zeit steigende RSV-Diagnosen ohne Test deuten auf Unterschiede zwischen Testpraxis und Kodierungspraxis hin.",
+    transfer:"Deutsche Kassendaten, vollständig im deutschen GKV-System, Validierungsmethode auf andere Diagnosen übertragbar."
   },
   {
-    journal:"Health Policy", year:"2026", pmid:"43171988",
-    author:"Komenda M et al.", pubdate:"02.12.2026",
-    added:"11.12.2026", doi:"10.1016/j.healthpol.2026.105854",
+    journal:"Front Public Health", year:"2026", pmid:"43249551",
+    author:"Shen J et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2001991",
     pubtype:["Journal Article"], errata:[],
-    title:"Virtueller Datenzugang für Forschung: Tschechische Implementierung des EHDS-Modells",
-    sum:"Beschreibung eines neuartigen virtuellen Datenzugangsmodells in der Tschechischen Republik (seit 2025) zur Umsetzung der EU-Verordnung zum Europäischen Gesundheitsdatenraum: Sandbox mit strukturell realistischen, nicht identifizierbaren Daten zur Testung von Analyseskripten.",
-    result:"Integration von 63 Registern ins Nationale Gesundheitsinformationssystem (NHIS); Forscher entwickeln Queries in virtueller Umgebung, genehmigte Skripte laufen auf echten Daten mit Disclosure-Kontrolle; Pilot-Use-Cases in Kardiologie, Onkologie und Krebskontrolle zeigten Potenzial für Public-Health-Strategien und Reduktion administrativer Verzögerungen; Framework ermöglicht methodische Vorbereitung ohne Datenschutz-Exposition.",
-    transfer:"EU-Mitgliedstaat, direkter Bezug zur EHDS und DSGVO, skalierbar für Deutschland."
+    title:"KI-gestützte Ultraschalldiagnostik beim Brustkrebs-Screening: Kosteneffektivität",
+    sum:"Entscheidungsbaum-Markov-Modell basierend auf prospektiver Screening-Studie (21.790 Frauen, Shanghai); Vergleich KI-assistierte Ultraschalldiagnostik gegenüber Mammographie, kombinierte Strategien und Nicht-Screening über 32-Jahres-Horizont.",
+    result:"KI-assistierte Ultraschalldiagnostik hatte in allen 18 Szenarien höchsten inkrementalen Netto-Nutzen (Willingness-to-pay CNY 228.665/QALY). Zweijährliches KI-Screening bei Frauen 35–69 Jahre: +0,00635 QALYs bei CNY 679,92 Mehrkosten pro Frau, ICER CNY 107.136/QALY gegenüber Nicht-Screening. DCIS/Stadium-I-Fälle +49/100.000 Frauen, Brustkrebs-Todesfälle −81/100.000. Mammographie-Allein nicht kosteneffektiv am Schwellenwert.",
+    transfer:"China, vergleichbare Bevölkerungsstruktur, aber andere Versorgungskosten – Methodik übertragbar, Absolutwerte begrenzt."
   },
   {
-    journal:"Genome Med", year:"2026", pmid:"43207008",
-    author:"Hu J et al.", pubdate:"02.09.2026",
-    added:"17.12.2026", doi:"10.1186/s13073-026-01744-5",
+    journal:"Front Public Health", year:"2026", pmid:"43249746",
+    author:"Xie X et al.", pubdate:"14.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.2045861",
     pubtype:["Journal Article"], errata:[],
-    title:"Deep Learning zur genetischen Risikostratifizierung bei ALS über 13 Länder",
-    sum:"Entwicklung und externe Validierung eines Capsule-Network-Deep-Learning-Modells zur genetischen Risikostratifizierung bei sporadischer ALS (&gt;90% aller ALS) auf Daten von 47.000 Personen aus 13 Ländern, neun verschiedene Genotypisierungsplattformen.",
-    result:"Training auf multinationalen Daten substantiell verbessert Performance: mittlere Genauigkeit 81% in Leave-Half-Out-Validierung über 12 Kohorten (36.090 Personen); unabhängiger Testdatensatz (3.948 Europäer): AUC 0,79, übertrifft konventionelle polygenic risk scores und andere ML-Ansätze; in Screening-Simulationen: positiver Vorhersagewert vergleichbar mit bekannten ALS-Mutations-Screenings (z.B. FUS, C9orf72); Framework unabhängig von Genotypisierungsplattform anwendbar.",
-    transfer:"Europäische Kohorten, externe Validierung robust, genetischer Screening-Rahmen übertragbar."
+    title:"Digitale Medikamenten-Adhärenz bei Herzerkrankung: Patienten-Perspektiven und Barrieren",
+    sum:"Qualitative Interviewstudie mit 19 Herzpatienten in Shanghai zu Bedarf, Akzeptanz und Hindernissen digitaler Unterstützung bei Langzeit-Medikamenten-Management.",
+    result:"Zwei Themen mit sechs Subthemen identifiziert: (1) Barrieren (digitale Komplexität, Datenschutz-Sorgen, geringe wahrgenommene Benefit, Belastung durch Dauermanagement) und (2) Bedarf (individualisierte Medikamenten-Information, Unterstützung Alltags-Einnahme, Familie/tailorte Hilfe). Patienten wünschen sich professionelle Guidance, barrierefreies Design, Datenschutz und Reduktion von Management-Burden – über reine Reminder-Funktionen hinaus.",
+    transfer:"China (Shanghai), aber qualitative Erkenntnisse zu Digital-Health-Barrieren bei älteren Patienten international übertragbar."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43248224",
+    author:"Di Iorio CT et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1987634",
+    pubtype:["Journal Article"], errata:[],
+    title:"Europäische Gesundheitsdatenräume: Interoperabilität und Datenschutz im Reifegrad erfasst",
+    sum:"Europäische Einrichtungen wurden mit einem validierten Assessment-Tool zu ihrer Vorbereitung auf den European Health Data Space befragt – gemessen an drei Dimensionen: Datenschutz, Data Governance und Interoperabilität.",
+    result:"20 Institutionen aus 15 Ländern teilgenommen. Datenschutz-Reife median 80 % (Spanne 18–97 %), aber technische Anonymisierung nur median 50 %. Data Governance median 72 %, Personalschulung schwach bei 57 %. Interoperabilität mit EHR-Systemen nur median 25 % – europäische Institutionen verfügen über reife rechtliche Rahmen, aber massiv unzureichende operative und technische Fähigkeiten für EHDS-Mandate.",
+    transfer:"Europäische Survey mit direktem Bezug zu deutschen Anforderungen, Governance-Modelle übertragbar."
+  },
+  {
+    journal:"Eur Stroke J", year:"2026", pmid:"43245388",
+    author:"Caliandro P et al.", pubdate:"08.12.2026",
+    added:"28.12.2026", doi:"10.1093/esj/aakag166",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"KI-Integration in Schlaganfallmedizin: europäischer Implementierungsrahmen und Lücken",
+    sum:"Europäische Expert*innen-Position zu KI-Tools über den gesamten Schlaganfallpfad hinweg; kritische Analyse gegen EU AI Act und Synthese von zehn EU-Projekten zur Identifikation von Implementierungslücken.",
+    result:"Faktische Befunde: Praktisch alle klinischen KI-Tools qualifizieren als Hochrisiko-Systeme (EU AI Act Annex I). Sechs große Implementierungslücken dokumentiert: Evidenz-Deployment-Mismatch, algorithmische Inequity, Workflow-Integration, regulatorisches Bewusstsein, Monitoring-Infrastruktur, Health-Inequality-Risiko. Evidenz-Stärke stark für ischämischen Schlaganfall/Bildgebung, schwach für Hämorrhagie, Rehabilitation, sekundäre Prävention.",
+    transfer:"Europäische Positionspapier, deutsches Gesundheitssystem direkt betroffen, EU-Regulatorik zentral."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2543,7 +2543,7 @@ const RADAR_STAND = "28.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ki-gesundheit";
 const RADAR_EIGENES = 2;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-07", "2027-01-07", "2027-01-29", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-11", "2027-01-20", "2027-01-08", "2027-01-08", "2027-01-08", "2027-02-10", "2027-03-05", "2027-02-09"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-25", "2027-01-11", "2027-01-29", "2027-02-11"], ["2027-01-14"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-03-05"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26", "2027-01-08"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2557,7 +2557,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "28.12.2026";
+const NEWS_STAND = "29.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
