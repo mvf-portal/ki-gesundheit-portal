@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43253581",
+  "journal": "Ann Med",
+  "year": "2026",
+  "author": "Jiao H et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1080/07853890.2026.2773162",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China – Operative Versorgungsdaten, aber multizentrische externe Validierung notwendig",
+  "title": "Machine-Learning-Modell zur Vorhersage funktioneller Stimmstörungen nach Schilddrüsenoperation",
+  "sum": "Prospektive Entwicklungs- und Validierungsstudie eines interpretierbaren Machine-Learning-Modells zur Vorhersage funktioneller Stimmstörungen am zweiten postoperativen Tag nach Schilddrüsenoperation anhand von Daten am Ende der Operation.",
+  "result": "Bei 249 Patienten (Entwicklung) und 198 Patienten (zeitliche Validierung): PLSDA+Logit+RF-Modell erreichte in der Validierungskohorte AUC 0,866 (95%-KI 0,806–0,919), Sensitivität 0,892, Spezifität 0,669, negativer Vorhersagewert 0,912. IONM erhöhte AUC um 0,032–0,058, nicht statistisch signifikant. SHAP identifizierte hintere Noduluslokalisation, Nervamplitudenabnahme und Hashimoto-Thyreoiditis als Hauptprädiktoren.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43253503",
+  "journal": "JMIR Med Educ",
+  "year": "2026",
+  "author": "Shahrooz K et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2196/95937",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA – Universität, aber ethische Kompetenzentwicklung ist systemübergreifend anwendbar",
+  "title": "Implementierung ethisch verantwortungsvoller KI durch Partizipation: Schulungsintervention",
+  "sum": "2-Zyklus-Aktionsforschungsstudie zur Entwicklung und Bewertung einer bedarfsgesteuerten ethischen KI-Schulung für Gesundheitsprofessionen basierend auf internationalen Ethical-AI-Rahmen in einer akademischen Gesundheitsorganisation.",
+  "result": "Bei 38 Teilnehmern (32 mit Baseline): Korrekte Antworten bei ethischer KI-Wissensfragen stiegen von 66% (SD 18%) auf 88% (SD 12%, p<0,001). Verständnis von Bias-Auditing: 41% auf 76%, Stakeholder-Einbezug: 53% auf 89%, Vertrauen in Leitlinieneinhaltung: 48% auf 84%. Qualitative Analysen zeigten gestärkte interdisziplinäre Zusammenarbeit und frühe Adoption von Fairness-Auditing in Routineprozessen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43253225",
+  "journal": "JMIR Med Inform",
+  "year": "2026",
+  "author": "Kang C et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2196/107425",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Südkorea – ICU-Daten und Beatmungsmanagement, aber externe Validierung erforderlich",
+  "title": "Radiomics-basierte Vorhersage von Oxygenierungskategorien aus CT-Bildserien bei beatmeten Patienten",
+  "sum": "Retrospektive Studie zur Vorhersage klinisch relevanter Übergänge in der Oxygenierungskategorie (PF-Ratio) aus Bruströntgen-Bildsequenzen mechanisch beatmeter Patienten mittels interpretierbarer Machine-Learning-Features.",
+  "result": "Bei 3.200 Bildpaaren (215 Patienten) erreichte das Extra-Trees-Modell mit kombiniertem Feature-Set (RALE-Partitionierung) eine AUC von 0,768 (95%-KI 0,606–0,866), höher als LightGBM (0,728) und Random Forest (0,759). Änderung der oberen Lungenzone-Entropie war stärkster Prädiktor; Shapley-Analyse bot interpretierbare Erklärungen für klinische Anwendung.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43253045",
+  "journal": "JMIR Ment Health",
+  "year": "2026",
+  "author": "Verma P et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.2196/100374",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Indien – vergleichbare ressourcenlimitierte Versorgungsstrukturen, Task-Shifting-Modell auch in Deutschland relevant",
+  "title": "Clinical Decision Support für psychische Erkrankungen und Suchterkrankungen: Implementierung in Indien",
+  "sum": "Implementierungsstudie eines mobilen CDSS zur Unterstützung von Aufgabenverlagerung bei Screening, Diagnose und Verweisung von psychischen und Suchterkrankungen in das routinemäßige NCD-Management an sieben indischen Standorten.",
+  "result": "Von Mai 2025 bis August 2026 erfasste das System 165.205 Einträge für 156.919 Patienten; 24.361 Einträge waren MSUD-bezogen, mit 54,2% Verweisungen und 45,8% Behandlung in der gleichen Einrichtung. 541 Gesundheitsarbeiter (275 ASHAs, 152 CHOs, 106 MOs) nutzten die rollenspezifischen Workflows.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251206",
+  "journal": "BMJ Health Care Inform",
+  "year": "2026",
+  "author": "Bhuiya A et al.",
+  "pubdate": "28.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.1136/bmjhci-2026-102498",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien – NHS-Primärversorgung, aber strukturierte Datenerfassung für Versorgungsqualität auf Deutschland übertragbar",
+  "title": "Verbesserung der Krebsdatenqualität durch standardisiertes Minimaldatensatz-Screening",
+  "sum": "Mixed-Methods-Qualitätsverbesserungsprojekt zur Analyse von 1,4 Millionen Primärversorgungsdatensätzen in Nordlondon, gefolgt von Entwicklung eines standardisierten Minimaldatensatzes für Krebspfade von Prävention bis Follow-up mit EMIS-Integration.",
+  "result": "Analyse zeigte erhebliche Lücken über den gesamten Krebspfad; größte Vollständigkeit in Bereichen mit Anreizen (Ethnizität, Krebsbehandlungsüberprüfungen). Entwickelter MDS ist auf SNOMED-CT-Begriffe und nationale sekundäre Datensätze abgestimmt; EMIS-Web-Template und Audit-Framework wurden zur Implementierungserleichterung entwickelt.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43181145",
+  "journal": "Int J Med Inform",
+  "year": "2027",
+  "author": "Lindell H et al.",
+  "pubdate": "01.03.2027",
+  "added": "13.12.2026",
+  "doi": "10.1016/j.ijmedinf.2026.106855",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland – Gesundheitsdokumentation, aber Standardisierungsprinzipien für deutsche Pflegeklassifikationen relevant",
+  "title": "Harmonisierung von Pflegeinterventionen zur Verbesserung der Dateninteroperabilität",
+  "sum": "Retrospektive Pilot-Explorationsstudie zur Überprüfung der praktischen Anwendbarkeit der manuellen Zuordnung finnischer Pflegedokumentation zur standardisierten LEP-Nursing-3-Klassifikation unter Verwendung von Directed-Content-Analysis.",
+  "result": "Bei 776 identifizierten Pflegeinterventionen (von 4 unabhängigen Codern): Cohen-Kappa 0,84 für LEP-Servicegruppen-Ebene (starke Übereinstimmung), aber nur 56,2% Holsti-Übereinstimmung auf Interventionsebene (schwach), gefolgt von moderater Übereinstimmung auf Servicegruppen-Ebene mit 76,7%. Praktische Anwendbarkeit der LEP-Nursing-3-Klassifikation demonstriert, aber Qualität und Klarheit der Pflegeanmerkungen bleibt Problem.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43249746",
   "journal": "Front Public Health",
   "year": "2026",
