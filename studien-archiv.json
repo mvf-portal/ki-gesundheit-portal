@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43257620",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Nguyen LJ et al.",
+  "pubdate": "01.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.51094",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Kanada: vergleichbares System, aber zeigt Rückgang post-COVID – deutschen Trends ähnlich",
+  "title": "Telemedizin-Nutzung und vermiedene CO₂-Emissionen: 5-Jahres-Kohortenstudie Kanada",
+  "sum": "Populationsbasierte Kohortenstudie in Ontario (N=1.937.096) mit Herzinsuffizienz, Diabetes oder Demenz: Verfolgung virtueller Facharztkonsultationen von 2020–2025 und Schätzung vermiedener Patient:innenlfahrten mittels Postleitzahl-Zuordnung (206 g CO₂/km Personenverkehr).",
+  "result": "Virtuelle Facharztkonsultationen baseline (2020–2021): 55% CHF, 92% Diabetes, 84% Demenz; 2024–2025: 5%, 42%, 47%. Über 5 Jahre: ~87 Millionen Kilometer vermiedene Fahrtrouten, 17.900 Tonnen CO₂ Reduktion. Höheres Alter (≥65J, aOR 0,74, 95%KI 0,72–0,76) und ländliche Wohnorte (aOR 0,83, 95%KI 0,79–0,87) mit niedrigerer persistenter Telemedizin-Nutzung. Einkommens-Gradient: Höchstes vs. niedrigstes Quintil aOR 1,21 (95%KI 1,17–1,25).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43256891",
+  "journal": "Hepatol Commun",
+  "year": "2027",
+  "author": "Abedin N et al.",
+  "pubdate": "01.01.2027",
+  "added": "30.12.2026",
+  "doi": "10.1097/HC9.0000000000001102",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: vergleichbare Versichertensysteme, Leitlinienbasis identisch",
+  "title": "LLM mit Guidelines für Hepatologie-Erstvisiten: Management und Diagnostik",
+  "sum": "LLM-gestützte Entscheidungsunterstützung mit Retrieval-Augmented Generation über 14 medizinische Leitlinien bei 304 echten Hepatologie-Patienten – verglichen mit dem klinischen Eindruck der Hepatologen.",
+  "result": "Bei etabliertem Befund: 97,2% adäquate Therapieempfehlungen, 95,8% korrekte Leitlinienwahl, 97,2% passende Verlaufspläne. Bei Verdachtsdiagnostik: Endiagnose in 74,5% der Differenziale des Modells (89,1% bei beurteilerinterpretiert-vernünftigen), doch Hepatologen waren bei dokumentierter Eindruck präziser (84,9% vs. 68,5%, p=0,023). Kritische Fehldiagnosen: 3,9% (davon 2 hochgradig relevant). Modell-Selbstunsicherheit korrelierte mit 3-fach höherer Fehlerrate.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254536",
+  "journal": "BMJ Open",
+  "year": "2026",
+  "author": "Svane JK et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1136/bmjopen-2025-112870",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial Protocol"
+  ],
+  "errata": [],
+  "transfer": "Skandinavien – höherer Digitalisierungsgrad, aber vergleichbarer Versorgungsauftrag wie Deutschland",
+  "title": "Digitale Schulung zur Hospital-at-Home-Implementierung in Skandinavien",
+  "sum": "RCT-Protokoll: Testung einer virtuellen Schulung (NorDigHE) zum Ausbau von Hospital-at-Home-Modellen in Dänemark, Norwegen und Schweden; primäres Outcome ist die Implementierung auf Organisationsebene gemessen an HaH-Aktivität.",
+  "result": "Protokoll definiert Messungen bei Baseline, 3 und 6 Monaten (12-Monate Maintenance für Intervention). Sekundäre Outcomes: HaH-Wissen und Motivation des Personals sowie Patientenhospitalisierungstage, stationäre Liegedauer zu Hause, 30-Tage-Wiederaufnahmen und Mortalität. Ethik-Waiver bewilligt; Registrierung NCT07166653.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254503",
+  "journal": "Anticancer Res",
+  "year": "2027",
+  "author": "Streubel MK et al.",
+  "pubdate": "Jan. 2027",
+  "added": "29.12.2026",
+  "doi": "10.21873/anticanres.18539",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Entwicklung in universitärer Radioonkologie möglich, Usability-Standards übertragbar",
+  "title": "App-Usability zur Früherkennung von Strahlen-Pneumonitis: Test an Gesunden",
+  "sum": "Prospektive Evaluierung einer DiGA-ähnlichen App zur Symptomerkennung (Grad ≥2 Pneumonitis) nach Lungenbestrahlung an 30 Freiwilligen mittels Zufriedenheitsbewertung (Schwelle <80% = Modifikation nötig, <60% = ungeeignet).",
+  "result": "Zufriedenheit beim Download 96,7%, Installation 86,7%, Navigation 100%, Inhalte/Funktionen 100%. Android-Nutzer: 71,4% Zufriedenheit bei Installationsverzögerung, Ältere (≥65 Jahre) 77,8%. Unterschiede zwischen Subgruppen nicht signifikant. App modifizierungsbedürftig bei Android und älteren Nutzern, sonst klinische Prüfung geeignet.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254037",
+  "journal": "Scand J Prim Health Care",
+  "year": "2026",
+  "author": "Eriksson J et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1080/02813432.2026.2780629",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden: ähnliche digitale Versorgungsstruktur, regulatorische Fragen relevant für EHDS",
+  "title": "Digitale Adipositas-Kommunikation durch private Telemedizinanbieter: Discourse-Analyse",
+  "sum": "Kritische Diskursanalyse der Kommunikation zu Übergewicht und Gewichtsverlust-Medikamenten durch 2 schwedische private Telehealth-Anbieter in öffentlich zugänglichen Plattformen.",
+  "result": "Vier identifizierte Diskurse: Community & Support, Health Communication im Graubereich, Digital Distance als Verkaufsargument, Geschlechtsspezifische Unterschiede. Kommunikation nutzte zugängliche, geschlechterspezifische Strategien, rahmt Adipositas-Medikamente implizit als Lösung, betont Autonomie und Diskretion. Verschwommene Grenzen zwischen Gesundheitsinformation und Marketing; begrenzte Betonung von Adipositas als chronische Erkrankung.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43166419",
+  "journal": "Patient Educ Couns",
+  "year": "2026",
+  "author": "Biagi C et al.",
+  "pubdate": "25.11.2026",
+  "added": "10.12.2026",
+  "doi": "10.1016/j.pec.2026.110431",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederlande: identische Gesundheitssysteme und Aufklärungsverpflichtungen",
+  "title": "Gesundheitskompetenz und digitale Technologien bei älteren Patienten mit chronischen Erkrankungen",
+  "sum": "Querschnittsanalyse von 1.249 niederländischen Älteren (≥60 Jahre) mit chronischen Erkrankungen: Zusammenhang zwischen Gesundheitskompetenz und Erfahrungen mit personenzentrierter Kommunikation, Shared Decision Making und Nutzung digitaler Gesundheitstechnologien.",
+  "result": "22% mit problematischer Gesundheitskompetenz. Diese berichteten weniger positive Erfahrungen mit personenzentrierter Kommunikation, SDM und digitalen Technologien. Problematische Kompetenz war mit Nicht-Nutzung digitaler Tools verbunden (Barrieren digitale Fähigkeiten oder fehlende Perceived Need). Regressionsmodelle zeigten, dass Gesundheitskompetenz über Patient/Krankheitsmerkmale hinaus modesten aber signifikanten Erklärwert für Kommunikationserfahrung und SDM lieferte.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43253581",
   "journal": "Ann Med",
   "year": "2026",

@@ -2471,68 +2471,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "30. Dez. 2026, 05:00 Uhr";
+const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Ment Health", year:"2026", pmid:"43253045",
-    author:"Verma P et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.2196/100374",
+    journal:"Anticancer Res", year:"2027", pmid:"43254503",
+    author:"Streubel MK et al.", pubdate:"Jan. 2027",
+    added:"29.12.2026", doi:"10.21873/anticanres.18539",
     pubtype:["Journal Article"], errata:[],
-    title:"Clinical Decision Support für psychische Erkrankungen und Suchterkrankungen: Implementierung in Indien",
-    sum:"Implementierungsstudie eines mobilen CDSS zur Unterstützung von Aufgabenverlagerung bei Screening, Diagnose und Verweisung von psychischen und Suchterkrankungen in das routinemäßige NCD-Management an sieben indischen Standorten.",
-    result:"Von Mai 2025 bis August 2026 erfasste das System 165.205 Einträge für 156.919 Patienten; 24.361 Einträge waren MSUD-bezogen, mit 54,2% Verweisungen und 45,8% Behandlung in der gleichen Einrichtung. 541 Gesundheitsarbeiter (275 ASHAs, 152 CHOs, 106 MOs) nutzten die rollenspezifischen Workflows.",
-    transfer:"Indien – vergleichbare ressourcenlimitierte Versorgungsstrukturen, Task-Shifting-Modell auch in Deutschland relevant"
+    title:"App-Usability zur Früherkennung von Strahlen-Pneumonitis: Test an Gesunden",
+    sum:"Prospektive Evaluierung einer DiGA-ähnlichen App zur Symptomerkennung (Grad ≥2 Pneumonitis) nach Lungenbestrahlung an 30 Freiwilligen mittels Zufriedenheitsbewertung (Schwelle &lt;80% = Modifikation nötig, &lt;60% = ungeeignet).",
+    result:"Zufriedenheit beim Download 96,7%, Installation 86,7%, Navigation 100%, Inhalte/Funktionen 100%. Android-Nutzer: 71,4% Zufriedenheit bei Installationsverzögerung, Ältere (≥65 Jahre) 77,8%. Unterschiede zwischen Subgruppen nicht signifikant. App modifizierungsbedürftig bei Android und älteren Nutzern, sonst klinische Prüfung geeignet.",
+    transfer:"Deutsche Entwicklung in universitärer Radioonkologie möglich, Usability-Standards übertragbar"
   },
   {
-    journal:"JMIR Med Inform", year:"2026", pmid:"43253225",
-    author:"Kang C et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.2196/107425",
+    journal:"Hepatol Commun", year:"2027", pmid:"43256891",
+    author:"Abedin N et al.", pubdate:"01.01.2027",
+    added:"30.12.2026", doi:"10.1097/HC9.0000000000001102",
     pubtype:["Journal Article"], errata:[],
-    title:"Radiomics-basierte Vorhersage von Oxygenierungskategorien aus CT-Bildserien bei beatmeten Patienten",
-    sum:"Retrospektive Studie zur Vorhersage klinisch relevanter Übergänge in der Oxygenierungskategorie (PF-Ratio) aus Bruströntgen-Bildsequenzen mechanisch beatmeter Patienten mittels interpretierbarer Machine-Learning-Features.",
-    result:"Bei 3.200 Bildpaaren (215 Patienten) erreichte das Extra-Trees-Modell mit kombiniertem Feature-Set (RALE-Partitionierung) eine AUC von 0,768 (95%-KI 0,606–0,866), höher als LightGBM (0,728) und Random Forest (0,759). Änderung der oberen Lungenzone-Entropie war stärkster Prädiktor; Shapley-Analyse bot interpretierbare Erklärungen für klinische Anwendung.",
-    transfer:"Südkorea – ICU-Daten und Beatmungsmanagement, aber externe Validierung erforderlich"
+    title:"LLM mit Guidelines für Hepatologie-Erstvisiten: Management und Diagnostik",
+    sum:"LLM-gestützte Entscheidungsunterstützung mit Retrieval-Augmented Generation über 14 medizinische Leitlinien bei 304 echten Hepatologie-Patienten – verglichen mit dem klinischen Eindruck der Hepatologen.",
+    result:"Bei etabliertem Befund: 97,2% adäquate Therapieempfehlungen, 95,8% korrekte Leitlinienwahl, 97,2% passende Verlaufspläne. Bei Verdachtsdiagnostik: Endiagnose in 74,5% der Differenziale des Modells (89,1% bei beurteilerinterpretiert-vernünftigen), doch Hepatologen waren bei dokumentierter Eindruck präziser (84,9% vs. 68,5%, p=0,023). Kritische Fehldiagnosen: 3,9% (davon 2 hochgradig relevant). Modell-Selbstunsicherheit korrelierte mit 3-fach höherer Fehlerrate.",
+    transfer:"Deutschland: vergleichbare Versichertensysteme, Leitlinienbasis identisch"
   },
   {
-    journal:"Ann Med", year:"2026", pmid:"43253581",
-    author:"Jiao H et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1080/07853890.2026.2773162",
-    pubtype:["Journal Article", "Validation Study"], errata:[],
-    title:"Machine-Learning-Modell zur Vorhersage funktioneller Stimmstörungen nach Schilddrüsenoperation",
-    sum:"Prospektive Entwicklungs- und Validierungsstudie eines interpretierbaren Machine-Learning-Modells zur Vorhersage funktioneller Stimmstörungen am zweiten postoperativen Tag nach Schilddrüsenoperation anhand von Daten am Ende der Operation.",
-    result:"Bei 249 Patienten (Entwicklung) und 198 Patienten (zeitliche Validierung): PLSDA+Logit+RF-Modell erreichte in der Validierungskohorte AUC 0,866 (95%-KI 0,806–0,919), Sensitivität 0,892, Spezifität 0,669, negativer Vorhersagewert 0,912. IONM erhöhte AUC um 0,032–0,058, nicht statistisch signifikant. SHAP identifizierte hintere Noduluslokalisation, Nervamplitudenabnahme und Hashimoto-Thyreoiditis als Hauptprädiktoren.",
-    transfer:"China – Operative Versorgungsdaten, aber multizentrische externe Validierung notwendig"
+    journal:"BMJ Open", year:"2026", pmid:"43254536",
+    author:"Svane JK et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1136/bmjopen-2025-112870",
+    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
+    title:"Digitale Schulung zur Hospital-at-Home-Implementierung in Skandinavien",
+    sum:"RCT-Protokoll: Testung einer virtuellen Schulung (NorDigHE) zum Ausbau von Hospital-at-Home-Modellen in Dänemark, Norwegen und Schweden; primäres Outcome ist die Implementierung auf Organisationsebene gemessen an HaH-Aktivität.",
+    result:"Protokoll definiert Messungen bei Baseline, 3 und 6 Monaten (12-Monate Maintenance für Intervention). Sekundäre Outcomes: HaH-Wissen und Motivation des Personals sowie Patientenhospitalisierungstage, stationäre Liegedauer zu Hause, 30-Tage-Wiederaufnahmen und Mortalität. Ethik-Waiver bewilligt; Registrierung NCT07166653.",
+    transfer:"Skandinavien – höherer Digitalisierungsgrad, aber vergleichbarer Versorgungsauftrag wie Deutschland"
   },
   {
-    journal:"JMIR Med Educ", year:"2026", pmid:"43253503",
-    author:"Shahrooz K et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.2196/95937",
+    journal:"Scand J Prim Health Care", year:"2026", pmid:"43254037",
+    author:"Eriksson J et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1080/02813432.2026.2780629",
     pubtype:["Journal Article"], errata:[],
-    title:"Implementierung ethisch verantwortungsvoller KI durch Partizipation: Schulungsintervention",
-    sum:"2-Zyklus-Aktionsforschungsstudie zur Entwicklung und Bewertung einer bedarfsgesteuerten ethischen KI-Schulung für Gesundheitsprofessionen basierend auf internationalen Ethical-AI-Rahmen in einer akademischen Gesundheitsorganisation.",
-    result:"Bei 38 Teilnehmern (32 mit Baseline): Korrekte Antworten bei ethischer KI-Wissensfragen stiegen von 66% (SD 18%) auf 88% (SD 12%, p&lt;0,001). Verständnis von Bias-Auditing: 41% auf 76%, Stakeholder-Einbezug: 53% auf 89%, Vertrauen in Leitlinieneinhaltung: 48% auf 84%. Qualitative Analysen zeigten gestärkte interdisziplinäre Zusammenarbeit und frühe Adoption von Fairness-Auditing in Routineprozessen.",
-    transfer:"USA – Universität, aber ethische Kompetenzentwicklung ist systemübergreifend anwendbar"
+    title:"Digitale Adipositas-Kommunikation durch private Telemedizinanbieter: Discourse-Analyse",
+    sum:"Kritische Diskursanalyse der Kommunikation zu Übergewicht und Gewichtsverlust-Medikamenten durch 2 schwedische private Telehealth-Anbieter in öffentlich zugänglichen Plattformen.",
+    result:"Vier identifizierte Diskurse: Community &amp; Support, Health Communication im Graubereich, Digital Distance als Verkaufsargument, Geschlechtsspezifische Unterschiede. Kommunikation nutzte zugängliche, geschlechterspezifische Strategien, rahmt Adipositas-Medikamente implizit als Lösung, betont Autonomie und Diskretion. Verschwommene Grenzen zwischen Gesundheitsinformation und Marketing; begrenzte Betonung von Adipositas als chronische Erkrankung.",
+    transfer:"Schweden: ähnliche digitale Versorgungsstruktur, regulatorische Fragen relevant für EHDS"
   },
   {
-    journal:"BMJ Health Care Inform", year:"2026", pmid:"43251206",
-    author:"Bhuiya A et al.", pubdate:"28.12.2026",
-    added:"28.12.2026", doi:"10.1136/bmjhci-2026-102498",
+    journal:"JAMA Netw Open", year:"2026", pmid:"43257620",
+    author:"Nguyen LJ et al.", pubdate:"01.12.2026",
+    added:"30.12.2026", doi:"10.1001/jamanetworkopen.2026.51094",
     pubtype:["Journal Article"], errata:[],
-    title:"Verbesserung der Krebsdatenqualität durch standardisiertes Minimaldatensatz-Screening",
-    sum:"Mixed-Methods-Qualitätsverbesserungsprojekt zur Analyse von 1,4 Millionen Primärversorgungsdatensätzen in Nordlondon, gefolgt von Entwicklung eines standardisierten Minimaldatensatzes für Krebspfade von Prävention bis Follow-up mit EMIS-Integration.",
-    result:"Analyse zeigte erhebliche Lücken über den gesamten Krebspfad; größte Vollständigkeit in Bereichen mit Anreizen (Ethnizität, Krebsbehandlungsüberprüfungen). Entwickelter MDS ist auf SNOMED-CT-Begriffe und nationale sekundäre Datensätze abgestimmt; EMIS-Web-Template und Audit-Framework wurden zur Implementierungserleichterung entwickelt.",
-    transfer:"Großbritannien – NHS-Primärversorgung, aber strukturierte Datenerfassung für Versorgungsqualität auf Deutschland übertragbar"
+    title:"Telemedizin-Nutzung und vermiedene CO₂-Emissionen: 5-Jahres-Kohortenstudie Kanada",
+    sum:"Populationsbasierte Kohortenstudie in Ontario (N=1.937.096) mit Herzinsuffizienz, Diabetes oder Demenz: Verfolgung virtueller Facharztkonsultationen von 2020–2025 und Schätzung vermiedener Patient:innenlfahrten mittels Postleitzahl-Zuordnung (206 g CO₂/km Personenverkehr).",
+    result:"Virtuelle Facharztkonsultationen baseline (2020–2021): 55% CHF, 92% Diabetes, 84% Demenz; 2024–2025: 5%, 42%, 47%. Über 5 Jahre: ~87 Millionen Kilometer vermiedene Fahrtrouten, 17.900 Tonnen CO₂ Reduktion. Höheres Alter (≥65J, aOR 0,74, 95%KI 0,72–0,76) und ländliche Wohnorte (aOR 0,83, 95%KI 0,79–0,87) mit niedrigerer persistenter Telemedizin-Nutzung. Einkommens-Gradient: Höchstes vs. niedrigstes Quintil aOR 1,21 (95%KI 1,17–1,25).",
+    transfer:"Kanada: vergleichbares System, aber zeigt Rückgang post-COVID – deutschen Trends ähnlich"
   },
   {
-    journal:"Int J Med Inform", year:"2027", pmid:"43181145",
-    author:"Lindell H et al.", pubdate:"01.03.2027",
-    added:"13.12.2026", doi:"10.1016/j.ijmedinf.2026.106855",
+    journal:"Patient Educ Couns", year:"2026", pmid:"43166419",
+    author:"Biagi C et al.", pubdate:"25.11.2026",
+    added:"10.12.2026", doi:"10.1016/j.pec.2026.110431",
     pubtype:["Journal Article"], errata:[],
-    title:"Harmonisierung von Pflegeinterventionen zur Verbesserung der Dateninteroperabilität",
-    sum:"Retrospektive Pilot-Explorationsstudie zur Überprüfung der praktischen Anwendbarkeit der manuellen Zuordnung finnischer Pflegedokumentation zur standardisierten LEP-Nursing-3-Klassifikation unter Verwendung von Directed-Content-Analysis.",
-    result:"Bei 776 identifizierten Pflegeinterventionen (von 4 unabhängigen Codern): Cohen-Kappa 0,84 für LEP-Servicegruppen-Ebene (starke Übereinstimmung), aber nur 56,2% Holsti-Übereinstimmung auf Interventionsebene (schwach), gefolgt von moderater Übereinstimmung auf Servicegruppen-Ebene mit 76,7%. Praktische Anwendbarkeit der LEP-Nursing-3-Klassifikation demonstriert, aber Qualität und Klarheit der Pflegeanmerkungen bleibt Problem.",
-    transfer:"Finnland – Gesundheitsdokumentation, aber Standardisierungsprinzipien für deutsche Pflegeklassifikationen relevant"
+    title:"Gesundheitskompetenz und digitale Technologien bei älteren Patienten mit chronischen Erkrankungen",
+    sum:"Querschnittsanalyse von 1.249 niederländischen Älteren (≥60 Jahre) mit chronischen Erkrankungen: Zusammenhang zwischen Gesundheitskompetenz und Erfahrungen mit personenzentrierter Kommunikation, Shared Decision Making und Nutzung digitaler Gesundheitstechnologien.",
+    result:"22% mit problematischer Gesundheitskompetenz. Diese berichteten weniger positive Erfahrungen mit personenzentrierter Kommunikation, SDM und digitalen Technologien. Problematische Kompetenz war mit Nicht-Nutzung digitaler Tools verbunden (Barrieren digitale Fähigkeiten oder fehlende Perceived Need). Regressionsmodelle zeigten, dass Gesundheitskompetenz über Patient/Krankheitsmerkmale hinaus modesten aber signifikanten Erklärwert für Kommunikationserfahrung und SDM lieferte.",
+    transfer:"Niederlande: identische Gesundheitssysteme und Aufklärungsverpflichtungen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2557,7 +2557,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "30.12.2026";
+const NEWS_STAND = "31.12.2026";
 const NEWS = [
   {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
   {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
