@@ -2471,68 +2471,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "31. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Anticancer Res", year:"2027", pmid:"43254503",
-    author:"Streubel MK et al.", pubdate:"Jan. 2027",
-    added:"29.12.2026", doi:"10.21873/anticanres.18539",
+    journal:"JMIR Hum Factors", year:"2026", pmid:"43262375",
+    author:"Mohajerani S et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.2196/103570",
     pubtype:["Journal Article"], errata:[],
-    title:"App-Usability zur Früherkennung von Strahlen-Pneumonitis: Test an Gesunden",
-    sum:"Prospektive Evaluierung einer DiGA-ähnlichen App zur Symptomerkennung (Grad ≥2 Pneumonitis) nach Lungenbestrahlung an 30 Freiwilligen mittels Zufriedenheitsbewertung (Schwelle &lt;80% = Modifikation nötig, &lt;60% = ungeeignet).",
-    result:"Zufriedenheit beim Download 96,7%, Installation 86,7%, Navigation 100%, Inhalte/Funktionen 100%. Android-Nutzer: 71,4% Zufriedenheit bei Installationsverzögerung, Ältere (≥65 Jahre) 77,8%. Unterschiede zwischen Subgruppen nicht signifikant. App modifizierungsbedürftig bei Android und älteren Nutzern, sonst klinische Prüfung geeignet.",
-    transfer:"Deutsche Entwicklung in universitärer Radioonkologie möglich, Usability-Standards übertragbar"
+    title:"Usability einer Federated-Learning-Abfrage in deutschem Forschungsdatenportal",
+    sum:"Benutzerfreundlichkeitsprüfung eines neu gestalteten Abfrage-Tools für die föderierte Abfrage von EHR-Daten gegen den MII Core Data Set in einem Gesundheitsforschungsportal mit 15 Fachnutzern aus deutschen Data Integration Centers.",
+    result:"System Usability Scale: 72,5 (SD 15,1), was über dem Durchschnitt liegt. Von den identifizierten 7 Usability-Problemen war 1 kritisch, 2 schwerwiegend und 4 geringfügig. Nach initialer Einarbeitung nahm die Interaktionsgeschwindigkeit zu. Nutzer bestätigten positive Bewertung für visuelle Gestaltung und Navigation.",
+    transfer:"Deutsche Studie, Fachnutzer aus deutschem Forschungsdatenportal; direkt auf nationale Implementierung übertragbar."
   },
   {
-    journal:"Hepatol Commun", year:"2027", pmid:"43256891",
-    author:"Abedin N et al.", pubdate:"01.01.2027",
-    added:"30.12.2026", doi:"10.1097/HC9.0000000000001102",
-    pubtype:["Journal Article"], errata:[],
-    title:"LLM mit Guidelines für Hepatologie-Erstvisiten: Management und Diagnostik",
-    sum:"LLM-gestützte Entscheidungsunterstützung mit Retrieval-Augmented Generation über 14 medizinische Leitlinien bei 304 echten Hepatologie-Patienten – verglichen mit dem klinischen Eindruck der Hepatologen.",
-    result:"Bei etabliertem Befund: 97,2% adäquate Therapieempfehlungen, 95,8% korrekte Leitlinienwahl, 97,2% passende Verlaufspläne. Bei Verdachtsdiagnostik: Endiagnose in 74,5% der Differenziale des Modells (89,1% bei beurteilerinterpretiert-vernünftigen), doch Hepatologen waren bei dokumentierter Eindruck präziser (84,9% vs. 68,5%, p=0,023). Kritische Fehldiagnosen: 3,9% (davon 2 hochgradig relevant). Modell-Selbstunsicherheit korrelierte mit 3-fach höherer Fehlerrate.",
-    transfer:"Deutschland: vergleichbare Versichertensysteme, Leitlinienbasis identisch"
+    journal:"J Med Internet Res", year:"2026", pmid:"43262252",
+    author:"Stuijt DG et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.2196/111453",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Mobile-Health-Monitoring bei metastasierendem Melanom: Akzeptanz und Recovery-Signale",
+    sum:"Begleit-Studie der CHOPIN-RCT zur Machbarkeit von mHealth-Plattform (ePRO, Smartwatch, Smart Scale) zur Erfassung von Lebensqualität, Genesungsparametern und Nebenwirkungsassoziationen bei 19 Melanompatienten über 6 Monate.",
+    result:"19 Patienten (mittleres Alter 63,1 Jahre). Compliance hoch: ePRO 75 %, Smartwatch 81 %, Waage 82 %. Lebensqualität stabil in beiden Armen, keine signifikanten Längsänderungen. Nebenwirkungen (höher in M-PHP+I/N: 75 % vs. 18,2 % Grad 4) korreliert mit reduzierter Aktivität und Herzfrequenz-Variabilität. mHealth lieferte komplementäre Einblicke zu konventionellen QoL-Maßen.",
+    transfer:"Niederlande; EU-Versicherungssystem, vergleichbar; validiert mobile Langzeit-Compliance bei Krebspatienten."
   },
   {
-    journal:"BMJ Open", year:"2026", pmid:"43254536",
-    author:"Svane JK et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1136/bmjopen-2025-112870",
-    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
-    title:"Digitale Schulung zur Hospital-at-Home-Implementierung in Skandinavien",
-    sum:"RCT-Protokoll: Testung einer virtuellen Schulung (NorDigHE) zum Ausbau von Hospital-at-Home-Modellen in Dänemark, Norwegen und Schweden; primäres Outcome ist die Implementierung auf Organisationsebene gemessen an HaH-Aktivität.",
-    result:"Protokoll definiert Messungen bei Baseline, 3 und 6 Monaten (12-Monate Maintenance für Intervention). Sekundäre Outcomes: HaH-Wissen und Motivation des Personals sowie Patientenhospitalisierungstage, stationäre Liegedauer zu Hause, 30-Tage-Wiederaufnahmen und Mortalität. Ethik-Waiver bewilligt; Registrierung NCT07166653.",
-    transfer:"Skandinavien – höherer Digitalisierungsgrad, aber vergleichbarer Versorgungsauftrag wie Deutschland"
+    journal:"JMIR Res Protoc", year:"2026", pmid:"43258127",
+    author:"Dobelsek M", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.2196/111815",
+    pubtype:["Journal Article"], errata:[],
+    title:"KI-gestützte Sprachtranskription in Psychiatrie: Dokumentation, Arbeitszeit und Therapeutische Allianz",
+    sum:"Protokoll einer nicht-randomisierten Kontrollstudie an einer schweizer Psychiatrieeinrichtung (24 Ärzte mit KI-Scribe, 20 Kontrollgruppe) zur Prüfung von Dokumentationszeit, Reportqualität (PDQI-9), Arbeitsallianz (WAI-SR) und Arzt-Burnout mit ethischer Genehmigung.",
+    result:"44 von 49 initial rekrutierten Klinikern aktiv, Basisfragebögen von 38 (81 %) zeigten ausgewogene Gruppen. Baseline-Fragebogenrücklauf für WAI-SR: Statistisch niedrig (Power 63 %), erweiterte Baseline erhöhte projizierte Power auf 83 %. Intervention bis November 2026, Analyse März–Mai 2027 geplant.",
+    transfer:"Schweiz mit deutschsprachigem System; vergleichbare Dokumentationspflichten und Klinikorganisation."
   },
   {
-    journal:"Scand J Prim Health Care", year:"2026", pmid:"43254037",
-    author:"Eriksson J et al.", pubdate:"29.12.2026",
-    added:"29.12.2026", doi:"10.1080/02813432.2026.2780629",
+    journal:"Front Public Health", year:"2026", pmid:"43260183",
+    author:"Kęczkowska J et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2056461",
     pubtype:["Journal Article"], errata:[],
-    title:"Digitale Adipositas-Kommunikation durch private Telemedizinanbieter: Discourse-Analyse",
-    sum:"Kritische Diskursanalyse der Kommunikation zu Übergewicht und Gewichtsverlust-Medikamenten durch 2 schwedische private Telehealth-Anbieter in öffentlich zugänglichen Plattformen.",
-    result:"Vier identifizierte Diskurse: Community &amp; Support, Health Communication im Graubereich, Digital Distance als Verkaufsargument, Geschlechtsspezifische Unterschiede. Kommunikation nutzte zugängliche, geschlechterspezifische Strategien, rahmt Adipositas-Medikamente implizit als Lösung, betont Autonomie und Diskretion. Verschwommene Grenzen zwischen Gesundheitsinformation und Marketing; begrenzte Betonung von Adipositas als chronische Erkrankung.",
-    transfer:"Schweden: ähnliche digitale Versorgungsstruktur, regulatorische Fragen relevant für EHDS"
+    title:"KI-Akzeptanz bei älteren Patienten: Technikkompetenz und Bedarf an Fachpersonenunterstützung",
+    sum:"Querschnittsbefragung von 194 Diabetespatienten in einer polnischen Spezialambulanz (Median 70 Jahre) zu Technologieverständnis, KI-Bewusstsein, Vertrauen in KI-gestützte Diagnose und Unterstützungsbedarf.",
+    result:"Nur 13,1 % hatten von medizinischer KI gehört. 34,2 % berichteten positive Einstellung, 45,7 % Vertrauen in ärztlich begleitete KI-Diagnose. 59,7 % moderates bis hohes Lerninteresse. Höhere Selbsteinschätzung technischer Fähigkeiten: OR 1,63 (95%-KI 1,26–2,10, p&lt;0,001) für positive Haltung. 77 % wünschten sich Fachpersonen-Support als erste Anlaufstelle.",
+    transfer:"Polen, ähnliches europäisches Versicherungssystem; analog deutsche älteren Patientengruppen mit Supportbedarf."
   },
   {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43257620",
-    author:"Nguyen LJ et al.", pubdate:"01.12.2026",
-    added:"30.12.2026", doi:"10.1001/jamanetworkopen.2026.51094",
+    journal:"Front Public Health", year:"2026", pmid:"43260342",
+    author:"Wu W et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2012532",
     pubtype:["Journal Article"], errata:[],
-    title:"Telemedizin-Nutzung und vermiedene CO₂-Emissionen: 5-Jahres-Kohortenstudie Kanada",
-    sum:"Populationsbasierte Kohortenstudie in Ontario (N=1.937.096) mit Herzinsuffizienz, Diabetes oder Demenz: Verfolgung virtueller Facharztkonsultationen von 2020–2025 und Schätzung vermiedener Patient:innenlfahrten mittels Postleitzahl-Zuordnung (206 g CO₂/km Personenverkehr).",
-    result:"Virtuelle Facharztkonsultationen baseline (2020–2021): 55% CHF, 92% Diabetes, 84% Demenz; 2024–2025: 5%, 42%, 47%. Über 5 Jahre: ~87 Millionen Kilometer vermiedene Fahrtrouten, 17.900 Tonnen CO₂ Reduktion. Höheres Alter (≥65J, aOR 0,74, 95%KI 0,72–0,76) und ländliche Wohnorte (aOR 0,83, 95%KI 0,79–0,87) mit niedrigerer persistenter Telemedizin-Nutzung. Einkommens-Gradient: Höchstes vs. niedrigstes Quintil aOR 1,21 (95%KI 1,17–1,25).",
-    transfer:"Kanada: vergleichbares System, aber zeigt Rückgang post-COVID – deutschen Trends ähnlich"
+    title:"LLM-Framework für Krankenhausmanagement: Infektionsbewertung ohne zentralisierte Daten",
+    sum:"Entwicklung eines 5-schichtigen LLM-Systems (Federated Learning, Retrieval-Augmented Generation, Multi-Agent-Reasoning, Digital-Twin-Simulation, interpretable Output) mit Closed-Loop-Feedback für Krankenhausentscheidungen, getestet auf realen Datensätzen und Benchmark.",
+    result:"Federated Learning erreichte 79,0 % der zentralisierten Trainingsleistung bei 98,2 % reduziertem Kommunikationsoverhead. Triple Retrieval senkte Halluzinationsrate von 48 % auf 15 % (F1=0,78). Multi-Agent-Reasoning: Taskerfülg von 0,58 auf 0,80. Digital-Twin-Simulation: Alignment-Index 0,76. End-to-End-Entscheidungsqualität 4,2/5,0 Punkte.",
+    transfer:"China; Datenschutzmodell für europäische Behörden relevant (Federated Learning ohne zentrale EHR-Pooling)."
   },
   {
-    journal:"Patient Educ Couns", year:"2026", pmid:"43166419",
-    author:"Biagi C et al.", pubdate:"25.11.2026",
-    added:"10.12.2026", doi:"10.1016/j.pec.2026.110431",
+    journal:"Front Public Health", year:"2026", pmid:"43260326",
+    author:"Leigh JA et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.2037024",
     pubtype:["Journal Article"], errata:[],
-    title:"Gesundheitskompetenz und digitale Technologien bei älteren Patienten mit chronischen Erkrankungen",
-    sum:"Querschnittsanalyse von 1.249 niederländischen Älteren (≥60 Jahre) mit chronischen Erkrankungen: Zusammenhang zwischen Gesundheitskompetenz und Erfahrungen mit personenzentrierter Kommunikation, Shared Decision Making und Nutzung digitaler Gesundheitstechnologien.",
-    result:"22% mit problematischer Gesundheitskompetenz. Diese berichteten weniger positive Erfahrungen mit personenzentrierter Kommunikation, SDM und digitalen Technologien. Problematische Kompetenz war mit Nicht-Nutzung digitaler Tools verbunden (Barrieren digitale Fähigkeiten oder fehlende Perceived Need). Regressionsmodelle zeigten, dass Gesundheitskompetenz über Patient/Krankheitsmerkmale hinaus modesten aber signifikanten Erklärwert für Kommunikationserfahrung und SDM lieferte.",
-    transfer:"Niederlande: identische Gesundheitssysteme und Aufklärungsverpflichtungen"
+    title:"KI-gestützte Diabetischer-Retinopathie-Screening: Evidenzgenerierung in marginalisiertem Setting",
+    sum:"Reflexive Fallstudie zur Implementierung von KI-gestütztem DR-Screening in 15 Partnerkliniken Westaustraliens; Perspektive auf Zugang und Mitwirkung bei Evidenzgenerierung von technischer Validierung bis Scale-up mit Schwerpunkt auf Methodendemokratie.",
+    result:"Vorläufige Ergebnisse vielversprechend, klinische Evaluierung läuft. Befunde: Frühere upstream-Phasen betonten technische Expertise; downstream-Phasen zeigten höhere Beteiligung von Aboriginal-Forschern und Gemeindevertreter. Empfehlung: Priorisierung sozialer und technischer Expertise gleichermaßen bei KI-Interventionsbewertung.",
+    transfer:"Australien, Health-Equity-Perspektive; Modell für Deutschland bei digitalen Gesundheitsanwendungen in unterversorgten Regionen."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43260291",
+    author:"Jia M et al.", pubdate:"16.12.2026",
+    added:"31.12.2026", doi:"10.3389/fpubh.2026.1930546",
+    pubtype:["Journal Article", "Comparative Study"], errata:[],
+    title:"Deep-Learning-Modelle im Musikunterricht: Lerneffekt und psychische Gesundheit",
+    sum:"Retrospektive Vergleichsstudie von 320 Jugendlichen (10–15 Jahre) in vier Gruppen (traditionell, CNN, Bi-LSTM, Transformer) über 6 Monate zu Instrumentalleistung, Musiktheorie, Lernmotivation und psychischen Outcomes (Angst, Depression, Schlaf, Erschöpfung).",
+    result:"Transformer beste Gesamtleistung: 95,95 % Genauigkeit, Precision 0,946, Recall 0,935, F1-Score 0,940, MSE 0,029. Transformer-gestützter Unterricht: Tonhöhen-Genauigkeit 78,3 % → 91,7 %; Angst, Depression, Schlafstörung und Erschöpfung reduzierten sich (p&lt;0,001; Cohen d=1,11–2,79). 5-fold-Validierungsgenauigkeit 95,95±0,42 %.",
+    transfer:"China; Grundkonzept für digitale Lernplattformen in Deutschland übertragbar, aber prospektive RCT erforderlich."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2543,7 +2553,7 @@ const RADAR_STAND = "31.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#ki-gesundheit";
 const RADAR_EIGENES = 2;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-02-03", "2027-02-03", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07", "2027-02-15"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10", "2027-02-09", "2027-02-26"], [], []];
+const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-11", "2027-01-29"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-03-01", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2557,10 +2567,10 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "31.12.2026";
+const NEWS_STAND = "01.01.2027";
 const NEWS = [
-  {titel:"Gesundheitsdaten für Prävention nutzen: BIG direkt gesund zum GeDIG", datum:"2026-10-28", url:"https://www.monitor-versorgungsforschung.de/news/gesundheitsdaten-fuer-praevention-nutzen-big-direkt-gesund-zum-gedig/"},
-  {titel:"Telemedizin und Krisenresilienz: Zi-Congress 2026 in Berlin", datum:"2026-09-18", url:"https://www.monitor-versorgungsforschung.de/news/telemedizin-und-krisenresilienz-zi-congress-2026-in-berlin/"},
+  {titel:"KI und digitale Souveränität: TMF-Symposium diskutiert Weichenstellungen", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/ki-und-digitale-souveraenitaet-tmf-symposium-diskutiert-weichenstellungen/"},
+  {titel:"Primärversorgung braucht Diagnostik: VDGH legt neun Vorschläge vor", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/primaerversorgung-braucht-diagnostik-vdgh-legt-neun-vorschlaege-vor/"},
 ];
 // === NEWS-BLOCK-ENDE ===
 

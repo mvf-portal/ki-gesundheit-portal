@@ -1,5 +1,133 @@
 [
  {
+  "pmid": "43262375",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Mohajerani S et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.2196/103570",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Deutsche Studie, Fachnutzer aus deutschem Forschungsdatenportal; direkt auf nationale Implementierung übertragbar.",
+  "title": "Usability einer Federated-Learning-Abfrage in deutschem Forschungsdatenportal",
+  "sum": "Benutzerfreundlichkeitsprüfung eines neu gestalteten Abfrage-Tools für die föderierte Abfrage von EHR-Daten gegen den MII Core Data Set in einem Gesundheitsforschungsportal mit 15 Fachnutzern aus deutschen Data Integration Centers.",
+  "result": "System Usability Scale: 72,5 (SD 15,1), was über dem Durchschnitt liegt. Von den identifizierten 7 Usability-Problemen war 1 kritisch, 2 schwerwiegend und 4 geringfügig. Nach initialer Einarbeitung nahm die Interaktionsgeschwindigkeit zu. Nutzer bestätigten positive Bewertung für visuelle Gestaltung und Navigation.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43262252",
+  "journal": "J Med Internet Res",
+  "year": "2026",
+  "author": "Stuijt DG et al.",
+  "pubdate": "31.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.2196/111453",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Niederlande; EU-Versicherungssystem, vergleichbar; validiert mobile Langzeit-Compliance bei Krebspatienten.",
+  "title": "Mobile-Health-Monitoring bei metastasierendem Melanom: Akzeptanz und Recovery-Signale",
+  "sum": "Begleit-Studie der CHOPIN-RCT zur Machbarkeit von mHealth-Plattform (ePRO, Smartwatch, Smart Scale) zur Erfassung von Lebensqualität, Genesungsparametern und Nebenwirkungsassoziationen bei 19 Melanompatienten über 6 Monate.",
+  "result": "19 Patienten (mittleres Alter 63,1 Jahre). Compliance hoch: ePRO 75 %, Smartwatch 81 %, Waage 82 %. Lebensqualität stabil in beiden Armen, keine signifikanten Längsänderungen. Nebenwirkungen (höher in M-PHP+I/N: 75 % vs. 18,2 % Grad 4) korreliert mit reduzierter Aktivität und Herzfrequenz-Variabilität. mHealth lieferte komplementäre Einblicke zu konventionellen QoL-Maßen.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260342",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Wu W et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2012532",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Datenschutzmodell für europäische Behörden relevant (Federated Learning ohne zentrale EHR-Pooling).",
+  "title": "LLM-Framework für Krankenhausmanagement: Infektionsbewertung ohne zentralisierte Daten",
+  "sum": "Entwicklung eines 5-schichtigen LLM-Systems (Federated Learning, Retrieval-Augmented Generation, Multi-Agent-Reasoning, Digital-Twin-Simulation, interpretable Output) mit Closed-Loop-Feedback für Krankenhausentscheidungen, getestet auf realen Datensätzen und Benchmark.",
+  "result": "Federated Learning erreichte 79,0 % der zentralisierten Trainingsleistung bei 98,2 % reduziertem Kommunikationsoverhead. Triple Retrieval senkte Halluzinationsrate von 48 % auf 15 % (F1=0,78). Multi-Agent-Reasoning: Taskerfülg von 0,58 auf 0,80. Digital-Twin-Simulation: Alignment-Index 0,76. End-to-End-Entscheidungsqualität 4,2/5,0 Punkte.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260326",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Leigh JA et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2037024",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Australien, Health-Equity-Perspektive; Modell für Deutschland bei digitalen Gesundheitsanwendungen in unterversorgten Regionen.",
+  "title": "KI-gestützte Diabetischer-Retinopathie-Screening: Evidenzgenerierung in marginalisiertem Setting",
+  "sum": "Reflexive Fallstudie zur Implementierung von KI-gestütztem DR-Screening in 15 Partnerkliniken Westaustraliens; Perspektive auf Zugang und Mitwirkung bei Evidenzgenerierung von technischer Validierung bis Scale-up mit Schwerpunkt auf Methodendemokratie.",
+  "result": "Vorläufige Ergebnisse vielversprechend, klinische Evaluierung läuft. Befunde: Frühere upstream-Phasen betonten technische Expertise; downstream-Phasen zeigten höhere Beteiligung von Aboriginal-Forschern und Gemeindevertreter. Empfehlung: Priorisierung sozialer und technischer Expertise gleichermaßen bei KI-Interventionsbewertung.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260291",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Jia M et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.1930546",
+  "pubtype": [
+   "Journal Article",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "China; Grundkonzept für digitale Lernplattformen in Deutschland übertragbar, aber prospektive RCT erforderlich.",
+  "title": "Deep-Learning-Modelle im Musikunterricht: Lerneffekt und psychische Gesundheit",
+  "sum": "Retrospektive Vergleichsstudie von 320 Jugendlichen (10–15 Jahre) in vier Gruppen (traditionell, CNN, Bi-LSTM, Transformer) über 6 Monate zu Instrumentalleistung, Musiktheorie, Lernmotivation und psychischen Outcomes (Angst, Depression, Schlaf, Erschöpfung).",
+  "result": "Transformer beste Gesamtleistung: 95,95 % Genauigkeit, Precision 0,946, Recall 0,935, F1-Score 0,940, MSE 0,029. Transformer-gestützter Unterricht: Tonhöhen-Genauigkeit 78,3 % → 91,7 %; Angst, Depression, Schlafstörung und Erschöpfung reduzierten sich (p<0,001; Cohen d=1,11–2,79). 5-fold-Validierungsgenauigkeit 95,95±0,42 %.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260183",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Kęczkowska J et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fpubh.2026.2056461",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, ähnliches europäisches Versicherungssystem; analog deutsche älteren Patientengruppen mit Supportbedarf.",
+  "title": "KI-Akzeptanz bei älteren Patienten: Technikkompetenz und Bedarf an Fachpersonenunterstützung",
+  "sum": "Querschnittsbefragung von 194 Diabetespatienten in einer polnischen Spezialambulanz (Median 70 Jahre) zu Technologieverständnis, KI-Bewusstsein, Vertrauen in KI-gestützte Diagnose und Unterstützungsbedarf.",
+  "result": "Nur 13,1 % hatten von medizinischer KI gehört. 34,2 % berichteten positive Einstellung, 45,7 % Vertrauen in ärztlich begleitete KI-Diagnose. 59,7 % moderates bis hohes Lerninteresse. Höhere Selbsteinschätzung technischer Fähigkeiten: OR 1,63 (95%-KI 1,26–2,10, p<0,001) für positive Haltung. 77 % wünschten sich Fachpersonen-Support als erste Anlaufstelle.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43258127",
+  "journal": "JMIR Res Protoc",
+  "year": "2026",
+  "author": "Dobelsek M",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.2196/111815",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweiz mit deutschsprachigem System; vergleichbare Dokumentationspflichten und Klinikorganisation.",
+  "title": "KI-gestützte Sprachtranskription in Psychiatrie: Dokumentation, Arbeitszeit und Therapeutische Allianz",
+  "sum": "Protokoll einer nicht-randomisierten Kontrollstudie an einer schweizer Psychiatrieeinrichtung (24 Ärzte mit KI-Scribe, 20 Kontrollgruppe) zur Prüfung von Dokumentationszeit, Reportqualität (PDQI-9), Arbeitsallianz (WAI-SR) und Arzt-Burnout mit ethischer Genehmigung.",
+  "result": "44 von 49 initial rekrutierten Klinikern aktiv, Basisfragebögen von 38 (81 %) zeigten ausgewogene Gruppen. Baseline-Fragebogenrücklauf für WAI-SR: Statistisch niedrig (Power 63 %), erweiterte Baseline erhöhte projizierte Power auf 83 %. Intervention bis November 2026, Analyse März–Mai 2027 geplant.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257620",
   "journal": "JAMA Netw Open",
   "year": "2026",
