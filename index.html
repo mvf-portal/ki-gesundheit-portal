@@ -2476,78 +2476,68 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:00 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"JMIR Hum Factors", year:"2026", pmid:"43262375",
-    author:"Mohajerani S et al.", pubdate:"31.12.2026",
-    added:"31.12.2026", doi:"10.2196/103570",
+    journal:"J Viral Hepat", year:"2027", pmid:"43262012",
+    author:"Pugliese N et al.", pubdate:"Feb. 2027",
+    added:"31.12.2026", doi:"10.1111/jvh.70287",
     pubtype:["Journal Article"], errata:[],
-    title:"Usability einer Federated-Learning-Abfrage in deutschem Forschungsdatenportal",
-    sum:"Benutzerfreundlichkeitsprüfung eines neu gestalteten Abfrage-Tools für die föderierte Abfrage von EHR-Daten gegen den MII Core Data Set in einem Gesundheitsforschungsportal mit 15 Fachnutzern aus deutschen Data Integration Centers.",
-    result:"System Usability Scale: 72,5 (SD 15,1), was über dem Durchschnitt liegt. Von den identifizierten 7 Usability-Problemen war 1 kritisch, 2 schwerwiegend und 4 geringfügig. Nach initialer Einarbeitung nahm die Interaktionsgeschwindigkeit zu. Nutzer bestätigten positive Bewertung für visuelle Gestaltung und Navigation.",
-    transfer:"Deutsche Studie, Fachnutzer aus deutschem Forschungsdatenportal; direkt auf nationale Implementierung übertragbar."
+    title:"ChatGPT als Entscheidungsuntersützung für HBV-Prävention bei Immunsuppression",
+    sum:"Pilotbewertung von ChatGPT-4o als Entscheidungshilfe: zwölf strukturierte rheumatologische Szenarien mit verschiedenen HBV-Serologien und Immunsuppressiva wurden sechs Hepatologen und zehn Rheumatologen zur Bewertung vorgelegt.",
+    result:"91,0% der Bewertungen bescheinigten Klarheit, 89,6% Richtigkeit (mittlere Genauigkeit 7,18 ± 1,72 auf 10er-Skala). Kein Unterschied zwischen Standard- und Richtlinien-erweiterten Ausgaben (7,39 ± 1,93 vs. 6,99 ± 1,48; p = 0,13). 80,8% der Rheumatologen hielten Antworten für verständlich; Richtlinien-Augmentierung reduzierte Verständlichkeit (65,8% vs. 95,8%; p &lt; 0,001). Alle Hochrisiko-Szenarien erhielten antivirale Prophylaxe-Empfehlung.",
+    transfer:"Italien: LLM-basierte Risikoeinschätzung durch Nicht-Hepatologen; größere Real-World-Studien nötig"
   },
   {
-    journal:"J Med Internet Res", year:"2026", pmid:"43262252",
-    author:"Stuijt DG et al.", pubdate:"31.12.2026",
-    added:"31.12.2026", doi:"10.2196/111453",
+    journal:"JMIR Hum Factors", year:"2026", pmid:"43258124",
+    author:"Liebchen N et al.", pubdate:"30.12.2026",
+    added:"30.12.2026", doi:"10.2196/92175",
     pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
-    title:"Mobile-Health-Monitoring bei metastasierendem Melanom: Akzeptanz und Recovery-Signale",
-    sum:"Begleit-Studie der CHOPIN-RCT zur Machbarkeit von mHealth-Plattform (ePRO, Smartwatch, Smart Scale) zur Erfassung von Lebensqualität, Genesungsparametern und Nebenwirkungsassoziationen bei 19 Melanompatienten über 6 Monate.",
-    result:"19 Patienten (mittleres Alter 63,1 Jahre). Compliance hoch: ePRO 75 %, Smartwatch 81 %, Waage 82 %. Lebensqualität stabil in beiden Armen, keine signifikanten Längsänderungen. Nebenwirkungen (höher in M-PHP+I/N: 75 % vs. 18,2 % Grad 4) korreliert mit reduzierter Aktivität und Herzfrequenz-Variabilität. mHealth lieferte komplementäre Einblicke zu konventionellen QoL-Maßen.",
-    transfer:"Niederlande; EU-Versicherungssystem, vergleichbar; validiert mobile Langzeit-Compliance bei Krebspatienten."
+    title:"Avatar in Mixed-Reality-Telemedizin: Wahrnehmung durch medizinisches Personal",
+    sum:"Qualitative Analyse von Interviews mit 56 medizinischen Fachkräften zu ihrer Wahrnehmung eines virtuellen Avatars in einem Mixed-Reality-Telekonsultationssystem versus Videoanruf in simulierten klinischen Szenarien.",
+    result:"39 von 56 Teilnehmern äußerten sich zum Avatar: 10 Kommentare (19,2%) waren positiv, 42 (80,8%) negativ. In komplexeren, belastenden Szenarien (Notfall-Kraniotomie, schweres Atemnotsyndrom) empfanden einige Teilnehmer den Avatar als hilfreich für Orientierung und psychologische Unterstützung; in routinemäßigen Aufgaben wurde er häufig als ablenkend wahrgenommen.",
+    transfer:"Deutschland: vergleichbare Gesundheitssysteme, Arbeitsabläufe in Kliniken"
   },
   {
-    journal:"JMIR Res Protoc", year:"2026", pmid:"43258127",
-    author:"Dobelsek M", pubdate:"30.12.2026",
-    added:"30.12.2026", doi:"10.2196/111815",
+    journal:"Front Neurol", year:"2026", pmid:"43264155",
+    author:"Ye P et al.", pubdate:"17.12.2026",
+    added:"01.01.2027", doi:"10.3389/fneur.2026.1951091",
+    pubtype:["Journal Article", "Multicenter Study", "Validation Study"], errata:[],
+    title:"Machine-Learning-Risikomodell für Pneumonie nach Hirnblutung: externe Validierung",
+    sum:"Entwicklung und externe Validierung eines LASSO-Logistik-Regressionsmodells mit 10 Prädiktoren zur Vorhersage von Pneumonie innerhalb von 24–192 Stunden nach ICU-Aufnahme bei spontaner intrazerebraler Blutung.",
+    result:"Interne AUROC 0,765 (95%-KI 0,712–0,820), externe AUROC 0,775 (95%-KI 0,717–0,834), PR-AUC 0,524. Externe Kalibrierung Intercept 0,109, Slope 1,025. Das Modell zeigt vorläufige Diskriminationsfähigkeit, erfordert aber größere unabhängige Kohorten vor klinischer Anwendung.",
+    transfer:"China: Patientendaten aus zwei ICUs; Methodik übertragbar auf deutsche Intensivmedizin"
+  },
+  {
+    journal:"BJS Open", year:"2026", pmid:"43209829",
+    author:"Baamer RM et al.", pubdate:"03.11.2026",
+    added:"18.12.2026", doi:"10.1093/bjsopen/zrag203",
     pubtype:["Journal Article"], errata:[],
-    title:"KI-gestützte Sprachtranskription in Psychiatrie: Dokumentation, Arbeitszeit und Therapeutische Allianz",
-    sum:"Protokoll einer nicht-randomisierten Kontrollstudie an einer schweizer Psychiatrieeinrichtung (24 Ärzte mit KI-Scribe, 20 Kontrollgruppe) zur Prüfung von Dokumentationszeit, Reportqualität (PDQI-9), Arbeitsallianz (WAI-SR) und Arzt-Burnout mit ethischer Genehmigung.",
-    result:"44 von 49 initial rekrutierten Klinikern aktiv, Basisfragebögen von 38 (81 %) zeigten ausgewogene Gruppen. Baseline-Fragebogenrücklauf für WAI-SR: Statistisch niedrig (Power 63 %), erweiterte Baseline erhöhte projizierte Power auf 83 %. Intervention bis November 2026, Analyse März–Mai 2027 geplant.",
-    transfer:"Schweiz mit deutschsprachigem System; vergleichbare Dokumentationspflichten und Klinikorganisation."
+    title:"Persistenter Opioidgebrauch nach Cholezystektomie: EHR-basierte Kohortenanalyse",
+    sum:"Retrospektive Kohortenstudie mit 150.517 Patienten aus England (2010–2020), die Opioidverschreibungen vor und nach elektiver oder Notfall-Cholezystektomie in verknüpften Primär- und Sekundärdaten verfolgte.",
+    result:"21,2% erhielten mindestens eine Opioidverschreibung innerhalb von 90 Tagen nach Entlassung; 11,4% entwickelten persistenten Opioidgebrauch (Verschreibung im 91–180-Tage-Fenster). Bei Opioid-naiven Patienten lag die Rate bei 1,1–2,3%, bei vorher exponierten Patienten bei 24,6–34,3%. Minimalinvasive Chirurgie und kürzere Krankenhaustage waren mit niedrigerem Risiko assoziiert (p &lt; 0,001).",
+    transfer:"England: vergleichbare Dokumentationspflichten und verlinkte Daten wie angestrebt"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43260183",
-    author:"Kęczkowska J et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fpubh.2026.2056461",
+    journal:"Behav Ther", year:"2026", pmid:"43263558",
+    author:"McClure Z et al.", pubdate:"12.10.2026",
+    added:"31.12.2026", doi:"10.1016/j.beth.2026.07.001",
     pubtype:["Journal Article"], errata:[],
-    title:"KI-Akzeptanz bei älteren Patienten: Technikkompetenz und Bedarf an Fachpersonenunterstützung",
-    sum:"Querschnittsbefragung von 194 Diabetespatienten in einer polnischen Spezialambulanz (Median 70 Jahre) zu Technologieverständnis, KI-Bewusstsein, Vertrauen in KI-gestützte Diagnose und Unterstützungsbedarf.",
-    result:"Nur 13,1 % hatten von medizinischer KI gehört. 34,2 % berichteten positive Einstellung, 45,7 % Vertrauen in ärztlich begleitete KI-Diagnose. 59,7 % moderates bis hohes Lerninteresse. Höhere Selbsteinschätzung technischer Fähigkeiten: OR 1,63 (95%-KI 1,26–2,10, p&lt;0,001) für positive Haltung. 77 % wünschten sich Fachpersonen-Support als erste Anlaufstelle.",
-    transfer:"Polen, ähnliches europäisches Versicherungssystem; analog deutsche älteren Patientengruppen mit Supportbedarf."
+    title:"ChatGPT zur Datenextraktion aus Psychologie-App-Studien: Machbarkeitsstudie",
+    sum:"Bewertung der Genauigkeit von ChatGPT-4o und ChatGPT-5 bei der Extraktion von 15 Datenelementen aus 19 Publikationen zu Digital-Mental-Health-Interventionen, verglichen mit manueller Extraktion.",
+    result:"ChatGPT-4o und ChatGPT-5 extrahierten korrekt 83% beziehungsweise 85% der Daten. Höchste Genauigkeit (100%) bei Autor, Einschlusskriterien, Alter und App-Name; niedrigste bei analysierter Stichprobengröße (56–62%). Häufigster Fehler: Interpretationsunterschiede bei Items, die Expertenjudgment erforderten.",
+    transfer:"International (USA): Einsparungen für systematische Übersichtsarbeiten; benötigt Prüfung"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43260342",
-    author:"Wu W et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fpubh.2026.2012532",
-    pubtype:["Journal Article"], errata:[],
-    title:"LLM-Framework für Krankenhausmanagement: Infektionsbewertung ohne zentralisierte Daten",
-    sum:"Entwicklung eines 5-schichtigen LLM-Systems (Federated Learning, Retrieval-Augmented Generation, Multi-Agent-Reasoning, Digital-Twin-Simulation, interpretable Output) mit Closed-Loop-Feedback für Krankenhausentscheidungen, getestet auf realen Datensätzen und Benchmark.",
-    result:"Federated Learning erreichte 79,0 % der zentralisierten Trainingsleistung bei 98,2 % reduziertem Kommunikationsoverhead. Triple Retrieval senkte Halluzinationsrate von 48 % auf 15 % (F1=0,78). Multi-Agent-Reasoning: Taskerfülg von 0,58 auf 0,80. Digital-Twin-Simulation: Alignment-Index 0,76. End-to-End-Entscheidungsqualität 4,2/5,0 Punkte.",
-    transfer:"China; Datenschutzmodell für europäische Behörden relevant (Federated Learning ohne zentrale EHR-Pooling)."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43260326",
-    author:"Leigh JA et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fpubh.2026.2037024",
-    pubtype:["Journal Article"], errata:[],
-    title:"KI-gestützte Diabetischer-Retinopathie-Screening: Evidenzgenerierung in marginalisiertem Setting",
-    sum:"Reflexive Fallstudie zur Implementierung von KI-gestütztem DR-Screening in 15 Partnerkliniken Westaustraliens; Perspektive auf Zugang und Mitwirkung bei Evidenzgenerierung von technischer Validierung bis Scale-up mit Schwerpunkt auf Methodendemokratie.",
-    result:"Vorläufige Ergebnisse vielversprechend, klinische Evaluierung läuft. Befunde: Frühere upstream-Phasen betonten technische Expertise; downstream-Phasen zeigten höhere Beteiligung von Aboriginal-Forschern und Gemeindevertreter. Empfehlung: Priorisierung sozialer und technischer Expertise gleichermaßen bei KI-Interventionsbewertung.",
-    transfer:"Australien, Health-Equity-Perspektive; Modell für Deutschland bei digitalen Gesundheitsanwendungen in unterversorgten Regionen."
-  },
-  {
-    journal:"Front Public Health", year:"2026", pmid:"43260291",
-    author:"Jia M et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fpubh.2026.1930546",
-    pubtype:["Journal Article", "Comparative Study"], errata:[],
-    title:"Deep-Learning-Modelle im Musikunterricht: Lerneffekt und psychische Gesundheit",
-    sum:"Retrospektive Vergleichsstudie von 320 Jugendlichen (10–15 Jahre) in vier Gruppen (traditionell, CNN, Bi-LSTM, Transformer) über 6 Monate zu Instrumentalleistung, Musiktheorie, Lernmotivation und psychischen Outcomes (Angst, Depression, Schlaf, Erschöpfung).",
-    result:"Transformer beste Gesamtleistung: 95,95 % Genauigkeit, Precision 0,946, Recall 0,935, F1-Score 0,940, MSE 0,029. Transformer-gestützter Unterricht: Tonhöhen-Genauigkeit 78,3 % → 91,7 %; Angst, Depression, Schlafstörung und Erschöpfung reduzierten sich (p&lt;0,001; Cohen d=1,11–2,79). 5-fold-Validierungsgenauigkeit 95,95±0,42 %.",
-    transfer:"China; Grundkonzept für digitale Lernplattformen in Deutschland übertragbar, aber prospektive RCT erforderlich."
+    journal:"Behav Ther", year:"2026", pmid:"43263559",
+    author:"Du X et al.", pubdate:"22.07.2026",
+    added:"31.12.2026", doi:"10.1016/j.beth.2026.07.004",
+    pubtype:["Journal Article", "Randomized Controlled Trial"], errata:[],
+    title:"Machine Learning zur Prognose der Wirksamkeit von Angst-App bei Gesundheitsangst",
+    sum:"Machine-Learning-Analyse (Support Vector Machine) einer RCT mit 212 Teilnehmern (70 App-Intervention, 70 Aufmerksamkeitskontrolle, 72 Warteliste) zur Vorhersage von Remission der Gesundheitsangst basierend auf Baseline-Variablen.",
+    result:"SVM erzielte für die Behandlungsgruppe AUC 0,701, für die Aufmerksamkeitskontrolle AUC 0,857, für Warteliste AUC 0,538. Katastrophales Denken über körperliche Erkrankungen und depressive Symptome waren stärkere Prädiktoren als demografische Variablen; demographische Variablen zeigten geringere Vorhersagekraft.",
+    transfer:"China-USA: Methodik für Precision Medicine in Digital-Health-Interventionen anwendbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2572,7 +2562,7 @@ const ZUL_DIGA = 5;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "01.01.2027";
+const NEWS_STAND = "02.01.2027";
 const NEWS = [
   {titel:"KI und digitale Souveränität: TMF-Symposium diskutiert Weichenstellungen", datum:"2026-12-16", url:"https://www.monitor-versorgungsforschung.de/news/ki-und-digitale-souveraenitaet-tmf-symposium-diskutiert-weichenstellungen/"},
   {titel:"Primärversorgung braucht Diagnostik: VDGH legt neun Vorschläge vor", datum:"2026-12-11", url:"https://www.monitor-versorgungsforschung.de/news/primaerversorgung-braucht-diagnostik-vdgh-legt-neun-vorschlaege-vor/"},

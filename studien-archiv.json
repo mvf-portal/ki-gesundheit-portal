@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43264155",
+  "journal": "Front Neurol",
+  "year": "2026",
+  "author": "Ye P et al.",
+  "pubdate": "17.12.2026",
+  "added": "01.01.2027",
+  "doi": "10.3389/fneur.2026.1951091",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "China: Patientendaten aus zwei ICUs; Methodik übertragbar auf deutsche Intensivmedizin",
+  "title": "Machine-Learning-Risikomodell für Pneumonie nach Hirnblutung: externe Validierung",
+  "sum": "Entwicklung und externe Validierung eines LASSO-Logistik-Regressionsmodells mit 10 Prädiktoren zur Vorhersage von Pneumonie innerhalb von 24–192 Stunden nach ICU-Aufnahme bei spontaner intrazerebraler Blutung.",
+  "result": "Interne AUROC 0,765 (95%-KI 0,712–0,820), externe AUROC 0,775 (95%-KI 0,717–0,834), PR-AUC 0,524. Externe Kalibrierung Intercept 0,109, Slope 1,025. Das Modell zeigt vorläufige Diskriminationsfähigkeit, erfordert aber größere unabhängige Kohorten vor klinischer Anwendung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263559",
+  "journal": "Behav Ther",
+  "year": "2026",
+  "author": "Du X et al.",
+  "pubdate": "22.07.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.beth.2026.07.004",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "China-USA: Methodik für Precision Medicine in Digital-Health-Interventionen anwendbar",
+  "title": "Machine Learning zur Prognose der Wirksamkeit von Angst-App bei Gesundheitsangst",
+  "sum": "Machine-Learning-Analyse (Support Vector Machine) einer RCT mit 212 Teilnehmern (70 App-Intervention, 70 Aufmerksamkeitskontrolle, 72 Warteliste) zur Vorhersage von Remission der Gesundheitsangst basierend auf Baseline-Variablen.",
+  "result": "SVM erzielte für die Behandlungsgruppe AUC 0,701, für die Aufmerksamkeitskontrolle AUC 0,857, für Warteliste AUC 0,538. Katastrophales Denken über körperliche Erkrankungen und depressive Symptome waren stärkere Prädiktoren als demografische Variablen; demographische Variablen zeigten geringere Vorhersagekraft.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43263558",
+  "journal": "Behav Ther",
+  "year": "2026",
+  "author": "McClure Z et al.",
+  "pubdate": "12.10.2026",
+  "added": "31.12.2026",
+  "doi": "10.1016/j.beth.2026.07.001",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "International (USA): Einsparungen für systematische Übersichtsarbeiten; benötigt Prüfung",
+  "title": "ChatGPT zur Datenextraktion aus Psychologie-App-Studien: Machbarkeitsstudie",
+  "sum": "Bewertung der Genauigkeit von ChatGPT-4o und ChatGPT-5 bei der Extraktion von 15 Datenelementen aus 19 Publikationen zu Digital-Mental-Health-Interventionen, verglichen mit manueller Extraktion.",
+  "result": "ChatGPT-4o und ChatGPT-5 extrahierten korrekt 83% beziehungsweise 85% der Daten. Höchste Genauigkeit (100%) bei Autor, Einschlusskriterien, Alter und App-Name; niedrigste bei analysierter Stichprobengröße (56–62%). Häufigster Fehler: Interpretationsunterschiede bei Items, die Expertenjudgment erforderten.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262012",
+  "journal": "J Viral Hepat",
+  "year": "2027",
+  "author": "Pugliese N et al.",
+  "pubdate": "Feb. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/jvh.70287",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien: LLM-basierte Risikoeinschätzung durch Nicht-Hepatologen; größere Real-World-Studien nötig",
+  "title": "ChatGPT als Entscheidungsuntersützung für HBV-Prävention bei Immunsuppression",
+  "sum": "Pilotbewertung von ChatGPT-4o als Entscheidungshilfe: zwölf strukturierte rheumatologische Szenarien mit verschiedenen HBV-Serologien und Immunsuppressiva wurden sechs Hepatologen und zehn Rheumatologen zur Bewertung vorgelegt.",
+  "result": "91,0% der Bewertungen bescheinigten Klarheit, 89,6% Richtigkeit (mittlere Genauigkeit 7,18 ± 1,72 auf 10er-Skala). Kein Unterschied zwischen Standard- und Richtlinien-erweiterten Ausgaben (7,39 ± 1,93 vs. 6,99 ± 1,48; p = 0,13). 80,8% der Rheumatologen hielten Antworten für verständlich; Richtlinien-Augmentierung reduzierte Verständlichkeit (65,8% vs. 95,8%; p < 0,001). Alle Hochrisiko-Szenarien erhielten antivirale Prophylaxe-Empfehlung.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43258124",
+  "journal": "JMIR Hum Factors",
+  "year": "2026",
+  "author": "Liebchen N et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.2196/92175",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Deutschland: vergleichbare Gesundheitssysteme, Arbeitsabläufe in Kliniken",
+  "title": "Avatar in Mixed-Reality-Telemedizin: Wahrnehmung durch medizinisches Personal",
+  "sum": "Qualitative Analyse von Interviews mit 56 medizinischen Fachkräften zu ihrer Wahrnehmung eines virtuellen Avatars in einem Mixed-Reality-Telekonsultationssystem versus Videoanruf in simulierten klinischen Szenarien.",
+  "result": "39 von 56 Teilnehmern äußerten sich zum Avatar: 10 Kommentare (19,2%) waren positiv, 42 (80,8%) negativ. In komplexeren, belastenden Szenarien (Notfall-Kraniotomie, schweres Atemnotsyndrom) empfanden einige Teilnehmer den Avatar als hilfreich für Orientierung und psychologische Unterstützung; in routinemäßigen Aufgaben wurde er häufig als ablenkend wahrgenommen.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43209829",
+  "journal": "BJS Open",
+  "year": "2026",
+  "author": "Baamer RM et al.",
+  "pubdate": "03.11.2026",
+  "added": "18.12.2026",
+  "doi": "10.1093/bjsopen/zrag203",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "England: vergleichbare Dokumentationspflichten und verlinkte Daten wie angestrebt",
+  "title": "Persistenter Opioidgebrauch nach Cholezystektomie: EHR-basierte Kohortenanalyse",
+  "sum": "Retrospektive Kohortenstudie mit 150.517 Patienten aus England (2010–2020), die Opioidverschreibungen vor und nach elektiver oder Notfall-Cholezystektomie in verknüpften Primär- und Sekundärdaten verfolgte.",
+  "result": "21,2% erhielten mindestens eine Opioidverschreibung innerhalb von 90 Tagen nach Entlassung; 11,4% entwickelten persistenten Opioidgebrauch (Verschreibung im 91–180-Tage-Fenster). Bei Opioid-naiven Patienten lag die Rate bei 1,1–2,3%, bei vorher exponierten Patienten bei 24,6–34,3%. Minimalinvasive Chirurgie und kürzere Krankenhaustage waren mit niedrigerem Risiko assoziiert (p < 0,001).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43262375",
   "journal": "JMIR Hum Factors",
   "year": "2026",
